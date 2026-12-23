@@ -32,7 +32,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 36			1236	1	1		p2d/types.rs:771		
 37	Xdrj	MI, eL	1429	9	0		/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/vec/mod.rs:2258; std:alloc/src/raw_vec/mod.rs:811; std:std/src/thread/local.rs:714		
 38			1250	3	1				
-39			1186	0	2				
+39			1186	0	2			pj/debug_trap.rs	
 40			1470	6	1				
 41			1062	1	1		p2d/mesh_builder.rs:540		
 42			1009	4	1				
@@ -225,9 +225,9 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 229			67	1	5				
 230	ayUJ	HL, RI	13860	41	0		std:std/src/thread/local.rs:714		
 231			67	1	2				
-232			70	2	4				
+232			70	2	4			p1h/shortest.rs	
 233			69	1	1				
-234			69	1	1				
+234			69	1	1			p2d/types.rs	
 235			68	2	2				
 236			120	3	2				
 237	QFyd	OI.constructor, yI.constructor	66	3	0				

@@ -154,7 +154,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 549			1962	12	1			/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/sync.rs	
 550			1624	0	3				
 551			2034	13	2				
-552			1936	11	2				
+552			1936	11	2			p8/handle.rs	
 553			1953	7	1		std:core/src/slice/sort/stable/quicksort.rs:71,77		
 554			1964	7	2		p1f/rig.rs:120,128,291,301; p1f/types.rs:267,275		internal error: entered unreachable code
 555			1941	5	1		p1o/schema/types.rs:386		
@@ -280,7 +280,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 675			1224	3	0				
 676			1183	10	3				
 677			1205	11	3				
-678			1190	11	2				
+678			1190	11	2			p6/built_in_pack.rs	
 679			1146	5	2				
 680			1200	22	2	popErrorScope | pushErrorScope	p7/arena.rs:750,1335,1344,1351; patches/wgpu/src/backend/webgpu.rs:2724		Greater than 2^32 nested error scopes | a grow lacking its twin
 681			1044	4	2				
@@ -406,7 +406,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 801			876	10	2		p8/frame_block.rs:157		
 802			854	0	12				
 803			859	11	4				
-804			1021	10	1				
+804			1021	10	1			/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/sync.rs	
 805			851	2	1				
 806			864	12	1		std:alloc/src/str.rs:175,200		attempt to join into collection with len > usize::MAX
 807			862	5	4		p1o/schema/types.rs:386		
@@ -441,7 +441,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 836			805	3	1		hashbrown-0.17.1/src/raw.rs:36		
 837			810	17	2	popErrorScope | pushErrorScope	p7/terrain/pipelines.rs:327; patches/wgpu/src/backend/webgpu.rs:2724		Greater than 2^32 nested error scopes
 838			790	9	1		p1o/schema/types.rs:386		
-839			826	3	1				
+839			826	3	1			p8/handle.rs	
 840	qF1d	XI.TY	859	12	0				
 841			801	3	6				
 842			787	3	2		hashbrown-0.17.1/src/raw.rs:36		
@@ -586,7 +586,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 981			644	1	2				No suitable graphics adapter found;  | WGPU_ADAPTER_NAME not set
 982			957	3	2		p7/meshes/scene/mod.rs:691; p7/meshes/scene/packs.rs:332		
 983			676	5	2				
-984			668	8	2				
+984			668	8	2			p6/built_in_pack.rs	
 985			643	4	1				
 986			676	6	3				
 987			677	1	2				
@@ -827,7 +827,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 1222			506	4	1				
 1223			500	5	2				
 1224			499	4	1				return terrainFragment(
-1225			500	9	1				
+1225			500	9	1			p6/built_in_pack.rs	
 1226			855	5	2		hashbrown-0.17.1/src/raw.rs:36		
 1227			502	1	1				
 1228			495	5	1			p6/built_in_pack.rs	
@@ -926,7 +926,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 1321			427	2	1				
 1322			437	8	1				
 1323			451	0	1			p8/table.rs	
-1324			717	6	2				
+1324			717	6	2			p8/handle.rs	
 1325			441	4	2		pt/growing.rs:226		
 1326			440	1	1				
 1327			403	1	1			p8/frame_block.rs	
@@ -1058,7 +1058,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 1453			382	5	1		p8/table.rs:131		
 1454			372	0	1				
 1455			383	1	1		p8/handle.rs:299		
-1456			371	2	2				
+1456			371	2	2			p1f/rig.rs	
 1457			370	0	3				
 1458			377	2	3				
 1459			382	12	1		p7/arena.rs:750,1168,1183		
@@ -1443,7 +1443,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 1838			261	3	2				
 1839			253	9	10	bindGroupLayouts | createPipelineLayout | label | new Object			
 1840			261	3	1				
-1841			264	3	2				
+1841			264	3	2			p2e/body.rs	
 1842			267	6	2				
 1843			258	1	2				
 1844			241	0	19				
@@ -1487,7 +1487,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 1882			263	0	2				
 1883			264	6	2	FdO4, fsdH, setInt32 | has	patches/wgpu/src/backend/webgpu/webgpu_sys/gen_GpuFeatureName.rs:26		
 1884			261	4	2				
-1885			248	1	1				
+1885			248	1	1			p8/handle.rs	
 1886			256	5	2				
 1887			246	1	0				
 1888			253	9	2		p1y/lib.rs:304; std:core/src/cell/once.rs:325		the preview alpha
@@ -1626,7 +1626,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 2021			226	16	16	arrayLayerCount | aspect | baseArrayLayer | baseMipLevel | createView | dimension | format | label | mipLevelCount | new Object | usage	patches/wgpu/src/backend/webgpu.rs:722,3075		called `Result::unwrap()` on an `Err` value
 2022			224	6	1				
 2023			229	3	3				
-2024			231	3	1				
+2024			231	3	1			p8/resources.rs	
 2025			229	3	13				
 2026			956	3	11		hashbrown-0.17.1/src/raw.rs:36		
 2027			229	2	1				
@@ -1832,7 +1832,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 2227			190	0	6				
 2228			280	0	1			p8/frame_block.rs	
 2229			205	4	3				
-2230			198	0	3				
+2230			198	0	3			p1o/schema/decoder.rs	
 2231			191	1	3				
 2232			193	0	1				
 2233			684	10	2				
@@ -1844,8 +1844,8 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 2239			198	0	4				
 2240			187	1	4				
 2241			192	2	2				
-2242			194	3	1				
-2243			194	3	1				
+2242			194	3	1			p8/resources.rs	
+2243			194	3	1			p8/handle.rs	
 2244			199	3	2				
 2245			199	2	1			p8/handle.rs	
 2246			180	0	2				
@@ -1880,7 +1880,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 2275			191	1	2				
 2276			190	1	3				
 2277			181	1	1				
-2278			188	1	2				
+2278			188	1	2			p1f/rig.rs	
 2279			180	0	6				
 2280	hrJ0	XI.o5	188	4	0				
 2281			190	1	1				
@@ -1954,7 +1954,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 2349			177	0	3				
 2350			180	3	65		std:std/src/sync/once.rs:226		
 2351			174	3	3				
-2352			176	3	1				
+2352			176	3	1			p6/built_in_pack.rs	
 2353			175	0	2				
 2354			177	2	0				
 2355			179	3	11				
@@ -1972,11 +1972,11 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 2367			178	5	4				
 2368			177	1	1				
 2369			176	3	3		p7/terrain/remesh.rs:15,18		
-2370			179	0	1				
+2370			179	0	1			p8/resources.rs	
 2371			179	3	1				
 2372			167	3	2				
 2373			165	1	1				
-2374			181	3	2				
+2374			181	3	2			p1f/rig.rs	
 2375			176	0	1				
 2376			178	7	2	FdO4, fsdH, get, setInt32 | FdO4, fsdH, search, setInt32 | location			
 2377			166	0	0				
@@ -2233,7 +2233,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 2628			136	2	1		p7/terrain/slots.rs:151		
 2629			123	1	0				
 2630			137	5	1				
-2631			134	3	1				
+2631			134	3	1			/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/sync.rs	
 2632			142	3	1				
 2633			138	2	2				
 2634			126	2	1				
@@ -2244,7 +2244,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 2639	uSwO	XI.TII	134	6	0				
 2640			132	1	0				
 2641			137	2	2				
-2642			132	3	1				
+2642			132	3	1			/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/sync.rs	
 2643			135	3	2				
 2644			136	2	2				
 2645			134	5	2				
@@ -2289,7 +2289,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 2684			120	1	0				
 2685			130	2	2		p8/handle.rs:175		
 2686			134	1	2		p1f/rig.rs:291		internal error: entered unreachable code
-2687			128	2	1				
+2687			128	2	1			/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/sync.rs	
 2688			134	1	3				
 2689			132	2	1				
 2690			124	1	1				
@@ -2950,7 +2950,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 3345			43	1	0				
 3346			51	1	0		d/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.106/src/futures/jspi.rs:181		
 3347			46	1	0				closure invoked recursively or after being dropped
-3348			47	2	1				
+3348			47	2	1			/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/sync.rs	
 3349			45	0	0				
 3350	V9m1	ZI	44	2	0		p9/memory_growth.rs:39		
 3351			44	1	0				
@@ -3396,7 +3396,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 3791			2	1	4				
 3792			2	0	0				
 3793	PCeY	jI	2	0	0				
-3794			2	0	1				
+3794			2	0	1			p2e/body.rs	
 3795			2	0	0				
 3796			2	0	0				
 3797			2	0	0				

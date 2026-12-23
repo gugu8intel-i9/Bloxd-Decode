@@ -34,8 +34,9 @@ async function runInPage(page) {
     blocksFile: findFile(build.chunks.blocks),
     workerFile: findFile(build.chunks.worldgenWorker),
     typesFile: findFile(build.chunks.apiTypes),
+    itemsFile: findFile(build.chunks.items),
   };
-  return page.evaluate(async ({ index, build, blocksFile, workerFile, typesFile }) => {
+  return page.evaluate(async ({ index, build, blocksFile, workerFile, typesFile, itemsFile }) => {
     const factories = {};
     const cache = {};
     const loaded = new Set();
@@ -88,21 +89,25 @@ async function runInPage(page) {
     factories[162] = (module, exports, require) =>
       require.d(exports, { b: () => (object, key) => (require.o(object, key) ? object[key] : undefined) });
 
-    await load(blocksFile);
-    let registry;
-    for (let attempt = 0; attempt < 300 && !registry; attempt++) {
-      try {
-        registry = req(build.modules.blockRegistry);
-      } catch (error) {
-        const want = missing;
-        missing = null;
-        if (!want) throw error;
-        if (index[want]) await load(index[want][0]);
-        if (!factories[want]) factories[want] = fallback[want];
-        if (!factories[want]) throw error;
+    // Require a module, fetching whatever it turns out to depend on.
+    const resolve = async (id) => {
+      for (let attempt = 0; attempt < 500; attempt++) {
+        try {
+          return req(id);
+        } catch (error) {
+          const want = missing;
+          missing = null;
+          if (!want) throw error;
+          if (index[want]) await load(index[want][0]);
+          if (!factories[want]) factories[want] = fallback[want];
+          if (!factories[want]) throw error;
+        }
       }
-    }
-    if (!registry) throw new Error('block registry did not load');
+      throw new Error('module ' + id + ' did not load');
+    };
+
+    await load(blocksFile);
+    const registry = await resolve(build.modules.blockRegistry);
 
     const idToName = registry[build.registryExports.idToName];
     const nameToId = registry[build.registryExports.nameToId];
@@ -116,15 +121,54 @@ async function runInPage(page) {
 
     await load(typesFile);
     const types = req(build.modules.apiTypes).default;
-    const fields = ['ttb', 'harvestType', 'harvestLevel', 'drops', 'model', 'solid', 'stoodOnSpeedMultiplier'];
-    const cell = (value) => (value === undefined ? '' : typeof value === 'string' ? value : JSON.stringify(value));
-    const properties = [['id', 'name', ...fields].join('\t')];
+    await load(itemsFile);
+    const all = (await resolve(build.modules.itemRegistry))[build.registryExports.allItems];
+    const guns = (await resolve(build.modules.guns))[build.registryExports.guns];
+
+    const cell = (value) => (value === undefined ? '' : typeof value === 'string' ? value.replace(/[\t\n\r]/g, ' ') : JSON.stringify(value));
+    const table = (rows, fields) =>
+      [fields.join('\t'), ...rows.map((row) => fields.map((f) => cell(row[f])).join('\t'))];
+
+    const metadata = registry[build.registryExports.metadata];
+    const blockRows = [];
     for (let id = 1; id <= build.maxBlockId; id++) {
-      const meta = registry[build.registryExports.metadata][id];
+      const meta = metadata[id];
       if (!meta || meta.id !== id) throw new Error('no metadata for block id ' + id);
-      properties.push([id, blocks[id], ...fields.map((f) => cell(meta[f]))].join('\t'));
+      blockRows.push({ ...meta, name: blocks[id], rootName: meta.meta && meta.meta.rootName });
     }
-    return { blocks, types, properties };
+
+    // Everything past the block IDs is an item. Drop fields that only drive drawing.
+    const drawing = new Set(['meta', 'atlasIdx', 'textureInfo', 'texturePerSide', 'dF', 'Ix', 'HT', 'Kx', 'cS', 'transTex',
+      'customModelInfo', 'customPlanesInfo', 'connectedTexture', 'unjoinedTextures', 'rotationsShareMaterials']);
+    // The table is keyed by ID and again by name; keep one row per ID.
+    const byId = new Map();
+    for (const item of Object.values(all)) {
+      const seen = byId.get(item.id);
+      if (seen && seen.name !== item.name) throw new Error('two names for item id ' + item.id);
+      byId.set(item.id, item);
+    }
+    const itemRows = [...byId.values()]
+      .filter((item) => item.id > build.maxBlockId)
+      .sort((x, y) => x.id - y.id)
+      .map((item) => ({
+        ...item,
+        rootName: item.meta && item.meta.rootName,
+        displayName: item.displayName && item.displayName.translationKey,
+        description: item.description && item.description.translationKey,
+      }));
+    const itemFields = [...new Set(itemRows.flatMap((row) => Object.keys(row)))].filter((f) => !drawing.has(f));
+    const first = ['id', 'name', 'rootName', 'type'];
+    const gunRows = Object.entries(guns).map(([name, stats]) => ({ name, ...stats }));
+
+    return {
+      blocks,
+      types,
+      properties: table(blockRows, ['id', 'name', 'rootName', 'ttb', 'harvestType', 'harvestLevel', 'drops', 'specialToolDrop',
+        'specialToolBonusDrops', 'model', 'solid', 'stackable', 'soundType', 'stoodOnSpeedMultiplier', 'surfaceVelocity',
+        'climbableInside', 'onMinedAura', 'damage']),
+      items: table(itemRows, [...first, ...itemFields.filter((f) => !first.includes(f)).sort()]),
+      guns: table(gunRows, [...new Set(gunRows.flatMap((row) => Object.keys(row)))]),
+    };
   }, input);
 }
 
@@ -184,11 +228,13 @@ async function main() {
       return route.fulfill({ contentType: 'text/javascript', body: fs.readFileSync(file) });
     });
     await page.goto('https://offline.invalid/');
-    const { blocks, types, properties } = await runInPage(page);
+    const { blocks, types, properties, items, guns } = await runInPage(page);
+    fs.writeFileSync(path.join(data, 'items.tsv'), items.join('\n') + '\n');
+    fs.writeFileSync(path.join(data, 'guns.tsv'), guns.join('\n') + '\n');
     fs.writeFileSync(path.join(data, 'block-properties.tsv'), properties.join('\n') + '\n');
     fs.writeFileSync(path.join(data, 'block-ids.tsv'), 'id\tname\n' + blocks.map((n, id) => `${id}\t${n}`).join('\n') + '\n');
     const api = writeApi(types);
-    console.log(`blocks ${blocks.length}`, api);
+    console.log(`blocks ${blocks.length}, items ${items.length - 1}, guns ${guns.length - 1}`, api);
   } finally {
     await browser.close();
   }

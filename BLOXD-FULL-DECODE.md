@@ -44,6 +44,7 @@ Earlier versions of this document got these wrong:
 20. What the scrambled names do
 21. Shader declarations
 22. Trait tables
+23. Items, guns and more block fields
 
 Not included: exact memory positions or layouts of players and entities, and a byte map of each message.
 
@@ -403,8 +404,8 @@ Kinds of messages only. No byte layouts.
 **[Confirmed]** The site ships its own manual inside chunks 119 and 123. Press **F8** in a custom world to open World Code.
 
 - **At least 227 functions**, such as `setBlock`, `giveItem`, `applyEffect`, `playSound`, `raycastForBlock`, `setChunkAsSchematic` and `promptProductPurchase`.
-- **86 events** you can react to, such as `tick`, `onPlayerJoin`, `onPlayerChangeBlock`, `onPlayerAttack`, `onChunkLoaded` and `doPeriodicSave`.
-- **135 player options**, **19 settings for how one player sees another**, **66 mob settings** and about **35 vehicle settings**.
+- **86 events** (87 in the 23 December build) you can react to, such as `tick`, `onPlayerJoin`, `onPlayerChangeBlock`, `onPlayerAttack`, `onChunkLoaded` and `doPeriodicSave`.
+- **135 player options** (136 in the 23 December build), **19 settings for how one player sees another**, **66 mob settings** and about **35 vehicle settings**.
 - Saved data: per lobby and per player.
 - Guides for teams, map voting, shopkeepers, dialogue, schematics, and selling products or memberships.
 - The editor uses the real TypeScript compiler, plus an AI helper panel for world code.
@@ -2032,7 +2033,7 @@ Same build as section 18.
 - `tools/funcmap.py` also writes pseudocode for every module to `site/decompiled/`. It's about 380 MB of bloxd's own code, so it isn't committed. The names in it are numbers, not the originals.
 
 ### Block properties
-**[Confirmed]** `data/block-properties.tsv` lists, for block IDs 1 to 11,222: break time (`ttb`), tool type, tool level, drops, model, solidity and walking speed multiplier. An empty cell means bloxd's table doesn't set it, not that it's zero or false.
+**[Confirmed]** `data/block-properties.tsv` lists, for block IDs 1 to 11,222: break time (`ttb`), tool type, tool level, drops, model, solidity and walking speed multiplier. Section 23 lists the other columns. An empty cell means bloxd's table doesn't set it, not that it's zero or false.
 
 ---
 
@@ -2051,7 +2052,7 @@ Same build. The JavaScript glue beside each module says what its short names are
 |---|---|
 | `js_callers` | **[Confirmed]** For exports, the JavaScript functions that call it |
 | `browser_calls` | **[Confirmed]** Browser names reached by the imports this function calls directly |
-| `only_caller_file` | **[Guess]** For a function with no location of its own: every direct caller has one, and they all point to this one file. 462 functions. Calls through a table aren't counted |
+| `only_caller_file` | **[Guess]** For a function with no location of its own: every direct caller belongs to this one file, either by its own location or by an earlier hint, so hints follow call chains. 614 functions. Calls through a table aren't counted |
 
 ---
 
@@ -2075,3 +2076,16 @@ Same build. Rust calls trait methods through a table in the data section: `[drop
 - **[Guess]** `data/vtables.tsv` lists 509 places that fit this layout and whose address the code loads. The match is a heuristic: two tables that sit together can be read as one long one, and ordinary data can look like a table.
 - `methods` are function indices, the same ones `data/functions/` uses.
 - `method_source_files` names the files from any method's panic locations, standard library left out. 72 tables have one. It hints at which type a table belongs to.
+
+---
+
+<!-- from tools/extract.js -->
+## Items, guns and more block fields
+
+Same build. These come from running bloxd's own registries in an offline page.
+
+- **[Confirmed]** `data/items.tsv` lists 1,572 items, IDs 11,223 to 12,794, straight after the blocks. Types: 880 `Item`, 283 `Chargeable`, 147 `Tool`, 95 `Armour`, 80 `GrayscaleArmour`, 39 `FullAuto`, 36 `Gun`, 12 `Directional`. Columns that only control drawing are left out.
+- **[Confirmed]** `data/guns.tsv` lists the stats of 18 guns: damage, fire rate, reload time, clip size, spread and recoil.
+- **[Confirmed]** `data/block-properties.tsv` now also has the parent block (`rootName`), special tool drops, stacking, sounds, surface speed, climbing, aura and damage.
+- These are the defaults in the page's files. A custom game or the server can change them.
+- **[Unknown]** The main game's crafting recipes. No fixed recipe table turned up in the downloaded files.

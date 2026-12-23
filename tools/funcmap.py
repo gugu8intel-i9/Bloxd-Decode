@@ -149,15 +149,35 @@ def read_glue(name, column):
     return {(row[0], int(row[1])): row[column] for row in rows}
 
 
-def only_caller_file(index, functions, called_by):
-    """The one bloxd source file shared by every direct caller, if there is one."""
-    files = set()
-    for caller in called_by.get(index, ()):
-        own = {p for p in functions[caller]["sources"] if not p.startswith("std:") and "-" not in p.split("/")[0]}
-        if not own:
-            return ""
-        files |= own
-    return files.pop() if len(files) == 1 else ""
+def own_files(function):
+    """bloxd's own source files a function refers to: no std:, no crates."""
+    return {p for p in function["sources"] if not p.startswith("std:") and "-" not in p.split("/")[0]}
+
+
+def caller_files(functions, called_by):
+    """File hints for functions with no location: index -> the one file all direct callers belong to.
+
+    A caller belongs to a file through its own location or through an earlier
+    hint, so hints follow call chains until nothing changes.
+    """
+    hints = {}
+    changed = True
+    while changed:
+        changed = False
+        for index, function in functions.items():
+            if function["sources"] or index in hints:
+                continue
+            files = set()
+            for caller in called_by.get(index, ()):
+                known = own_files(functions[caller]) or ({hints[caller]} if caller in hints else set())
+                if not known:
+                    files = set()
+                    break
+                files |= known
+            if len(files) == 1:
+                hints[index] = files.pop()
+                changed = True
+    return hints
 
 
 def main():
@@ -193,6 +213,7 @@ def main():
             for target in function["calls"]:
                 if target != index:
                     called_by[target].add(index)
+        hints = caller_files(functions, called_by)
         rows = ["index\texport\tjs_callers\twat_lines\tcalls\tcalled_by\tbrowser_calls\tsource_locations\tonly_caller_file\tmessages"]
         for index, function in sorted(functions.items()):
             sources = "; ".join(f"{p}:{','.join(map(str, sorted(n)))}" for p, n in sorted(function["sources"].items()))
@@ -201,13 +222,12 @@ def main():
                 str(index), ",".join(exports.get(index, [])), js_exports.get((name, index), ""),
                 str(function["lines"]), str(len(function["calls"])), str(len(called_by.get(index, ()))),
                 " | ".join(browser), sources,
-                "" if sources else only_caller_file(index, functions, called_by),
+                hints.get(index, ""),
                 " | ".join(sorted(function["messages"])[:4])]))
         with open(os.path.join(OUT, name + ".tsv"), "w", encoding="utf-8") as handle:
             handle.write("\n".join(rows) + "\n")
         located = sum(1 for f in functions.values() if f["sources"])
-        hinted = sum(1 for i, f in functions.items() if not f["sources"] and only_caller_file(i, functions, called_by))
-        summary.append((name, len(functions), located, hinted))
+        summary.append((name, len(functions), located, len(hints)))
         print(f"{name}: {len(functions)} functions, {located} with a source location")
     total = [sum(row[i] for row in summary) for i in (1, 2, 3)]
     print(f"total: {total[0]} functions, {total[1]} with a source location, {total[2]} more with one caller file")
