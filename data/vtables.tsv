@@ -1,0 +1,510 @@
+module	address	size	align	drop	methods	method_source_files
+bloxd_wasm_anim	1198880	12	4	232	200 126	
+bloxd_wasm_anim	1205336	12	4	232	205 128	
+bloxd_wasm_anim	1206004	4	4		249 249 249	
+bloxd_wasm_anim	1210524	12	4	232	200 126	
+bloxd_wasm_anim	1211268	12	4	232	200 126 251	
+bloxd_wasm_anim	1211292	8	4		246 214 245 256	
+bloxd_wasm_anim	1211320	16	4	230	220 147 166 260	
+bloxd_wasm_anim	1211636	8	4		240	
+bloxd_wasm_anim	1211668	12	4	232	239	
+bloxd_wasm_anim	1211820	12	4	232	206 129	
+bloxd_wasm_models	1057752	12	4	263	227 116	
+bloxd_wasm_models	1058312	12	4	263	228 117	
+bloxd_wasm_models	1130096	12	4	263	223 115	
+bloxd_wasm_models	1130216	12	4	263	227 116 285	
+bloxd_wasm_models	1130240	8	4		265 241 276 289	
+bloxd_wasm_models	1130268	16	4	263	240 140 176 292	
+bloxd_wasm_models	1130440	8	4		270	
+bloxd_wasm_models	1130472	12	4	263	271	
+bloxd_wasm_recorder	1117084	12	4	394	302 99	
+bloxd_wasm_recorder	1117500	4	4		281 281 281	
+bloxd_wasm_recorder	1117524	4	4		289 289 289	
+bloxd_wasm_recorder	1117592	12	4		354 354	
+bloxd_wasm_recorder	1119172	4	4		319	
+bloxd_wasm_recorder	1119188	4	4		320	
+bloxd_wasm_recorder	1119268	8	4	366	382	
+bloxd_wasm_recorder	1119284	8	4	360	383	
+bloxd_wasm_recorder	1121700	12	4	367	263 85 390	
+bloxd_wasm_recorder	1121724	8	4		386 310 385 410	
+bloxd_wasm_recorder	1121752	16	4	362	321 139 209 414	
+bloxd_wasm_recorder	1122068	8	4		376	
+bloxd_wasm_recorder	1122112	12	4	367	375	
+bloxd_wasm_recorder	1122280	12	4	367	270 86	
+bloxd_wasm_recorder	1122456	12	4		39 287 393	
+bloxd_wasm_replay	1050708	0	1		283 283 283	
+bloxd_wasm_replay	1050772	12	4	338	308 202	
+bloxd_wasm_replay	1054676	12	4	338	305 198 350	
+bloxd_wasm_replay	1054700	8	4		348 319 347 360	
+bloxd_wasm_replay	1054728	16	4	336	325 236 284 365	
+bloxd_wasm_replay	1055044	8	4		343	
+bloxd_wasm_replay	1055076	12	4	338	342	
+bloxd_wasm_replay	1055228	12	4	338	310 203	
+bloxd_wasm_shader_pack	1055764	12	4	250	194 135 266	
+bloxd_wasm_shader_pack	1057216	12	4	250	194 135 267	
+bloxd_wasm_shader_pack	1105664	12	4	250	194 135 268	
+bloxd_wasm_shader_pack	1105688	8	4		265 203 264 276	
+bloxd_wasm_shader_pack	1105716	16	4	248	207 155 169 283	
+bloxd_wasm_shader_pack	1106032	8	4		258	
+bloxd_wasm_shader_pack	1106064	12	4	250	257	
+bloxd_wasm_shader_pack	1106248	12	4	250	197 137	
+bloxd_wasm_textures	1053764	12	4	246	178 110	
+bloxd_wasm_textures	1053948	12	4	246	180 112	
+bloxd_wasm_textures	1057420	12	4	246	178 110	
+bloxd_wasm_textures	1058928	8	4		196	
+bloxd_wasm_textures	1059184	4	4		256 256	
+bloxd_wasm_textures	1059468	1024	1		260 75 75	d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/transform.rs
+bloxd_wasm_textures	1059492	1024	1		139 139 139	d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/transform/palette.rs
+bloxd_wasm_textures	1059516	1024	1		261 81 81	d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/transform.rs
+bloxd_wasm_textures	1059552	4	1		63	
+bloxd_wasm_textures	1059572	1	1		291	
+bloxd_wasm_textures	1060632	4	4		211	
+bloxd_wasm_textures	1060648	4	4		181	
+bloxd_wasm_textures	1067084	12	4	246	178 110 270	
+bloxd_wasm_textures	1067108	8	4		266 197 265 287	
+bloxd_wasm_textures	1067136	16	4	244	205 136 156 293	
+bloxd_wasm_textures	1067452	8	4		258	
+bloxd_wasm_textures	1067484	12	4	246	257	
+bloxd_wasm_textures	1067636	12	4	246	182 113	
+bloxd_wasm_textures	1068136	4	4		121	
+bloxd_wasm_textures	1068152	4	4		122	
+bloxd_wasm_textures	1068188	12	4		55 195 274	
+bloxd_wasm_webgl1	1068288	28	4	3015	1246 3156	
+bloxd_wasm_webgl1	1069332	720	8	2490	317	d/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.106/src/futures/mod.rs p2/canvas.rs p2/scene_surface.rs pm/lib.rs
+bloxd_wasm_webgl1	1069348	360	8	3053	2972 1701	d/index.crates.io-1949cf8c6b5b557f/once_cell-1.21.4/src/lib.rs
+bloxd_wasm_webgl1	1069640	65456	8	1022	314 3088 1573 961 3141 3197 847 3450 1966 3477 3490 3489 880 3449 3447 3446 3445 3444 3448 3253 3273 3016 2784 3308 3465 1557 2199 2450 2451 1144 2461 3431 2275 3284 3443 2349 1740 2501 2367 2368 2005 3274 2902 3307 2340 2866 3466 3261 3477 3464 3134 3478 3477 477 3064 372 1406 3384 1514 1169 405	p1w/gl/mod.rs p1w/gl/program.rs p1w/gl/resource.rs p1w/gl/shared.rs p2/canvas.rs p2/preview_gl.rs p25/objects.rs p7/arena.rs p7/atlas_grid.rs p7/meshes/pipelines.rs p7/terrain/idle_twins.rs p8/handle.rs
+bloxd_wasm_webgl1	1070048	39720	8	1396	1972	
+bloxd_wasm_webgl1	1070228	12	4	3350	3081 2409	
+bloxd_wasm_webgl1	1070436	12	4	3350	3100 2423	
+bloxd_wasm_webgl1	1072012	8	4	3118	2953 2301	p2/preview_gl.rs
+bloxd_wasm_webgl1	1098124	2	2	3393	3393 3393 3393	
+bloxd_wasm_webgl1	1167436	12	4	3350	3081 2409 3410	
+bloxd_wasm_webgl1	1169660	12	4	3350	3394	
+bloxd_wasm_webgl1	1180152	1	1		3322	
+bloxd_wasm_webgl1	1180168	4	4		3309	
+bloxd_wasm_webgl1	1181776	856	8	1533	3453 3453 2841 2841 2897 1207 1009 2949 2302 1495 1359 1082 2677 391 3262	p8/handle.rs p8/table.rs
+bloxd_wasm_webgl1	1181848	784	4	1503	3479 3479 2678 2678 2898 1011 846 2905 2269 1495 1255 918 2691 359 3263	p8/handle.rs p8/table.rs
+bloxd_wasm_webgl1	1181920	516	4	1871	3479 3479 3005 3005 2898 1502 1276 3127 2374 1495 1528 1342 2691 460 3263	p8/handle.rs
+bloxd_wasm_webgl1	1181992	312	4	3206	3479 3479 3236 3236 2898 2322 2095 3242 2504 1495 1806 2135 2691 664 3263	p8/handle.rs
+bloxd_wasm_webgl1	1182064	492	4	2685	3479 3479 3004 3004 2898 1501 1275 3039 2378 1495 1495 1357 2691 461 3263	p8/handle.rs p8/table.rs
+bloxd_wasm_webgl1	1182136	768	4	1580	3479 3479 2733 2733 2898 1061 889 2927 2295 1495 1286 957 2691 367 3263	p8/handle.rs p8/table.rs
+bloxd_wasm_webgl1	1182208	216	4	3267	3479 3479 3376 3376 2898 2877 2802 3311 2038 1495 2016 2764 2691 1141 3263	p8/handle.rs
+bloxd_wasm_webgl1	1182280	600	4	1927	3479 3479 2887 2887 2898 1282 1077 3003 2350 1495 1413 1159 2691 407 3263	p8/handle.rs p8/table.rs
+bloxd_wasm_webgl1	1182352	204	4	3395	3479 3479 3377 3377 2898 2878 2803 3311 2037 1495 2017 2764 2691 1141 3263	p8/handle.rs
+bloxd_wasm_webgl1	1183316	48	4	2839	3341 3433 1765 1818 3043 2210 2544	
+bloxd_wasm_webgl1	1183356	48	4	2840	3340 3433 1663 1818 3044 2209 2503	
+bloxd_wasm_webgl1	1183396	48	4	2839	3339 3433 1765 1818 3043 2208 2543	
+bloxd_wasm_webgl1	1183436	48	4	2884	3338 3433 1830 1818 3082 2315 2493	
+bloxd_wasm_webgl1	1183476	48	4	2839	3342 3433 1664 1818 3043 2210 2544	
+bloxd_wasm_webgl1	1183740	4	4	3367	3312 3243	
+bloxd_wasm_webgl1	1183936	20	4	2694	2703 3468 3268 2808	d/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.106/src/lib.rs
+bloxd_wasm_webgl1	1184240	4	4		2537	
+bloxd_wasm_webgl1	1184488	12	4	3350	3101 2426	
+bloxd_wasm_webgl1	1187928	0	1		3484 3484	
+bloxd_wasm_webgl1	1187948	8	4		3072 3112	
+bloxd_wasm_webgl1	1187968	4	4		3414	
+bloxd_wasm_webgl1	1188028	4	4		3414	
+bloxd_wasm_webgl1	1188408	4	4		3438 3438	
+bloxd_wasm_webgl1	1188428	8	4		2737 2751	
+bloxd_wasm_webgl1	1189256	16	4	3211	3207	
+bloxd_wasm_webgl1	1189328	180	4		2455 2514 2665 2427 2059 2317 3067 3094 3415 3378 1356 3294 2270 2205 3222 2394 3157 2672 3150 1661 1958 362 2595 3458 2395 2221	
+bloxd_wasm_webgl1	1189444	180	4		1644 1923 3470 3286 3149	
+bloxd_wasm_webgl1	1189476	296	8		3396 3143 3221 3353 3113 3459 3471 1911 2325 3328 1453 882 791 3387 3472 3473 3397 3474 2851 3329	
+bloxd_wasm_webgl1	1189568	8	4		673	ps/items_ports/audio.rs
+bloxd_wasm_webgl1	1189584	160	4		519 3075	
+bloxd_wasm_webgl1	1189604	16	4		542	
+bloxd_wasm_webgl1	1189636	12	4	3330	3068 2371 3417	
+bloxd_wasm_webgl1	1189804	8	4		3117 3485	
+bloxd_wasm_webgl1	1189824	120	8	3046	3192 3486	
+bloxd_wasm_webgl1	1189844	80	8		3183 3487	
+bloxd_wasm_webgl1	1189864	12	4		3386 2486	
+bloxd_wasm_webgl1	1189884	4	4		3438 3438	
+bloxd_wasm_webgl1	1189904	8	4		2737 2751	
+bloxd_wasm_webgl1	1189924	8	4		3388 3388	
+bloxd_wasm_webgl1	1192568	4	4		3438 3438	
+bloxd_wasm_webgl1	1192588	64	4		1181 1271 758 3344	
+bloxd_wasm_webgl1	1192664	0	4		2347 2327 2327 2327	
+bloxd_wasm_webgl1	1192668	4	4		2327 2327 2327	
+bloxd_wasm_webgl1	1193396	12	4	3350	3081 2409 3418	
+bloxd_wasm_webgl1	1193884	24	4		2260 2118	
+bloxd_wasm_webgl1	1230108	8	4		2681 2689	
+bloxd_wasm_webgl1	1230128	8	4		3167 3389 3390	
+bloxd_wasm_webgl1	1230152	8	4		2627 2636	
+bloxd_wasm_webgl1	1230172	8	4		2688 2695	
+bloxd_wasm_webgl1	1230192	8	4		2619 2628	
+bloxd_wasm_webgl1	1230212	8	4		3151 3152	
+bloxd_wasm_webgl1	1230232	40	4	3357	3181	
+bloxd_wasm_webgl1	1230848	8	4		3136 3120	
+bloxd_wasm_webgl1	1231580	52	4	3049	3187	
+bloxd_wasm_webgl1	1231628	12	4	3331	2828	
+bloxd_wasm_webgl1	1231644	36	4	3245	3191	
+bloxd_wasm_webgl1	1231660	32	4	3225	3180	
+bloxd_wasm_webgl1	1231676	40	4	3132	3193	
+bloxd_wasm_webgl1	1231692	16	4	3331	2775	
+bloxd_wasm_webgl1	1231708	56	4	3049	3177	
+bloxd_wasm_webgl1	1231724	16	8		2939	
+bloxd_wasm_webgl1	1231740	24	4	3331	3182	
+bloxd_wasm_webgl1	1231756	40	4	3145	3184	
+bloxd_wasm_webgl1	1231804	36	4	3131	3186	
+bloxd_wasm_webgl1	1231820	44	4	2629	3179	
+bloxd_wasm_webgl1	1231836	4	4		3153	
+bloxd_wasm_webgl1	1231852	12	4		3116	
+bloxd_wasm_webgl1	1231868	16	4		3086	
+bloxd_wasm_webgl1	1231884	24	4		3190	
+bloxd_wasm_webgl1	1231900	16	4		3086	
+bloxd_wasm_webgl1	1231916	28	4	3331	3189	
+bloxd_wasm_webgl1	1231932	24	4	3350	3174	
+bloxd_wasm_webgl1	1231948	12	4		3116	
+bloxd_wasm_webgl1	1231964	20	4	3331	3175	
+bloxd_wasm_webgl1	1231980	4	4		3153	
+bloxd_wasm_webgl1	1232080	40	8		3491 2150	p2e/body.rs
+bloxd_wasm_webgl1	1232180	60	4	3060	3173	
+bloxd_wasm_webgl1	1232196	36	4	3137	3178	
+bloxd_wasm_webgl1	1232312	32	4	3227	3176	
+bloxd_wasm_webgl1	1232328	24	4	3358	3185 2845 556 1193 1988 340 2297 952 1001 855 1083 1687 1273 1881 1182 1859 2805 1772	
+bloxd_wasm_webgl1	1232416	28	4	3333	3188	
+bloxd_wasm_webgl1	1232432	16	4	3331	2775	
+bloxd_wasm_webgl1	1232624	12	4		3069 3209	
+bloxd_wasm_webgl1	1232644	20	4		2466 2466	
+bloxd_wasm_webgl1	1266604	40	8	1103	502	
+bloxd_wasm_webgl1	1274040	12	4	3345	2682 2768 2768	
+bloxd_wasm_webgl1	1274064	12	4	3345	1801 1868	
+bloxd_wasm_webgl1	1459928	0	1	3372	3372 3372	
+bloxd_wasm_webgl1	1460264	0	1	3372	3372 3372	
+bloxd_wasm_webgl1	1528360	4	4		2525	
+bloxd_wasm_webgl1	1528396	12	4		1529 3138 3423	
+bloxd_wasm_webgl1	1530380	428	4	3383	2347 2922	
+bloxd_wasm_webgl1	1530384	4	4	3367	2922	
+bloxd_wasm_webgl1	1531028	8	4		3398	
+bloxd_wasm_webgl1	1708296	4	4	3314	3125 1980	d/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.106/src/futures/queue.rs d/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.106/src/futures/task/singlethread.rs
+bloxd_wasm_webgl1	1870840	4	4		3079 3079 3079	
+bloxd_wasm_webgl1	1870864	4	4		2293 2294	
+bloxd_wasm_webgl1	1889764	12	4	3320	3270 2609	p1w/gl_host.rs
+bloxd_wasm_webgl1	1889784	4	4	3320	3230 3348	
+bloxd_wasm_webgl1	1889804	12	4	3350	3081 2409	
+bloxd_wasm_webgl1	1892644	12	4	3350	3081 2409	
+bloxd_wasm_webgl1	1893040	0	1		3373	
+bloxd_wasm_webgl1	1893092	12	4	3350	3104 2432 3426	
+bloxd_wasm_webgl1	2164928	12	4	3350	3081 2409 3427	
+bloxd_wasm_webgl1	2170072	12	4	3350	3104 2432 3428	
+bloxd_wasm_webgl1	2171752	4	4		3309	
+bloxd_wasm_webgl1	2171768	12	4	3350	3105 2433 3429	
+bloxd_wasm_webgl1	2171792	8	4		3359 3194 3399 3442	
+bloxd_wasm_webgl1	2171820	16	4	3345	3168 2675 2929 3450	
+bloxd_wasm_webgl1	2171992	8	4		3381	
+bloxd_wasm_webgl1	2172036	12	4	3350	3382	
+bloxd_wasm_webgl	1070332	28	4	3171	1171 3319	
+bloxd_wasm_webgl	1071376	8	4	3451	3110	
+bloxd_wasm_webgl	1071392	8	4	3451	3110	
+bloxd_wasm_webgl	1071408	736	8	2605	335	d/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.106/src/futures/mod.rs p2/canvas.rs p2/scene_surface.rs pl/lib.rs
+bloxd_wasm_webgl	1071424	368	8	3211	3125 1789	d/index.crates.io-1949cf8c6b5b557f/once_cell-1.21.4/src/lib.rs
+bloxd_wasm_webgl	1071716	65776	8	1010	329 3230 1617 962 2218 3360 784 3362 1607 3655 2493 770 1343 3626 3624 3623 3622 3621 3625 3417 3439 3172 2008 3482 3642 1634 2313 2566 2567 1199 2578 3607 2390 3452 3620 2465 1828 2617 2483 2484 2114 3440 3051 3481 2474 3013 3644 3185 3643 3641 3297 3656 3608 504 3222 396 1468 3560 1583 1094 464	p1w/gl/mod.rs p1w/gl/program.rs p1w/gl/resource.rs p1w/gl/shared.rs p1y/program.rs p2/canvas.rs p2/preview_gl.rs p25/objects.rs p7/arena.rs p7/atlas_grid.rs p7/meshes/pipelines.rs p7/meshes/warm_lists.rs p7/terrain/idle_twins.rs p8/handle.rs
+bloxd_wasm_webgl	1072124	39800	8	1458	1496	
+bloxd_wasm_webgl	1072376	12	4	3526	3240 2525	
+bloxd_wasm_webgl	1072584	12	4	3526	3259 2540	
+bloxd_wasm_webgl	1074176	8	4	3280	3104 2417	p2/preview_gl.rs
+bloxd_wasm_webgl	1100292	2	2	3569	3569 3569 3569	
+bloxd_wasm_webgl	1170208	8	4		3569	
+bloxd_wasm_webgl	1170276	12	4	3526	3240 2525 3586	
+bloxd_wasm_webgl	1170824	12	4	3526	3570	
+bloxd_wasm_webgl	1185620	1	1		3498	
+bloxd_wasm_webgl	1185636	4	4		3483	
+bloxd_wasm_webgl	1187344	856	8	1610	3629 3629 2988 2988 3045 1262 1050 3100 2418 1562 1418 1137 2807 413 3428	p8/handle.rs p8/table.rs
+bloxd_wasm_webgl	1187416	784	4	1569	3658 3658 2808 2808 3046 1053 876 3053 2384 1562 1305 954 2821 379 3429	p8/handle.rs p8/table.rs
+bloxd_wasm_webgl	1187488	516	4	1974	3658 3658 3162 3162 3046 1568 1327 3290 2490 1562 1604 1398 2821 486 3429	p8/handle.rs
+bloxd_wasm_webgl	1187560	312	4	3369	3658 3658 3399 3399 3046 2440 2207 3405 2620 1562 1899 2249 2821 695 3429	p8/handle.rs
+bloxd_wasm_webgl	1187632	492	4	2815	3658 3658 3161 3161 3046 1567 1326 3195 2495 1562 1562 1415 2821 487 3429	p8/handle.rs p8/table.rs
+bloxd_wasm_webgl	1187704	768	4	1657	3658 3658 2869 2869 3046 1113 925 3076 2411 1562 1337 998 2821 388 3429	p8/handle.rs p8/table.rs
+bloxd_wasm_webgl	1187776	216	4	3433	3658 3658 3551 3551 3046 3025 2944 3485 2149 1562 2125 2899 2821 1196 3429	p8/handle.rs
+bloxd_wasm_webgl	1187848	600	4	2035	3658 3658 3036 3036 3046 1333 1132 3160 2466 1562 1474 1211 2821 431 3429	p8/handle.rs p8/table.rs
+bloxd_wasm_webgl	1187920	204	4	3571	3658 3658 3552 3552 3046 3026 2945 3485 2148 1562 2126 2899 2821 1196 3429	p8/handle.rs
+bloxd_wasm_webgl	1188872	48	4	2986	3517 3611 1856 1912 3200 2325 2659	
+bloxd_wasm_webgl	1188912	48	4	2987	3516 3611 1746 1912 3201 2324 2619	
+bloxd_wasm_webgl	1188952	48	4	2986	3515 3611 1856 1912 3200 2323 2658	
+bloxd_wasm_webgl	1188992	48	4	3032	3514 3611 1927 1912 3241 2431 2608	
+bloxd_wasm_webgl	1189032	48	4	2986	3518 3611 1747 1912 3200 2325 2659	
+bloxd_wasm_webgl	1189292	4	4	3543	3486 3406	
+bloxd_wasm_webgl	1189488	20	4	2824	2833 3646 3434 2950	d/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.106/src/lib.rs
+bloxd_wasm_webgl	1189792	4	4		2651	
+bloxd_wasm_webgl	1190040	12	4	3526	3260 2543	
+bloxd_wasm_webgl	1193480	0	1		3663 3663	
+bloxd_wasm_webgl	1193500	8	4		3231 3272	
+bloxd_wasm_webgl	1193520	4	4		3590	
+bloxd_wasm_webgl	1193580	4	4		3590	
+bloxd_wasm_webgl	1193960	4	4		3616 3616	
+bloxd_wasm_webgl	1193980	8	4		2873 2886	
+bloxd_wasm_webgl	1194808	16	4	3374	3370	
+bloxd_wasm_webgl	1194880	180	4		2571 2630 2793 2544 2170 2433 3225 3253 3591 3553 1414 3466 2385 2320 3385 2510 3320 2802 3313 1744 2070 383 2717 3634 2511 2339	
+bloxd_wasm_webgl	1194996	180	4		1720 2032 3648 3454 3312	
+bloxd_wasm_webgl	1195028	296	8		3572 3306 3384 3529 3273 3635 3649 2018 2443 3504 1514 916 826 3563 3650 3651 3573 3652 2998 3505	
+bloxd_wasm_webgl	1195120	8	4		706	ps/items_ports/audio.rs
+bloxd_wasm_webgl	1195136	160	4		549 3234	
+bloxd_wasm_webgl	1195156	16	4		570	
+bloxd_wasm_webgl	1195188	12	4	3506	3226 2487 3593	
+bloxd_wasm_webgl	1195356	8	4		3278 3664	
+bloxd_wasm_webgl	1195376	120	8	3203	3356 3665	
+bloxd_wasm_webgl	1195396	80	8		3347 3666	
+bloxd_wasm_webgl	1195416	12	4		3562 2602	
+bloxd_wasm_webgl	1195436	4	4		3616 3616	
+bloxd_wasm_webgl	1195456	8	4		2873 2886	
+bloxd_wasm_webgl	1195476	8	4		3564 3564	
+bloxd_wasm_webgl	1198120	4	4		3616 3616	
+bloxd_wasm_webgl	1198140	64	4		1233 1322 791 3520	
+bloxd_wasm_webgl	1198216	0	4		2464 2445 2445 2445	
+bloxd_wasm_webgl	1198220	4	4		2445 2445 2445	
+bloxd_wasm_webgl	1198948	12	4	3526	3240 2525 3594	
+bloxd_wasm_webgl	1199436	24	4		2377 2233	
+bloxd_wasm_webgl	1235660	8	4		2811 2819	
+bloxd_wasm_webgl	1235680	8	4		3330 3565 3566	
+bloxd_wasm_webgl	1235704	8	4		2750 2760	
+bloxd_wasm_webgl	1235724	8	4		2818 2825	
+bloxd_wasm_webgl	1235744	8	4		2742 2751	
+bloxd_wasm_webgl	1235764	8	4		3314 3315	
+bloxd_wasm_webgl	1235784	40	4	3533	3345	
+bloxd_wasm_webgl	1236400	8	4		3299 3282	
+bloxd_wasm_webgl	1237132	52	4	3206	3351	
+bloxd_wasm_webgl	1237180	12	4	3507	2973	
+bloxd_wasm_webgl	1237196	36	4	3408	3355	
+bloxd_wasm_webgl	1237212	32	4	3388	3344	
+bloxd_wasm_webgl	1237228	40	4	3295	3357	
+bloxd_wasm_webgl	1237244	16	4	3507	2915	
+bloxd_wasm_webgl	1237260	56	4	3206	3341	
+bloxd_wasm_webgl	1237276	16	8		3089	
+bloxd_wasm_webgl	1237292	24	4	3507	3346	
+bloxd_wasm_webgl	1237308	40	4	3308	3348	
+bloxd_wasm_webgl	1237356	36	4	3294	3350	
+bloxd_wasm_webgl	1237372	44	4	2752	3343	
+bloxd_wasm_webgl	1237388	4	4		3316	
+bloxd_wasm_webgl	1237404	12	4		3277	
+bloxd_wasm_webgl	1237420	16	4		3245	
+bloxd_wasm_webgl	1237436	24	4		3354	
+bloxd_wasm_webgl	1237452	16	4		3245	
+bloxd_wasm_webgl	1237468	28	4	3507	3353	
+bloxd_wasm_webgl	1237484	24	4	3526	3338	
+bloxd_wasm_webgl	1237500	12	4		3277	
+bloxd_wasm_webgl	1237516	20	4	3507	3339	
+bloxd_wasm_webgl	1237532	4	4		3316	
+bloxd_wasm_webgl	1237632	40	8		3669 2263	p2e/body.rs
+bloxd_wasm_webgl	1237732	60	4	3218	3337	
+bloxd_wasm_webgl	1237748	36	4	3300	3342	
+bloxd_wasm_webgl	1237864	32	4	3390	3340	
+bloxd_wasm_webgl	1237880	24	4	3534	3349 2992 586 1245 2099 359 2413 993 1042 885 1138 1773 1325 1984 1234 1960 2947 1862	
+bloxd_wasm_webgl	1237968	28	4	3509	3352	
+bloxd_wasm_webgl	1237984	16	4	3507	2915	
+bloxd_wasm_webgl	1238176	12	4		3227 3372	
+bloxd_wasm_webgl	1238196	20	4		2583 2583	
+bloxd_wasm_webgl	1270128	40	8	1159	531	
+bloxd_wasm_webgl	1277568	12	4	3521	2812 2904 2904	
+bloxd_wasm_webgl	1277592	12	4	3521	1893 1970	
+bloxd_wasm_webgl	1463376	0	1	3548	3548 3548	
+bloxd_wasm_webgl	1463700	0	1	3548	3548 3548	
+bloxd_wasm_webgl	1531792	4	4		2640	
+bloxd_wasm_webgl	1531828	12	4		1605 3301 3599	
+bloxd_wasm_webgl	1531852	8	4		3562	
+bloxd_wasm_webgl	1533832	4	4	3543	3069	
+bloxd_wasm_webgl	1534548	8	4		3574	
+bloxd_wasm_webgl	1713100	4	4	3488	3288 2092	d/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.106/src/futures/queue.rs d/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.106/src/futures/task/singlethread.rs
+bloxd_wasm_webgl	1875640	4	4		3238 3238 3238	
+bloxd_wasm_webgl	1875664	4	4		2408 2409	
+bloxd_wasm_webgl	1975488	4	4		2651	
+bloxd_wasm_webgl	1975504	4	4		2640	
+bloxd_wasm_webgl	1975560	8	4		2654	
+bloxd_wasm_webgl	1975576	12	4		2736	
+bloxd_wasm_webgl	1975592	1	1		3495	
+bloxd_wasm_webgl	1975608	1	1		3494	
+bloxd_wasm_webgl	1975624	4	4		2885	
+bloxd_wasm_webgl	1975640	4	4		2007	
+bloxd_wasm_webgl	1975744	12	4	3496	3436 2731	p1w/gl_host.rs
+bloxd_wasm_webgl	1975764	4	4	3496	3393 3524	
+bloxd_wasm_webgl	1975792	12	4	3526	3240 2525	
+bloxd_wasm_webgl	1978348	12	4	3526	3240 2525	
+bloxd_wasm_webgl	1978744	0	1		3549	
+bloxd_wasm_webgl	1978884	12	4	3526	3240 2525 3602	
+bloxd_wasm_webgl	3297832	12	4	3526	3240 2525 3604	
+bloxd_wasm_webgl	3300280	4	4		3483	
+bloxd_wasm_webgl	3300296	12	4	3526	3264 2549 3605	
+bloxd_wasm_webgl	3300320	8	4		3535 3358 3575 3619	
+bloxd_wasm_webgl	3300348	16	4	3521	3332 2805 3079 3638	
+bloxd_wasm_webgl	3300520	8	4		3557	
+bloxd_wasm_webgl	3300564	12	4	3526	3558	
+bloxd_wasm_webgpu	1077172	216	8	3129	1422 3452	
+bloxd_wasm_webgpu	1078200	8	4	3584	3235	
+bloxd_wasm_webgpu	1078216	8	4	3584	3235	
+bloxd_wasm_webgpu	1078232	2576	8	2721	486	d/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.106/src/futures/mod.rs p1w/wgpu_host.rs p2/canvas.rs p2/scene_surface.rs patches/wgpu/src/api/instance.rs patches/wgpu/src/backend/webgpu.rs patches/wgpu/src/util/init.rs pn/lib.rs
+bloxd_wasm_webgpu	1078248	1288	8	3338	3250 1912	d/index.crates.io-1949cf8c6b5b557f/once_cell-1.21.4/src/lib.rs
+bloxd_wasm_webgpu	1078584	90592	8	1118	429 3374 1712 592 2348 3494 965 3770 2302 1593 2565 748 1460 3769 3767 3766 3765 3764 3768 3550 3571 3295 2093 3614 3788 1744 2415 2681 2682 1307 2695 3750 2505 3585 3763 2574 1952 2734 2593 2594 2617 3572 3173 3613 2722 3131 3790 3309 3789 3787 3427 3802 3801 569 3349 540 1539 3699 1695 1523 548	p25/objects.rs p7/arena.rs p7/atlas_grid.rs p7/meshes/pack_pipelines.rs p7/meshes/pipelines.rs p7/meshes/scene/pack_front.rs p7/terrain/idle_twins.rs p7/terrain/pipelines.rs p7/terrain/warm.rs p8/handle.rs
+bloxd_wasm_webgpu	1078988	56272	8	1771	1609	
+bloxd_wasm_webgpu	1079036	4	4	3575	3439 3409	
+bloxd_wasm_webgpu	1079056	4	4	3575	3438 3408	
+bloxd_wasm_webgpu	1079228	12	4	3660	3367 2638	
+bloxd_wasm_webgpu	1079416	12	4	3660	3388 2655	
+bloxd_wasm_webgpu	1080252	808	8	3072	462	p1w/wgpu_host.rs p2/canvas.rs patches/wgpu/src/api/instance.rs
+bloxd_wasm_webgpu	1081012	12	4	3660	3389 2656	
+bloxd_wasm_webgpu	1107148	2	2	3708	3708 3708 3708	
+bloxd_wasm_webgpu	1172524	20	4	3223	1767	p1w/wgpu_backend/error_scope.rs
+bloxd_wasm_webgpu	1180312	8	4		3708	
+bloxd_wasm_webgpu	1180380	12	4	3660	3367 2638 3730	
+bloxd_wasm_webgpu	1181072	12	4	3660	3709	
+bloxd_wasm_webgpu	1353228	32	8		1344	
+bloxd_wasm_webgpu	1365068	1	1		3631	
+bloxd_wasm_webgpu	1365084	4	4		3615	
+bloxd_wasm_webgpu	1366792	856	8	1719	3773 3773 3106 3106 3166 1372 1154 3227 2529 1673 1529 1241 2934 504 3558	p8/handle.rs p8/table.rs
+bloxd_wasm_webgpu	1366864	784	4	1681	3805 3805 2935 2935 3167 1156 973 3178 2500 1673 1421 1048 2948 471 3559	p8/handle.rs p8/table.rs
+bloxd_wasm_webgpu	1366936	516	4	2092	3805 3805 3285 3285 3167 1680 1442 3419 2601 1673 1714 1509 2948 579 3559	p8/handle.rs
+bloxd_wasm_webgpu	1367008	312	4	3502	3805 3805 3530 3530 3167 2549 2329 3538 2737 1673 2024 2370 2948 788 3559	p8/handle.rs
+bloxd_wasm_webgpu	1367080	492	4	2943	3805 3805 3284 3284 3167 1679 1441 3319 2605 1673 1673 1526 2948 580 3559	p8/handle.rs p8/table.rs
+bloxd_wasm_webgpu	1367152	768	4	1768	3805 3805 2995 2995 3167 1218 1018 3202 2523 1673 1453 1091 2948 478 3559	p8/handle.rs p8/table.rs
+bloxd_wasm_webgpu	1367224	216	4	3565	3805 3805 3687 3687 3167 3145 3062 3617 2268 1673 2242 3024 2948 1302 3559	p8/handle.rs
+bloxd_wasm_webgpu	1367296	600	4	2152	3805 3805 3155 3155 3167 1449 1236 3283 2575 1673 1585 1323 2948 521 3559	p8/handle.rs p8/table.rs
+bloxd_wasm_webgpu	1367368	204	4	3711	3805 3805 3688 3688 3167 3146 3063 3617 2266 1673 2243 3024 2948 1302 3559	p8/handle.rs
+bloxd_wasm_webgpu	1368312	48	4	3104	3652 3752 1977 2037 3326 2446 2784	
+bloxd_wasm_webgpu	1368352	48	4	3105	3651 3752 1862 2037 3327 2445 2736	
+bloxd_wasm_webgpu	1368392	48	4	3104	3650 3752 1977 2037 3326 2444 2783	
+bloxd_wasm_webgpu	1368432	48	4	3150	3649 3752 2050 2037 3368 2541 2727	
+bloxd_wasm_webgpu	1368472	48	4	3104	3653 3752 1863 2037 3326 2446 2784	
+bloxd_wasm_webgpu	1368732	4	4	3682	3618 3539	
+bloxd_wasm_webgpu	1368928	20	4	2951	2960 3792 3566 3068	
+bloxd_wasm_webgpu	1369232	4	4		2777	
+bloxd_wasm_webgpu	1369480	12	4	3660	3390 2660	
+bloxd_wasm_webgpu	1372920	0	1		3810 3810	
+bloxd_wasm_webgpu	1372940	8	4		3357 3400	
+bloxd_wasm_webgpu	1372960	4	4		3735	
+bloxd_wasm_webgpu	1373020	4	4		3735	
+bloxd_wasm_webgpu	1373416	4	4		3758 3758	
+bloxd_wasm_webgpu	1373436	8	4		2999 3012	
+bloxd_wasm_webgpu	1373580	0	1		3778 3778 3778	
+bloxd_wasm_webgpu	1373768	32	8		1663	
+bloxd_wasm_webgpu	1374252	16	4	3507	3503 3459	
+bloxd_wasm_webgpu	1374448	180	4		1841 2148 3794 3587 3444	
+bloxd_wasm_webgpu	1374480	296	8		3712 3434 3515 3663 3401 3779 3795 2137 2552 3639 1627 1009 919 3703 3796 3797 3713 3798 3115 3640	
+bloxd_wasm_webgpu	1374572	8	4		798	ps/items_ports/audio.rs
+bloxd_wasm_webgpu	1374588	160	4		646 3360	
+bloxd_wasm_webgpu	1374608	16	4		668	
+bloxd_wasm_webgpu	1374640	12	4	3641	3352 2597 3738	
+bloxd_wasm_webgpu	1374808	8	4		3405 3811	
+bloxd_wasm_webgpu	1374828	120	8	3329	3489 3812	
+bloxd_wasm_webgpu	1374848	80	8		3480 3813	
+bloxd_wasm_webgpu	1374868	12	4		3702 2718	
+bloxd_wasm_webgpu	1374888	4	4		3758 3758	
+bloxd_wasm_webgpu	1374908	8	4		2999 3012	
+bloxd_wasm_webgpu	1374928	8	4		3704 3704	
+bloxd_wasm_webgpu	1377576	4	4		3666 3666	
+bloxd_wasm_webgpu	1377596	4	4		3780 3780	
+bloxd_wasm_webgpu	1377616	4	4		3758 3758	
+bloxd_wasm_webgpu	1377636	64	4		1345 1438 887 3655	
+bloxd_wasm_webgpu	1377712	0	4		2572 2554 2554 2554	
+bloxd_wasm_webgpu	1377716	4	4		2554 2554 2554	
+bloxd_wasm_webgpu	1378444	12	4	3660	3367 2638 3739	
+bloxd_wasm_webgpu	1378928	24	4		2494 2354	
+bloxd_wasm_webgpu	1415176	8	4		2938 2947	
+bloxd_wasm_webgpu	1415196	8	4		3462 3705 3706	
+bloxd_wasm_webgpu	1415220	8	4		2876 2887	
+bloxd_wasm_webgpu	1415240	8	4		2946 2952	
+bloxd_wasm_webgpu	1415260	8	4		2868 2877	
+bloxd_wasm_webgpu	1415280	8	4		3446 3447	
+bloxd_wasm_webgpu	1415300	40	4	3668	3478	
+bloxd_wasm_webgpu	1415896	8	4		3428 3407	
+bloxd_wasm_webgpu	1416628	52	4	3332	3484	
+bloxd_wasm_webgpu	1416676	12	4	3642	3089	
+bloxd_wasm_webgpu	1416692	36	4	3541	3488	
+bloxd_wasm_webgpu	1416708	32	4	3519	3477	
+bloxd_wasm_webgpu	1416724	40	4	3424	3490	
+bloxd_wasm_webgpu	1416740	16	4	3642	3033	
+bloxd_wasm_webgpu	1416756	56	4	3332	3474	
+bloxd_wasm_webgpu	1416772	16	8		3213	
+bloxd_wasm_webgpu	1416788	24	4	3642	3479	
+bloxd_wasm_webgpu	1416804	40	4	3436	3481	
+bloxd_wasm_webgpu	1416852	36	4	3423	3483	
+bloxd_wasm_webgpu	1416868	44	4	2878	3476	
+bloxd_wasm_webgpu	1416884	4	4		3448	
+bloxd_wasm_webgpu	1416900	12	4		3404	
+bloxd_wasm_webgpu	1416916	16	4		3372	
+bloxd_wasm_webgpu	1416932	24	4		3487	
+bloxd_wasm_webgpu	1416948	16	4		3372	
+bloxd_wasm_webgpu	1416964	28	4	3642	3486	
+bloxd_wasm_webgpu	1416980	24	4	3660	3471	
+bloxd_wasm_webgpu	1416996	12	4		3404	
+bloxd_wasm_webgpu	1417012	20	4	3642	3472	
+bloxd_wasm_webgpu	1417028	4	4		3448	
+bloxd_wasm_webgpu	1417128	40	8		3817 2385	p2e/body.rs
+bloxd_wasm_webgpu	1417228	60	4	3345	3470	
+bloxd_wasm_webgpu	1417244	36	4	3429	3475	
+bloxd_wasm_webgpu	1417360	32	4	3521	3473	
+bloxd_wasm_webgpu	1417376	24	4	3669	3482 3110 684 1359 2216 451 2525 1086 1147 980 1242 1892 1440 2103 1346 2081 3065 1983	
+bloxd_wasm_webgpu	1417464	28	4	3644	3485	
+bloxd_wasm_webgpu	1417480	16	4	3642	3033	
+bloxd_wasm_webgpu	1417672	12	4		3353 3505	
+bloxd_wasm_webgpu	1417692	20	4		2701 2701	
+bloxd_wasm_webgpu	1449620	40	8	1263	622	
+bloxd_wasm_webgpu	1457032	12	4	3656	2939 3028 3028	
+bloxd_wasm_webgpu	1457056	12	4	3656	2018 2091	
+bloxd_wasm_webgpu	1642832	0	1	3684	3684 3684	
+bloxd_wasm_webgpu	1643168	0	1	3684	3684 3684	
+bloxd_wasm_webgpu	1712452	4	4		2759	
+bloxd_wasm_webgpu	1712500	12	4		1715 3430 3743	
+bloxd_wasm_webgpu	1891976	4	4	3619	3416 2211	d/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.106/src/futures/queue.rs d/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.106/src/futures/task/singlethread.rs
+bloxd_wasm_webgpu	2054528	4	4		3364 3364 3364	
+bloxd_wasm_webgpu	2054552	4	4		2521 2522	
+bloxd_wasm_webgpu	2065752	4	4	3588	3172	
+bloxd_wasm_webgpu	2065768	4	4	3584	3542	
+bloxd_wasm_webgpu	2065784	60	4	3336	1348	d/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.106/src/futures/mod.rs p1w/wgpu_backend/compile_chain.rs
+bloxd_wasm_webgpu	2065800	60	4	3336	1348	d/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.106/src/futures/mod.rs p1w/wgpu_backend/compile_chain.rs
+bloxd_wasm_webgpu	2065832	28	4	3683	3637 1818	d/index.crates.io-1949cf8c6b5b557f/once_cell-1.21.4/src/lib.rs
+bloxd_wasm_webgpu	2065852	28	4	3683	3636 1817	d/index.crates.io-1949cf8c6b5b557f/once_cell-1.21.4/src/lib.rs
+bloxd_wasm_webgpu	2065872	20	4	3223	1770	p1w/wgpu_backend/error_scope.rs
+bloxd_wasm_webgpu	2066880	12	4	3373	1709	d/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.106/src/futures/mod.rs p1w/wgpu_backend/error_scope.rs
+bloxd_wasm_webgpu	2067508	12	4	3660	3464	
+bloxd_wasm_webgpu	2067932	12	4	3500	3437 3066	
+bloxd_wasm_webgpu	2067952	4	4	3625	3181 3321	p1w/wgpu_backend/pipeline.rs
+bloxd_wasm_webgpu	2067972	4	4	3625	3181 3321	p1w/wgpu_backend/pipeline.rs
+bloxd_wasm_webgpu	2067992	4	4	3682	3554 3646	
+bloxd_wasm_webgpu	2068012	4	4	3682	3554 3646	
+bloxd_wasm_webgpu	2068032	4	4	3575	3439 3409	
+bloxd_wasm_webgpu	2068052	4	4	3575	3438	
+bloxd_wasm_webgpu	2070956	12	4	3660	3367 2638	
+bloxd_wasm_webgpu	2071352	0	1		3685	
+bloxd_wasm_webgpu	2079508	12	4	3660	3367 2638 3745	
+bloxd_wasm_webgpu	2476088	12	4		3785 2635 2635	
+bloxd_wasm_webgpu	2600760	20	4		3786 1187 1187	
+bloxd_wasm_webgpu	2634220	12	4	3660	3367 2638 3747	
+bloxd_wasm_webgpu	2639348	4	4		3615	
+bloxd_wasm_webgpu	2639364	12	4	3660	3389 2656 3748	
+bloxd_wasm_webgpu	2639388	8	4		3670 3491 3717 3761	
+bloxd_wasm_webgpu	2639416	16	4	3656	3463 2930 3204 3770	
+bloxd_wasm_webgpu	2639588	8	4		3693	
+bloxd_wasm_webgpu	2639632	12	4	3660	3694	
+bloxd_wasm_webgpu	2640272	8	4	3544	3567	
+bloxd_wasm_webgpu	2640304	20	4	3049	1624	d/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.106/src/futures/mod.rs patches/wgpu/src/backend/webgpu.rs
+bloxd_wasm_webgpu	2640724	4	4	3682	3188	
+bloxd_wasm_webgpu	2643780	32	8	3576	3410	
+bloxd_wasm_webgpu	2643812	12	4	3628	2324	d/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.106/src/futures/mod.rs
+bloxd_wasm_webgpu	2644020	12	4	3660	3710 3709	
+bloxd_wasm_webgpu	2645948	8	4	3564	3323 2816	patches/wgpu/src/backend/webgpu.rs
+bloxd_wasm_webgpu	2645968	8	4	3564	3322 2815	patches/wgpu/src/backend/webgpu.rs
+bloxd_wasm_webgpu	2645988	4	4	3575	3439 3409	
+bloxd_wasm_webgpu	2646008	4	4	3575	3438 3408	
+bloxd_wasm_webgpu	2646028	4	4	3575	3439 3409	
+bloxd_wasm_webgpu	2646048	4	4	3575	3438 3408	
+bloxd_wasm_webgpu	2646068	4	4	3575	3439 3409	
+bloxd_wasm_webgpu	2646088	4	4	3575	3438 3408	
+bloxd_wasm_webgpu	2646108	4	4	3575	3439 3409	
+bloxd_wasm_webgpu	2646128	4	4	3575	3438 3408	
+bloxd_wasm_webgpu	2646148	8	4	3507	3030 3002	patches/wgpu/src/backend/webgpu/webgpu_sys/gen_GpuDeviceLostReason.rs
+bloxd_wasm_webgpu	2646296	20	4	3224	2546	patches/wgpu/src/backend/webgpu.rs
+bloxd_wasm_webgpu	2647080	4	4	3628	1545	d/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.106/src/futures/mod.rs
+bloxd_wasm_webgpu	2647384	4	4	3628	2116	d/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.106/src/futures/mod.rs
+bloxd_wasm_webgpu	2648468	4	4		3627	
+bloxd_wasm_webgpu	2648484	4	4		3606	
+bloxd_wasm_webgpu	2648516	8	8		3010	
+bloxd_wasm_webgpu	2648532	4	4		2983	
+bloxd_wasm_workers	1051860	12	4	320	279 181	
+bloxd_wasm_workers	1055284	12	4	320	275 180	
+bloxd_wasm_workers	1055488	12	4	320	281 182	
+bloxd_wasm_workers	1057000	12	4	320	279 181 339	
+bloxd_wasm_workers	1057024	8	4		322 297 332 346	
+bloxd_wasm_workers	1057052	16	4	320	296 216 244 350	
+bloxd_wasm_workers	1057224	8	4		326	
+bloxd_wasm_workers	1057256	12	4	320	327	
+bloxd_wasm_workers	1057680	0	2	226	170	
+bloxd_wasm_workers	1057688	5	1	329	329	
+bloxd_wasm_workers	1057712	7	1	331	331	
