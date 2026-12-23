@@ -1,0 +1,14 @@
+{
+  "comment": "Every value here belongs to one bloxd build. Module numbers are webpack ids read from that build.",
+  "main": "72s1ex.main.6adffc56.js",
+  "checked": "2026-12-23",
+  "chunks": {
+    "blocks": "72s1ex.100.",
+    "worldgenWorker": "72s1ex.worldgenWorker.",
+    "apiTypes": "72s1ex.117."
+  },
+  "modules": { "blockRegistry": 9539, "apiTypes": 7643 },
+  "registryExports": { "idToName": "g", "nameToId": "k" },
+  "runtimeId": 54,
+  "maxBlockId": 11222
+}
