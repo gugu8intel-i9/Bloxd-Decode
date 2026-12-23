@@ -1,0 +1,5 @@
+{
+  "name": "bloxd-decode-tools",
+  "private": true,
+  "dependencies": { "playwright": "1.63.0", "typescript": "5.9.3" }
+}
