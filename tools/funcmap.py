@@ -139,7 +139,30 @@ def walk_functions(wat, memory, locations):
     return functions
 
 
+def read_glue(name, column):
+    """data/<name>.tsv from tools/glue.js as {(module, function index): text}."""
+    path = os.path.join(ROOT, "data", name + ".tsv")
+    if not os.path.exists(path):
+        sys.exit("run node tools/glue.js first")
+    with open(path, encoding="utf-8") as handle:
+        rows = [line.rstrip("\n").split("\t") for line in handle][1:]
+    return {(row[0], int(row[1])): row[column] for row in rows}
+
+
+def only_caller_file(index, functions, called_by):
+    """The one bloxd source file shared by every direct caller, if there is one."""
+    files = set()
+    for caller in called_by.get(index, ()):
+        own = {p for p in functions[caller]["sources"] if not p.startswith("std:") and "-" not in p.split("/")[0]}
+        if not own:
+            return ""
+        files |= own
+    return files.pop() if len(files) == 1 else ""
+
+
 def main():
+    imports = read_glue("imports", 3)
+    js_exports = read_glue("exports", 3)
     os.makedirs(OUT, exist_ok=True)
     pseudo = os.path.join(SITE, "decompiled")
     os.makedirs(pseudo, exist_ok=True)
@@ -165,24 +188,29 @@ def main():
         for export in info["exports"]:
             if export["kind"] == "func":
                 exports[export["index"]].append(export["name"])
-        callers = defaultdict(int)
-        for function in functions.values():
+        called_by = defaultdict(set)
+        for index, function in functions.items():
             for target in function["calls"]:
-                callers[target] += 1
-        rows = ["index\texport\twat_lines\tcalls\tcalled_by\tsource_locations\tmessages"]
+                if target != index:
+                    called_by[target].add(index)
+        rows = ["index\texport\tjs_callers\twat_lines\tcalls\tcalled_by\tbrowser_calls\tsource_locations\tonly_caller_file\tmessages"]
         for index, function in sorted(functions.items()):
             sources = "; ".join(f"{p}:{','.join(map(str, sorted(n)))}" for p, n in sorted(function["sources"].items()))
+            browser = sorted({imports[(name, t)] for t in function["calls"] if (name, t) in imports} - {"(none named)"})
             rows.append("\t".join([
-                str(index), ",".join(exports.get(index, [])), str(function["lines"]),
-                str(len(function["calls"])), str(callers.get(index, 0)), sources,
+                str(index), ",".join(exports.get(index, [])), js_exports.get((name, index), ""),
+                str(function["lines"]), str(len(function["calls"])), str(len(called_by.get(index, ()))),
+                " | ".join(browser), sources,
+                "" if sources else only_caller_file(index, functions, called_by),
                 " | ".join(sorted(function["messages"])[:4])]))
         with open(os.path.join(OUT, name + ".tsv"), "w", encoding="utf-8") as handle:
             handle.write("\n".join(rows) + "\n")
         located = sum(1 for f in functions.values() if f["sources"])
-        summary.append((name, len(functions), located, len(locations)))
+        hinted = sum(1 for i, f in functions.items() if not f["sources"] and only_caller_file(i, functions, called_by))
+        summary.append((name, len(functions), located, hinted))
         print(f"{name}: {len(functions)} functions, {located} with a source location")
-    total = [sum(row[i] for row in summary) for i in (1, 2)]
-    print(f"total: {total[0]} functions, {total[1]} with a source location")
+    total = [sum(row[i] for row in summary) for i in (1, 2, 3)]
+    print(f"total: {total[0]} functions, {total[1]} with a source location, {total[2]} more with one caller file")
 
 
 if __name__ == "__main__":

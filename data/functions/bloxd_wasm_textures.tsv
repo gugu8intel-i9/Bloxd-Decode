@@ -1,297 +1,297 @@
-index	export	wat_lines	calls	called_by	source_locations	messages
-3		9074	19	1	d/index.crates.io-1949cf8c6b5b557f/fdeflate-0.3.7/src/decompress.rs:1073; d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/stream.rs:1063,1129,1228,1237,1272,1285,1350,1411,1440,1485,1510,1533,1592,1650,1674,1702,1849,1868,1896,1898,1905,1907,1909,1925; d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/zlib.rs:158; d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/text_metadata.rs:181	internal error: entered unreachable code
-4		5070	7	2	d/index.crates.io-1949cf8c6b5b557f/fdeflate-0.3.7/src/decompress.rs:160,289,333,351,370,375,381,412,414,490,491,496,497,502,503,542,552,599,626,636,640,646,649,686,693,699,718,726,739,777,807,817,821,827,830,890,907,974,993,1008,1013; std:core/src/iter/adapters/step_by.rs:36; std:core/src/slice/index.rs:1009,1020	assertion failed: output_position <= output.len() | assertion failed: step != 0 | internal error: entered unreachable code
-5		4355	0	1		
-6		2157	2	4		
-7		2016	13	2	d/index.crates.io-1949cf8c6b5b557f/fdeflate-0.3.7/src/compress.rs:37,112; p2b/png_encode.rs:59,67,68; std:alloc/src/string.rs:2953	a Display implementation returned an error unexpectedly | chunk size must be non-zeroassertion failed: self.fille
-8		1798	5	1	d/index.crates.io-1949cf8c6b5b557f/fdeflate-0.3.7/src/huffman.rs:30,46,47,55,82,96,97,100,106,114,115,116,118,119,125,134,151,159,163,164,173; std:core/src/slice/index.rs:1009,1020	
-9		1876	12	1		
-10		970	7	1		
-11		2026	15	1	d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/adam7.rs:110; d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/mod.rs:400,491,612,709; d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/transform.rs:66; d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/unfiltering_buffer.rs:136,203,219,245,271,308,358; std:core/src/slice/index.rs:1020	assertion failed: discard_size <= self.available | assertion failed: self.filled >= old_filled | assertion failed: self.remaining_frames > 0 | assertion failed: self.unfiltering_buffer.remaining_bytes() > 0
-12		924	13	4	p2b/image.rs:69	
-13		727	8	4	d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/stream.rs:696,698,718,739,819; d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/zlib.rs:229	
-14		673	8	1		
-15		589	5	1		
-16		876	13	2	d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/mod.rs:400; d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/read_decoder.rs:83; std:alloc/src/string.rs:2953	a Display implementation returned an error unexpectedly | internal error: entered unreachable code
-17		546	1	1		
-18		1002	7	2	d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/adam7.rs:104,110; d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/common.rs:66,849; d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/mod.rs:400	
-19		3750	38	1	d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/adam7.rs:67,364,373,382,392,399,407,408; d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/common.rs:66; d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/mod.rs:400,466,476,536,573; p2b/generator/double_chest.rs:111; p2b/generator/resources.rs:260,262,268,284; std:alloc/src/string.rs:2953	a Display implementation returned an error unexpectedly | chunk size must be non-zeroassertion failed: self.fille
-20		527	6	4		
-21		511	5	1		
-22		511	5	3	p2b/image.rs:119,121,126	
-23		508	2	2	p2b/image.rs:161,162,169,197	chunk size must be non-zeroassertion failed: self.fille
-24		949	8	1	p2b/generator/average_colours.rs:215	
-25		450	6	2		
-26		472	6	10	dlmalloc-0.2.14/src/dlmalloc.rs:1257,1263	assertion failed: psize <= size + max_overhead | assertion failed: psize >= size + min_overhead
-27		461	4	0	d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/transform.rs:95,98,126,189,193	assertion failed: matches!(bit_depth, 1 | 2 | 4 | 8) | input for unpack bits is not empty
-28		457	0	2		
-29		431	6	5		
-30		426	2	1		
-31		425	3	1	d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/transform/palette.rs:40,68,74,86	Caller should verify
-32		415	7	1		
-33		408	7	1		
-34		385	1	1		
-35		358	1	3		some block atlas indices are missing | there are no block atlas textures
-36		389	3	2	dlmalloc-0.2.14/src/dlmalloc.rs:1357	
-37		569	0	4		
-38		486	0	3		
-39		831	7	1		
-40		390	2	8		
-41		334	5	2		
-42		313	1	2		
-43		532	8	3		
-44		333	8	1	p2b/generator/stages.rs:167	
-45		328	0	6		
-46		349	0	1		
-47		322	5	2		
-48		326	1	0		
-49		322	1	7		
-50		315	4	1		
-51		302	2	2		
-52		273	3	0	d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/transform.rs:95,98,126,182	assertion failed: matches!(bit_depth, 1 | 2 | 4 | 8) | input for unpack bits is not empty
-53		462	2	2		
-54		283	4	3	p2b/image.rs:94	
-55		282	0	1		
-56		263	0	19		
-57		266	1	3		
-58		268	0	1		
-59		246	3	4		
-60		255	5	3	std:alloc/src/str.rs:175,200	attempt to join into collection with len > usize::MAX
-61		241	3	1		
-62		235	1	2		
-63		533	1	0		
-64		213	2	2		
-65		221	2	4		
-66		239	2	2		
-67		226	1	4		
-68		226	1	9		
-69		224	1	7		
-70		213	4	1		
-71		220	0	0		
-72		215	4	2		
-73		211	2	3		
-74		215	2	5		
-75		206	2	1	d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/transform.rs:95,98,126	assertion failed: matches!(bit_depth, 1 | 2 | 4 | 8) | input for unpack bits is not empty
-76		204	0	1		
-77		198	4	1		
-78		194	2	6		
-79		194	4	13	/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/fmt.rs:657	a formatting trait implementation returned an error when the underlying stream did not
-80		187	3	1		
-81		190	2	1	d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/transform.rs:95,98,126	assertion failed: matches!(bit_depth, 1 | 2 | 4 | 8) | input for unpack bits is not empty
-82		179	4	3	p2b/image.rs:147	
-83		183	3	1	p2b/png_encode.rs:159	
-84		189	0	4		
-85		181	1	0		
-86		176	1	0		
-87		172	5	2		
-88		177	4	6		
-89		177	2	1	d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/mod.rs:491,502	assertion failed: self.remaining_frames > 0 | assertion failed: self.subframe.current_interlace_info.is_none()
-90		175	2	2	p2b/generator/stages.rs:490,499	
-91		173	4	2		
-92		160	3	3		
-93		159	4	2		
-94		153	3	4		
-95		162	0	3		
-96	YosQ	153	5	0		
-97		147	2	1		
-98		237	6	3	d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/mod.rs:400	
-99		147	4	1		
-100		144	1	0		
-101		165	1	3	d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/mod.rs:400,659	
-102		127	1	15		
-103		156	4	2		
-104		143	1	2		
-105		149	0	2		
-106		148	2	1		
-107		134	1	4		
-108		141	0	2		
-109		129	4	1		
-110		131	1	0		
-111	WD45	127	5	0		
-112		129	1	0		
-113		129	1	0		
-114		122	3	1		
-115		130	0	2		
-116		122	2	2		
-117		128	2	3		
-118		101	1	3		
-119		113	1	2		limits are exceeded
-120		124	0	2		
-121		112	2	0		
-122		257	1	0		
-123		114	0	1		
-124		113	1	3		
-125		161	1	1		
-126		109	1	1		
-127		107	1	2		
-128		143	2	1	/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/sys/sync/rwlock/no_threads.rs:24,65	rwlock overflowed read locks
-129	M9Z8	158	5	0		
-130	dqlB	110	5	0		
-131	q1On	110	5	0		
-132		100	2	1		
-133		98	2	2		
-134		92	2	2		
-135		94	1	1		
-136		96	3	0		
-137	eXp5	95	5	0		attempted to take ownership of Rust value while it was borrowed
-138		70	1	4		
-139		87	2	0	d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/transform/palette.rs:96,103,104	
-140		81	1	8		
-141		82	2	11		
-142		77	1	0		A fatal decoding error has been encounted earlier | End of image has been reached
-143		76	2	24		
-144		69	2	3		
-145		71	3	3		
-146		71	1	2		
-147		71	1	2		
-148		72	3	2	p2b/generator/stages.rs:322	
-149		70	2	3		
-150		120	3	2		
-151		126	3	2		
-152		69	1	0	d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/transform.rs:85	
-153	Ii2c	61	2	0		
-154		44	0	1		
-155		198	4	0	std:alloc/src/string.rs:2953	a Display implementation returned an error unexpectedly | panicked at 
-156		59	1	0		
-157		69	3	7		
-158	pbZH	56	2	0		
-159		56	2	3		
-160	rqy5	54	2	0		
-161		54	2	2		
-162		49	1	3		
-163		49	1	2		
-164		52	2	3		
-165		52	2	2		
-166		52	2	2		
-167		123	1	0		
-168	kywM	49	2	0		
-169	vaAw	49	2	0		
-170		49	1	1		
-171		50	1	1		
-172		49	1	2	d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/common.rs:66	
-173		43	1	1		
-174		49	0	2		
-175		45	2	70	dlmalloc-0.2.14/src/dlmalloc.rs:1257,1263	assertion failed: psize <= size + max_overhead | assertion failed: psize >= size + min_overhead
-176		39	1	10		
-177		38	1	2		
-178		44	1	0		
-179		44	2	6		
-180		42	1	0		
-181		143	0	0		
-182		42	1	0		
-183	fCfg	38	2	0		
-184	sFhL	38	2	0		
-185	vukY	38	2	0		
-186	TsHg	38	2	0		
-187		41	0	3		
-188		35	1	1		
-189		35	1	12		
-190		35	1	3		
-191		36	0	19		
-192		34	1	10		
-193		34	2	11		
-194		33	2	2		
-195		35	0	0		
-196		107	1	0		
-197		30	2	0		
-198		28	0	2		
-199	xHit	2889	18	0		
-200		98	1	25		
-201		25	1	8		
-202		29	3	0		
-203		123	2	0		
-204		26	0	2		
-205		29	1	0		
-206		25	1	7	p2b/image.rs:27	
-207		27	0	1		
-208		25	2	20		
-209	f4Y4	25	1	0		
-210		24	1	2		
-211		26	3	0		
-212	FSpd	24	1	0		
-213		22	0	1		
-214		31	0	0		
-215		19	1	1		
-216	BHqP	630	11	0		
-217		18	1	0		
-218		18	1	0		
-219		18	1	0		
-220	tPGg	1306	16	0		
-221		18	1	0	d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/transform.rs:80	
-222		18	1	0		
-223		18	1	0		
-224		15	2	7		
-225		18	1	0		
-226		18	1	0		
-227	FTuT	12791	77	0	p2b/generator.rs:314; p2b/generator/stages.rs:199,205; pj/debug_trap.rs:55; std:alloc/src/string.rs:2953; std:core/src/slice/iter.rs:1519	a Display implementation returned an error unexpectedly | chunk size must be non-zerogenerate_required hasn't suc
-228	lsGD	410	3	0		
-229	jjld	1085	22	0	std:alloc/src/string.rs:2953	a Display implementation returned an error unexpectedly
-230		17	0	0		
-231	GhxF	210	6	0		
-232	G1O7	346	9	0		
-233	OnSy	346	9	0		
-234	PwjI	235	5	0		
-235	Ub6o	150	5	0		
-236	Ahd8	3824	36	0	p2b/generator/average_colours.rs:104; std:alloc/src/string.rs:2953	a Display implementation returned an error unexpectedly
-237	Y5Op	288	8	0		
-238	Vuqo	239	5	0		
-239	MjDe	495	8	0		
-240	HI4B	655	12	0	std:alloc/src/str.rs:175,200; std:alloc/src/string.rs:2953	a Display implementation returned an error unexpectedly | attempt to join into collection with len > usize::MAX
-241		4	1	7		
-242		12	1	0		
-243		16	0	0		
-244		12	1	0		
-245		5	1	7	hashbrown-0.17.1/src/raw.rs:36	
-246		10	1	0		
-247		15	0	0		
-248		15	0	0		
-249		15	0	0		
-250		11	2	57		
-251		12	2	58	/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/raw_vec/mod.rs:28	
-252		9	1	12		
-253		9	1	0		
-254		8	1	0		
-255	h9N5	6	1	0		
-256		8	0	0		
-257		8	0	0		
-258		8	0	0		
-259		8	0	0		
-260		7	1	0		
-261		7	1	0		
-262		7	0	0		
-263		6	1	0		
-264		6	1	0		
-265		6	0	0		
-266		10	0	0		
-267		5	1	0		
-268		5	1	0		
-269		5	1	0		
-270		5	1	0		
-271		5	1	0		
-272		5	1	9		called `Option::unwrap()` on a `None` value
-273		5	1	9		
-274		5	1	0		
-275		4	1	0		
-276		8	0	0		
-277		8	0	0		
-278		4	1	3		
-279		4	1	29		null pointer passed to rust
-280		4	1	28		recursive use of an object detected which would lead to unsafe aliasing in rust
-281		8	0	0		
-282		4	1	0		
-283		961	1	0		Bad gamma value. | Corrupt deflate stream.  | IDAT or fDAT chunk does not have enough data for image. | IDAT or fdAT chunk is missing.
-284		4	1	0		
-285		4	1	0		
-286		4	1	0		
-287		4	0	0		
-288		27	0	19		
-289		8	0	0		
-290		4	1	0		RefCell already borrowed
-291		16	1	0		
-292		3	0	0		
-293		3	0	0		
-294	Eeiy,F0gE	61	2	0	/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/panicking.rs:144	
-295		1	0	0		
-296		1	0	0		
-297		1	0	0		
-298		1	0	0		
+index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations	only_caller_file	messages
+3			9074	19	1		d/index.crates.io-1949cf8c6b5b557f/fdeflate-0.3.7/src/decompress.rs:1073; d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/stream.rs:1063,1129,1228,1237,1272,1285,1350,1411,1440,1485,1510,1533,1592,1650,1674,1702,1849,1868,1896,1898,1905,1907,1909,1925; d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/zlib.rs:158; d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/text_metadata.rs:181		internal error: entered unreachable code
+4			5070	7	2		d/index.crates.io-1949cf8c6b5b557f/fdeflate-0.3.7/src/decompress.rs:160,289,333,351,370,375,381,412,414,490,491,496,497,502,503,542,552,599,626,636,640,646,649,686,693,699,718,726,739,777,807,817,821,827,830,890,907,974,993,1008,1013; std:core/src/iter/adapters/step_by.rs:36; std:core/src/slice/index.rs:1009,1020		assertion failed: output_position <= output.len() | assertion failed: step != 0 | internal error: entered unreachable code
+5			4355	0	1				
+6			2157	2	4				
+7			2016	13	2		d/index.crates.io-1949cf8c6b5b557f/fdeflate-0.3.7/src/compress.rs:37,112; p2b/png_encode.rs:59,67,68; std:alloc/src/string.rs:2953		a Display implementation returned an error unexpectedly | chunk size must be non-zeroassertion failed: self.fille
+8			1798	5	1		d/index.crates.io-1949cf8c6b5b557f/fdeflate-0.3.7/src/huffman.rs:30,46,47,55,82,96,97,100,106,114,115,116,118,119,125,134,151,159,163,164,173; std:core/src/slice/index.rs:1009,1020		
+9			1876	12	1				
+10			970	7	1				
+11			2026	15	1		d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/adam7.rs:110; d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/mod.rs:400,491,612,709; d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/transform.rs:66; d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/unfiltering_buffer.rs:136,203,219,245,271,308,358; std:core/src/slice/index.rs:1020		assertion failed: discard_size <= self.available | assertion failed: self.filled >= old_filled | assertion failed: self.remaining_frames > 0 | assertion failed: self.unfiltering_buffer.remaining_bytes() > 0
+12			924	13	3		p2b/image.rs:69		
+13			727	8	4		d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/stream.rs:696,698,718,739,819; d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/zlib.rs:229		
+14			673	8	1				
+15			589	5	1				
+16			876	13	2		d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/mod.rs:400; d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/read_decoder.rs:83; std:alloc/src/string.rs:2953		a Display implementation returned an error unexpectedly | internal error: entered unreachable code
+17			546	1	1				
+18			1002	7	2		d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/adam7.rs:104,110; d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/common.rs:66,849; d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/mod.rs:400		
+19			3750	38	1		d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/adam7.rs:67,364,373,382,392,399,407,408; d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/common.rs:66; d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/mod.rs:400,466,476,536,573; p2b/generator/double_chest.rs:111; p2b/generator/resources.rs:260,262,268,284; std:alloc/src/string.rs:2953		a Display implementation returned an error unexpectedly | chunk size must be non-zeroassertion failed: self.fille
+20			527	6	4				
+21			511	5	1				
+22			511	5	3		p2b/image.rs:119,121,126		
+23			508	2	2		p2b/image.rs:161,162,169,197		chunk size must be non-zeroassertion failed: self.fille
+24			949	8	1		p2b/generator/average_colours.rs:215		
+25			450	6	2				
+26			472	6	10		dlmalloc-0.2.14/src/dlmalloc.rs:1257,1263		assertion failed: psize <= size + max_overhead | assertion failed: psize >= size + min_overhead
+27			461	4	0		d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/transform.rs:95,98,126,189,193		assertion failed: matches!(bit_depth, 1 | 2 | 4 | 8) | input for unpack bits is not empty
+28			457	0	2				
+29			431	6	5				
+30			426	2	1				
+31			425	3	1		d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/transform/palette.rs:40,68,74,86		Caller should verify
+32			415	7	1				
+33			408	7	1				
+34			385	1	1				
+35			358	1	3				some block atlas indices are missing | there are no block atlas textures
+36			389	3	2		dlmalloc-0.2.14/src/dlmalloc.rs:1357		
+37			569	0	4				
+38			486	0	3				
+39			831	7	1				
+40			390	2	8				
+41			334	5	2				
+42			313	1	2				
+43			532	8	3				
+44			333	8	1		p2b/generator/stages.rs:167		
+45			328	0	6				
+46			349	0	1				
+47			322	5	2				
+48			326	1	0				
+49			322	1	7				
+50			315	4	1				
+51			302	2	2				
+52			273	3	0		d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/transform.rs:95,98,126,182		assertion failed: matches!(bit_depth, 1 | 2 | 4 | 8) | input for unpack bits is not empty
+53			462	2	2				
+54			283	4	3		p2b/image.rs:94		
+55			282	0	1				
+56			263	0	19				
+57			266	1	3				
+58			268	0	1				
+59			246	3	4				
+60			255	5	3		std:alloc/src/str.rs:175,200		attempt to join into collection with len > usize::MAX
+61			241	3	1				
+62			235	1	2				
+63			533	1	0				
+64			213	2	2				
+65			221	2	4				
+66			239	2	2				
+67			226	1	4				
+68			226	1	9				
+69			224	1	7				
+70			213	4	1				
+71			220	0	0				
+72			215	4	2				
+73			211	2	3				
+74			215	2	4				
+75			206	2	1		d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/transform.rs:95,98,126		assertion failed: matches!(bit_depth, 1 | 2 | 4 | 8) | input for unpack bits is not empty
+76			204	0	1				
+77			198	4	1				
+78			194	2	6				
+79			194	4	13		/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/fmt.rs:657		a formatting trait implementation returned an error when the underlying stream did not
+80			187	3	1				
+81			190	2	1		d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/transform.rs:95,98,126		assertion failed: matches!(bit_depth, 1 | 2 | 4 | 8) | input for unpack bits is not empty
+82			179	4	3		p2b/image.rs:147		
+83			183	3	1		p2b/png_encode.rs:159		
+84			189	0	4				
+85			181	1	0				
+86			176	1	0				
+87			172	5	2				
+88			177	4	6				
+89			177	2	1		d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/mod.rs:491,502		assertion failed: self.remaining_frames > 0 | assertion failed: self.subframe.current_interlace_info.is_none()
+90			175	2	2		p2b/generator/stages.rs:490,499		
+91			173	4	2				
+92			160	3	3				
+93			159	4	2				
+94			153	3	4				
+95			162	0	3				
+96	YosQ	eI.EG	153	5	0				
+97			147	2	1				
+98			237	6	3		d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/mod.rs:400		
+99			147	4	1				
+100			144	1	0				
+101			165	1	3		d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/mod.rs:400,659		
+102			127	1	15				
+103			156	4	1				
+104			143	1	2				
+105			149	0	2				
+106			148	2	1				
+107			134	1	4				
+108			141	0	2				
+109			129	4	1			p2b/image.rs	
+110			131	1	0				
+111	WD45	eI.sy	127	5	0				
+112			129	1	0				
+113			129	1	0				
+114			122	3	1				
+115			130	0	2				
+116			122	2	2				
+117			128	2	3				
+118			101	1	3				
+119			113	1	2				limits are exceeded
+120			124	0	2				
+121			112	2	0				
+122			257	1	0				
+123			114	0	1				
+124			113	1	3				
+125			161	1	1				
+126			109	1	1				
+127			107	1	2				
+128			143	2	1		/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/sys/sync/rwlock/no_threads.rs:24,65		rwlock overflowed read locks
+129	M9Z8	eI.me	158	5	0				
+130	dqlB	eI.KT	110	5	0				
+131	q1On	eI.ST	110	5	0				
+132			100	2	1			p2b/generator/average_colours.rs	
+133			98	2	2				
+134			92	2	2				
+135			94	1	1				
+136			96	3	0				
+137	eXp5	eI.free	95	5	0				attempted to take ownership of Rust value while it was borrowed
+138			70	1	4				
+139			87	2	0		d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/transform/palette.rs:96,103,104		
+140			81	1	8				
+141			82	2	11				
+142			77	1	0				A fatal decoding error has been encounted earlier | End of image has been reached
+143			76	2	24				
+144			69	2	3				
+145			71	3	2				
+146			71	1	2				
+147			71	1	2				
+148			72	3	2		p2b/generator/stages.rs:322		
+149			70	2	3				
+150			120	3	2				
+151			126	3	2				
+152			69	1	0		d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/transform.rs:85		
+153	Ii2c	eI.fT	61	2	0				
+154			44	0	1				
+155			198	4	0	console.error	std:alloc/src/string.rs:2953		a Display implementation returned an error unexpectedly | panicked at 
+156			59	1	0				
+157			69	3	7				
+158	pbZH	eI.AT	56	2	0				
+159			56	2	3				
+160	rqy5	eI.re	54	2	0				
+161			54	2	2				
+162			49	1	3				
+163			49	1	2				
+164			52	2	3				
+165			52	2	2				
+166			52	2	2				
+167			123	1	0				
+168	kywM	eI.fA	49	2	0				
+169	vaAw	eI.ES	49	2	0				
+170			49	1	1				
+171			50	1	1				
+172			49	1	2		d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/common.rs:66		
+173			43	1	1				
+174			49	0	2				
+175			45	2	70		dlmalloc-0.2.14/src/dlmalloc.rs:1257,1263		assertion failed: psize <= size + max_overhead | assertion failed: psize >= size + min_overhead
+176			39	1	10				
+177			38	1	2				
+178			44	1	0				
+179			44	2	6				
+180			42	1	0				
+181			143	0	0				
+182			42	1	0				
+183	fCfg	eI.yT	38	2	0				
+184	sFhL	eI.TT	38	2	0				
+185	vukY	eI.LT	38	2	0				
+186	TsHg	eI.If	38	2	0				
+187			41	0	3				
+188			35	1	1				
+189			35	1	12				
+190			35	1	3				
+191			36	0	19				
+192			34	1	10				
+193			34	2	11				
+194			33	2	2				
+195			35	0	0				
+196			107	1	0				
+197			30	2	0				
+198			28	0	2				
+199	xHit	eI.constructor	2889	18	0				
+200			98	1	25				
+201			25	1	8				
+202			29	3	0				
+203			123	2	0				
+204			26	0	2				
+205			29	1	0				
+206			25	1	7		p2b/image.rs:27		
+207			27	0	1				
+208			25	2	20				
+209	f4Y4	AI, eI.constructor, eI.me, eI.uT	25	1	0				
+210			24	1	2				
+211			26	3	0				
+212	FSpd	AI, eI.constructor, eI.uT	24	1	0				
+213			22	0	1				
+214			31	0	0				
+215			19	1	1				
+216	BHqP	eI.aT	630	11	0				
+217			18	1	0				
+218			18	1	0				
+219			18	1	0				
+220	tPGg	eI.uT	1306	16	0				
+221			18	1	0		d/index.crates.io-1949cf8c6b5b557f/png-0.18.1/src/decoder/transform.rs:80		
+222			18	1	0				
+223			18	1	0				
+224			15	2	7	push			
+225			18	1	0				
+226			18	1	0				
+227	FTuT	eI.XT	12791	77	0	console.error	p2b/generator.rs:314; p2b/generator/stages.rs:199,205; pj/debug_trap.rs:55; std:alloc/src/string.rs:2953; std:core/src/slice/iter.rs:1519		a Display implementation returned an error unexpectedly | chunk size must be non-zerogenerate_required hasn't suc
+228	lsGD	AI	410	3	0	push			
+229	jjld	eI.BG	1085	22	0		std:alloc/src/string.rs:2953		a Display implementation returned an error unexpectedly
+230			17	0	0				
+231	GhxF	eI.xf	210	6	0				
+232	G1O7	eI.GT	346	9	0				
+233	OnSy	eI.le	346	9	0				
+234	PwjI	eI.We	235	5	0				
+235	Ub6o	eI.PS	150	5	0				
+236	Ahd8	eI.Nu	3824	36	0		p2b/generator/average_colours.rs:104; std:alloc/src/string.rs:2953		a Display implementation returned an error unexpectedly
+237	Y5Op	eI.Za	288	8	0				
+238	Vuqo	eI.TS	239	5	0				
+239	MjDe	eI.US	495	8	0				
+240	HI4B	eI.warnings	655	12	0		std:alloc/src/str.rs:175,200; std:alloc/src/string.rs:2953		a Display implementation returned an error unexpectedly | attempt to join into collection with len > usize::MAX
+241			4	1	7				
+242			12	1	0				
+243			16	0	0				
+244			12	1	0				
+245			5	1	7		hashbrown-0.17.1/src/raw.rs:36		
+246			10	1	0				
+247			15	0	0				
+248			15	0	0				
+249			15	0	0				
+250			11	2	57				
+251			12	2	58		/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/raw_vec/mod.rs:28		
+252			9	1	12				
+253			9	1	0				
+254			8	1	0				
+255	h9N5	eI.GT, eI.PS, eI.TS, eI.US, eI.We, eI.Za, eI.aT, eI.le, eI.warnings	6	1	0				
+256			8	0	0				
+257			8	0	0				
+258			8	0	0				
+259			8	0	0				
+260			7	1	0				
+261			7	1	0				
+262			7	0	0				
+263			6	1	0				
+264			6	1	0				
+265			6	0	0				
+266			10	0	0				
+267			5	1	0				
+268			5	1	0				
+269			5	1	0				
+270			5	1	0				
+271			5	1	0				
+272			5	1	9				called `Option::unwrap()` on a `None` value
+273			5	1	9				
+274			5	1	0				
+275			4	1	0				
+276			8	0	0				
+277			8	0	0				
+278			4	1	3	new Error			
+279			4	1	29				null pointer passed to rust
+280			4	1	28				recursive use of an object detected which would lead to unsafe aliasing in rust
+281			8	0	0				
+282			4	1	0				
+283			961	1	0				Bad gamma value. | Corrupt deflate stream.  | IDAT or fDAT chunk does not have enough data for image. | IDAT or fdAT chunk is missing.
+284			4	1	0				
+285			4	1	0				
+286			4	1	0				
+287			4	0	0				
+288			27	0	19				
+289			8	0	0				
+290			4	1	0				RefCell already borrowed
+291			16	1	0				
+292			3	0	0				
+293			3	0	0				
+294	Eeiy,F0gE	FI	61	2	0		/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/panicking.rs:144		
+295			1	0	0				
+296			1	0	0				
+297			1	0	0				
+298			1	0	0				

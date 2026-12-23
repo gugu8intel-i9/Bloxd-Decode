@@ -1,291 +1,291 @@
-index	export	wat_lines	calls	called_by	source_locations	messages
-5		13565	35	1	d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/ans.rs:137; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/decoder_buffer.rs:741,824; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/math_utils.rs:23; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/prediction_scheme.rs:255,257,258; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/prediction_scheme_constrained_multi_parallelogram.rs:843,851,946,949,1045,1059,1073,1091,1092,1093,1118,1121,1132; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/prediction_scheme_delta.rs:335,341; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/prediction_scheme_geometric_normal.rs:486; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/prediction_scheme_parallelogram.rs:110,111,112,504,510,511,526; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/prediction_scheme_tex_coords_portable.rs:537,538,547,548,746; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/prediction_scheme_wrap.rs:333,335,336,351; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/sequential_integer_attribute_decoder.rs:975; std:core/src/iter/adapters/step_by.rs:36	Cannot decode bytes while bit decoding is active | Cannot set position while bit decoding is active | assertion failed: step != 0 | mid > lenInvalidInt
-6		5033	17	2	/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/sync.rs:416; std:alloc/src/sync.rs:2277	called `Result::unwrap()` on an `Err` value
-7		3897	19	2	d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/ans.rs:137; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/decoder_buffer.rs:607,616; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/rans_symbol_decoder.rs:409,444,445,460,467,475,476,523,545,546,558,564,581,598,605,606	Bit decoding already active | Bit width exceeds 32 bits | Buffer ran out reading the raw symbol bit length | Buffer ran out reading the symbol coding scheme
-8		3770	15	2	d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/decoder_buffer.rs:824; std:alloc/src/collections/btree/node.rs:240,694,1232,1299,1876	assertion failed: edge.height == self.height - 1 | assertion failed: src.len() == dst.len() | metadata entries count | sub-metadata count
-9		4082	12	2		
-10		3081	6	1		
-11		3208	20	1		
-12		3095	20	2		
-13		2908	0	1		
-14		2140	2	6		
-15		2049	4	2		
-16		40199	77	0	/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/sync.rs:416; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/ans.rs:137; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/attribute_octahedron_transform.rs:200,201,213; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/attribute_quantization_transform.rs:923,978; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/corner_table.rs:429,458,686; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/decoder_buffer.rs:607,616,741,824; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/edgebreaker_connectivity_decoder.rs:573; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/mesh.rs:63,103,104,105,157; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/mesh_attribute_corner_table.rs:41,48,54,58,111,123,128; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/mesh_decoder.rs:702,739,742,751,752,753,908,909,1085,1234,1351,1763,1772,1804,1807; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/mesh_edgebreaker_decoder.rs:1180; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/mesh_edgebreaker_traversal_valence_decoder.rs:205,319; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/point_cloud.rs:129; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/sequential_generic_attribute_decoder.rs:70; std:alloc/src/string.rs:2953	Bit decoding already active | Bit decoding not active | Cannot decode bytes while bit decoding is active | Failed to allocate dequantized values
-17		1846	5	2		
-18		1642	4	1		
-19		1502	7	2	std:core/src/slice/sort/stable/quicksort.rs:71,77	mid > lenInvalidInt
-20		1454	7	2	std:core/src/slice/sort/stable/quicksort.rs:71,77	mid > lenInvalidInt
-21		1428	10	2		
-22		1402	7	2		
-23		1478	4	2		
-24		1302	5	1		
-25		1247	7	1	d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/corner_traversal.rs:58,66,71,78,111,113; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/mesh.rs:166	
-26		1080	5	1		
-27		989	3	2		
-28		958	5	1		
-29		910	0	4		
-30		878	2	1		
-31		743	1	2		
-32		734	1	2		
-33		656	0	3		
-34		657	2	1		
-35		1091	12	1	d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/rans_symbol_decoder.rs:201,214,221	Cannot decode bytes while bit decoding is active
-36		668	3	4	std:alloc/src/collections/btree/navigate.rs:600	
-37		656	0	1		
-38		643	2	1		
-39		626	1	6		
-40		548	2	5		
-41		531	8	6	d/index.crates.io-1949cf8c6b5b557f/dlmalloc-0.2.14/src/dlmalloc.rs:1257,1263	assertion failed: psize <= size + max_overhead | assertion failed: psize >= size + min_overhead
-42		490	5	1		
-43		507	0	2		
-44		559	3	2		
-45		492	1	3		
-46		484	2	1	d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/sequential_integer_attribute_decoder.rs:1312	
-47		482	4	1		
-48		480	1	1		
-49	MVfC	620	7	0		
-50		474	0	1		
-51		485	3	3		
-52		460	2	5		
-53		583	0	2		
-54		458	1	1	d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/prediction_scheme_normal_octahedron_canonicalized_decoding_transform.rs:108	
-55		440	1	1		
-56		439	5	1		
-57		433	0	2		
-58		408	6	1	d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/decoder_buffer.rs:780	Buffer advance overflow
-59		422	0	1		
-60		410	4	2	p1d/lib.rs:57	
-61		403	3	9		Cannot decode bytes while bit decoding is active | Varint exceeds 64 bits
-62		392	1	2		
-63		360	2	1		
-64		354	6	2	d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/decoder_buffer.rs:824	Cannot decode bytes while bit decoding is active
-65		514	7	1		
-66		358	4	1		
-67		345	3	1		
-68		464	0	2		
-69		337	2	1		
-70		349	0	4		
-71		320	1	7		
-72		318	4	1		
-73		288	2	1		
-74	GEfn	268	4	0	d/index.crates.io-1949cf8c6b5b557f/dlmalloc-0.2.14/src/dlmalloc.rs:1257,1263	assertion failed: psize <= size + max_overhead | assertion failed: psize >= size + min_overhead
-75		263	0	10		
-76		286	0	2		
-77		255	1	1		
-78		268	0	2		
-79		283	4	1		
-80		258	1	1		
-81		253	4	1		
-82		250	1	5		
-83		297	8	1	d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/decoder_buffer.rs:824	Cannot decode bytes while bit decoding is active
-84		233	0	1		
-85		236	2	1		
-86		220	2	2		
-87		216	4	1		
-88		209	3	1		
-89		265	4	2		
-90		211	2	2		
-91		207	4	1		
-92		194	2	1		
-93	WKqI	177	0	0		
-94		194	5	24	/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/fmt.rs:657	a formatting trait implementation returned an error when the underlying stream did not
-95		189	5	1		
-96		189	0	4		
-97		186	1	1		
-98		166	4	1		
-99		138	4	2	d/index.crates.io-1949cf8c6b5b557f/dlmalloc-0.2.14/src/dlmalloc.rs:1257,1263	assertion failed: psize <= size + max_overhead | assertion failed: psize >= size + min_overhead
-100		164	2	3		
-101		163	2	1		
-102		150	4	1		
-103		157	4	7		
-104		156	0	1		
-105		230	5	1		
-106		127	1	13		
-107		142	1	0		
-108		141	1	0		
-109		142	0	2		
-110		132	1	0		
-111		131	2	1		
-112		229	5	1		
-113		131	2	1	d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/mesh.rs:166; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/mesh_decoder.rs:1643	
-114		136	0	1		
-115		131	1	0		
-116		129	1	0		
-117		129	1	0		
-118		129	1	1		
-119		124	1	2		
-120		131	3	1		Bit decoding already active | Bit stream end position overflow | Bit stream size too large
-121		130	5	1		
-122		124	3	1		
-123		126	4	1	d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/decoder_buffer.rs:668	Cannot decode bytes while bit decoding is active
-124		122	4	3	d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/decoder_buffer.rs:668	Cannot decode bytes while bit decoding is active
-125		116	3	1		
-126		340	5	1	/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/sys/sync/rwlock/no_threads.rs:24,65; std:alloc/src/string.rs:2953	a Display implementation returned an error unexpectedly | panicked at 
-127		108	3	2		
-128		117	2	3		
-129		108	1	0		
-130		106	3	3	d/index.crates.io-1949cf8c6b5b557f/dlmalloc-0.2.14/src/dlmalloc.rs:1257,1263; p9/ballast.rs:43	assertion failed: psize <= size + max_overhead | assertion failed: psize >= size + min_overhead
-131		100	1	5		
-132		103	3	1	d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/decoder_buffer.rs:824	
-133		106	0	1		
-134		106	0	1		
-135		103	2	1		
-136		95	1	5		
-137	NUqH	97	4	0		attempted to take ownership of Rust value while it was borrowed
-138		91	1	1		
-139		91	2	1		
-140		96	2	0		
-141		80	3	1		
-142		83	1	1		
-143		83	1	1		
-144		82	4	1		
-145		82	2	31		
-146		77	1	1		
-147		69	3	1		
-148		78	2	2		
-149		68	1	1		
-150		78	1	3		
-151		76	2	19		
-152	RtOB	54	0	0		
-153		69	4	1		
-154		69	4	1		
-155		69	4	1		
-156		69	1	0		
-157		72	1	2		
-158		74	4	58		
-159		72	3	13		
-160		70	2	8		
-161		65	4	1		
-162		69	1	2		
-163		68	2	2		
-164		68	1	5		
-165		68	2	2		
-166		66	1	1		
-167		66	1	1		
-168		67	2	2		
-169		72	3	2		
-170		64	2	1		
-171		63	3	1		
-172		62	1	1		
-173		52	2	1		
-174		61	0	2		
-175		59	3	2		
-176		59	1	0		
-177		53	1	1		
-178		52	2	2		
-179		47	2	1		
-180		55	3	2		
-181		49	3	1		
-182		49	3	1		
-183		55	3	1		
-184		49	3	1		
-185		63	3	2		
-186		49	1	1		
-187		52	2	3		
-188		52	2	1		
-189		52	2	9		
-190		52	2	2		
-191		51	3	3		
-192		52	2	2		
-193		52	2	3		
-194		52	2	2		
-195		52	2	2		
-196		52	2	1		
-197		51	3	1		
-198		52	2	5		
-199		52	2	2		
-200		52	2	2		
-201		52	2	2		
-202		52	2	3		
-203		52	2	2		
-204		52	2	2		
-205		49	1	1		
-206		49	2	2		
-207		44	2	1		
-208		51	2	2		
-209		50	2	4		
-210		50	3	19		
-211		45	1	1		
-212		52	1	1		
-213	qPyd	46	1	0		
-214		42	1	1		
-215		39	1	4		
-216		45	2	79	d/index.crates.io-1949cf8c6b5b557f/dlmalloc-0.2.14/src/dlmalloc.rs:1257,1263	assertion failed: psize <= size + max_overhead | assertion failed: psize >= size + min_overhead
-217		43	1	1		
-218		44	2	11		
-219		43	1	1		
-220	gYAg	59	2	0	p9/memory_growth.rs:39	
-221		41	1	2		
-222		36	2	1		
-223		44	1	0		
-224		44	2	3		
-225		43	0	1		
-226		43	0	1		
-227		42	1	0		
-228		42	1	0		
-229		36	2	1		
-230		35	1	10		
-231		33	2	1		
-232		33	2	1		
-233		33	2	1		
-234		33	2	1		
-235		36	0	7		
-236		32	1	3		
-237		32	1	4		
-238		31	1	1		
-239		31	1	1		
-240		29	1	0		
-241		30	1	0		
-242		98	1	18		
-243		29	1	5		
-244		27	0	1		
-245	N6Hy,Vc8F	25	1	0	/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/panicking.rs:144	
-246	mRiR	25	1	0		
-247		24	1	44		
-248	WGgC	24	1	0		
-249		21	1	1		
-250		21	1	2		
-251		18	1	1		
-252	UlVu	44667	99	0	/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/sync.rs:416; hashbrown-0.17.1/src/raw.rs:36; p1d/lib.rs:57	recursive use of an object detected which would lead to unsafe aliasing in rust
-253		18	0	0		
-254		18	0	0		
-255		18	1	1		
-256	Xu8A	216	4	0		
-257		15	1	4		
-258	k1Rh	39	2	0		
-259		14	0	0		
-260		14	0	0		
-261		14	0	0		
-262		12	1	1		
-263		1	0	0		
-264		9	1	76		
-265		10	0	0		
-266		9	1	8		
-267	F8Tq	8	0	0		
-268		8	0	0		
-269		8	0	0		
-270		8	0	0		
-271		8	0	0		
-272		7	0	0		
-273	jAr0	6	1	0		
-274		6	1	0		
-275		6	1	0		
-276		6	0	0		
-277		5	1	22	/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/raw_vec/mod.rs:28	
-278		5	1	0		
-279		5	1	2		attempt to divide by zeroattempt to divide with ove
-280		5	1	0		
-281		5	1	2		called `Option::unwrap()` on a `None` value
-282		5	1	1		attempt to divide with overflowuser-provided comparison functio
-283		5	1	4	/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/slice/sort/shared/smallsort.rs:854	
-284		5	1	0		
-285		5	1	0		
-286		4	1	2		null pointer passed to rust
-287		4	1	3		
-288		4	1	0		RefCell already borrowed
-289		4	0	0		
-290	J6OF	3	1	0		
-291	Be8q	3	0	0		
-292		3	0	0		
-293	DxrQ	1	0	0		
-294		1	0	0		
+index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations	only_caller_file	messages
+5			13565	35	1		d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/ans.rs:137; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/decoder_buffer.rs:741,824; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/math_utils.rs:23; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/prediction_scheme.rs:255,257,258; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/prediction_scheme_constrained_multi_parallelogram.rs:843,851,946,949,1045,1059,1073,1091,1092,1093,1118,1121,1132; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/prediction_scheme_delta.rs:335,341; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/prediction_scheme_geometric_normal.rs:486; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/prediction_scheme_parallelogram.rs:110,111,112,504,510,511,526; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/prediction_scheme_tex_coords_portable.rs:537,538,547,548,746; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/prediction_scheme_wrap.rs:333,335,336,351; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/sequential_integer_attribute_decoder.rs:975; std:core/src/iter/adapters/step_by.rs:36		Cannot decode bytes while bit decoding is active | Cannot set position while bit decoding is active | assertion failed: step != 0 | mid > lenInvalidInt
+6			5033	17	2		/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/sync.rs:416; std:alloc/src/sync.rs:2277		called `Result::unwrap()` on an `Err` value
+7			3897	19	2		d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/ans.rs:137; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/decoder_buffer.rs:607,616; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/rans_symbol_decoder.rs:409,444,445,460,467,475,476,523,545,546,558,564,581,598,605,606		Bit decoding already active | Bit width exceeds 32 bits | Buffer ran out reading the raw symbol bit length | Buffer ran out reading the symbol coding scheme
+8			3770	15	1		d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/decoder_buffer.rs:824; std:alloc/src/collections/btree/node.rs:240,694,1232,1299,1876		assertion failed: edge.height == self.height - 1 | assertion failed: src.len() == dst.len() | metadata entries count | sub-metadata count
+9			4082	12	2				
+10			3081	6	1				
+11			3208	20	1				
+12			3095	20	2				
+13			2908	0	1				
+14			2140	2	6				
+15			2049	4	2				
+16			40199	77	0		/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/sync.rs:416; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/ans.rs:137; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/attribute_octahedron_transform.rs:200,201,213; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/attribute_quantization_transform.rs:923,978; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/corner_table.rs:429,458,686; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/decoder_buffer.rs:607,616,741,824; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/edgebreaker_connectivity_decoder.rs:573; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/mesh.rs:63,103,104,105,157; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/mesh_attribute_corner_table.rs:41,48,54,58,111,123,128; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/mesh_decoder.rs:702,739,742,751,752,753,908,909,1085,1234,1351,1763,1772,1804,1807; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/mesh_edgebreaker_decoder.rs:1180; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/mesh_edgebreaker_traversal_valence_decoder.rs:205,319; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/point_cloud.rs:129; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/sequential_generic_attribute_decoder.rs:70; std:alloc/src/string.rs:2953		Bit decoding already active | Bit decoding not active | Cannot decode bytes while bit decoding is active | Failed to allocate dequantized values
+17			1846	5	2				
+18			1642	4	1				
+19			1502	7	1		std:core/src/slice/sort/stable/quicksort.rs:71,77		mid > lenInvalidInt
+20			1454	7	1		std:core/src/slice/sort/stable/quicksort.rs:71,77		mid > lenInvalidInt
+21			1428	10	2				
+22			1402	7	2				
+23			1478	4	2				
+24			1302	5	1				
+25			1247	7	1		d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/corner_traversal.rs:58,66,71,78,111,113; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/mesh.rs:166		
+26			1080	5	1				
+27			989	3	2				
+28			958	5	1				
+29			910	0	4				
+30			878	2	1				
+31			743	1	2				
+32			734	1	2				
+33			656	0	3				
+34			657	2	1				
+35			1091	12	1		d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/rans_symbol_decoder.rs:201,214,221		Cannot decode bytes while bit decoding is active
+36			668	3	3		std:alloc/src/collections/btree/navigate.rs:600		
+37			656	0	1				
+38			643	2	1				
+39			626	1	6				
+40			548	2	5				
+41			531	8	6		d/index.crates.io-1949cf8c6b5b557f/dlmalloc-0.2.14/src/dlmalloc.rs:1257,1263		assertion failed: psize <= size + max_overhead | assertion failed: psize >= size + min_overhead
+42			490	5	1				
+43			507	0	2				
+44			559	3	2				
+45			492	1	3				
+46			484	2	1		d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/sequential_integer_attribute_decoder.rs:1312		
+47			482	4	1				
+48			480	1	1				
+49	MVfC	OI.constructor	620	7	0				
+50			474	0	1				
+51			485	3	3				
+52			460	2	5				
+53			583	0	2				
+54			458	1	1		d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/prediction_scheme_normal_octahedron_canonicalized_decoding_transform.rs:108		
+55			440	1	1				
+56			439	5	1				
+57			433	0	2				
+58			408	6	1		d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/decoder_buffer.rs:780		Buffer advance overflow
+59			422	0	1				
+60			410	4	2		p1d/lib.rs:57		
+61			403	3	9				Cannot decode bytes while bit decoding is active | Varint exceeds 64 bits
+62			392	1	2				
+63			360	2	1				
+64			354	6	2		d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/decoder_buffer.rs:824		Cannot decode bytes while bit decoding is active
+65			514	7	1				
+66			358	4	1			/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/sync.rs	
+67			345	3	1				
+68			464	0	2				
+69			337	2	1				
+70			349	0	4				
+71			320	1	7				
+72			318	4	1				
+73			288	2	1				
+74	GEfn	EI	268	4	0		d/index.crates.io-1949cf8c6b5b557f/dlmalloc-0.2.14/src/dlmalloc.rs:1257,1263		assertion failed: psize <= size + max_overhead | assertion failed: psize >= size + min_overhead
+75			263	0	10				
+76			286	0	2				
+77			255	1	1				
+78			268	0	2				
+79			283	4	1				
+80			258	1	1				
+81			253	4	1				
+82			250	1	5				
+83			297	8	1		d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/decoder_buffer.rs:824		Cannot decode bytes while bit decoding is active
+84			233	0	1				
+85			236	2	1				
+86			220	2	2				
+87			216	4	1				
+88			209	3	1				
+89			265	4	2				
+90			211	2	2				
+91			207	4	1				
+92			194	2	1				
+93	WKqI	VI	177	0	0				
+94			194	5	24		/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/fmt.rs:657		a formatting trait implementation returned an error when the underlying stream did not
+95			189	5	1				
+96			189	0	4				
+97			186	1	1				
+98			166	4	1				
+99			138	4	2		d/index.crates.io-1949cf8c6b5b557f/dlmalloc-0.2.14/src/dlmalloc.rs:1257,1263		assertion failed: psize <= size + max_overhead | assertion failed: psize >= size + min_overhead
+100			164	2	3				
+101			163	2	1				
+102			150	4	1				
+103			157	4	7				
+104			156	0	1				
+105			230	5	1				
+106			127	1	13				
+107			142	1	0				
+108			141	1	0				
+109			142	0	2				
+110			132	1	0				
+111			131	2	1				
+112			229	5	1				
+113			131	2	1		d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/mesh.rs:166; d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/mesh_decoder.rs:1643		
+114			136	0	1				
+115			131	1	0				
+116			129	1	0				
+117			129	1	0				
+118			129	1	1				
+119			124	1	2				
+120			131	3	1				Bit decoding already active | Bit stream end position overflow | Bit stream size too large
+121			130	5	1				
+122			124	3	1				
+123			126	4	1		d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/decoder_buffer.rs:668		Cannot decode bytes while bit decoding is active
+124			122	4	3		d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/decoder_buffer.rs:668		Cannot decode bytes while bit decoding is active
+125			116	3	1				
+126			340	5	1	console.error	/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/sys/sync/rwlock/no_threads.rs:24,65; std:alloc/src/string.rs:2953		a Display implementation returned an error unexpectedly | panicked at 
+127			108	3	2				
+128			117	2	3				
+129			108	1	0				
+130			106	3	3		d/index.crates.io-1949cf8c6b5b557f/dlmalloc-0.2.14/src/dlmalloc.rs:1257,1263; p9/ballast.rs:43		assertion failed: psize <= size + max_overhead | assertion failed: psize >= size + min_overhead
+131			100	1	5				
+132			103	3	1		d/index.crates.io-1949cf8c6b5b557f/draco-core-2.5.0/src/decoder_buffer.rs:824		
+133			106	0	1				
+134			106	0	1				
+135			103	2	1				
+136			95	1	5				
+137	NUqH	OI.free	97	4	0				attempted to take ownership of Rust value while it was borrowed
+138			91	1	1				
+139			91	2	1				
+140			96	2	0				
+141			80	3	1				
+142			83	1	1				
+143			83	1	1				
+144			82	4	1				
+145			82	2	31				
+146			77	1	1				
+147			69	3	1				
+148			78	2	2				
+149			68	1	1				
+150			78	1	3				
+151			76	2	19				
+152	RtOB	ZI	54	0	0				
+153			69	4	1				
+154			69	4	1				
+155			69	4	1				
+156			69	1	0				
+157			72	1	1				
+158			74	4	58				
+159			72	3	13				
+160			70	2	8				
+161			65	4	1				
+162			69	1	1				
+163			68	2	2				
+164			68	1	5				
+165			68	2	2				
+166			66	1	1				
+167			66	1	1				
+168			67	2	2				
+169			72	3	2				
+170			64	2	1				
+171			63	3	1				
+172			62	1	1				
+173			52	2	1				
+174			61	0	2				
+175			59	3	2				
+176			59	1	0				
+177			53	1	1				
+178			52	2	2				
+179			47	2	1				
+180			55	3	2				
+181			49	3	1				
+182			49	3	1				
+183			55	3	1				
+184			49	3	1				
+185			63	3	2				
+186			49	1	1				
+187			52	2	3				
+188			52	2	1				
+189			52	2	9				
+190			52	2	2				
+191			51	3	3				
+192			52	2	2				
+193			52	2	3				
+194			52	2	2				
+195			52	2	2				
+196			52	2	1				
+197			51	3	1				
+198			52	2	5				
+199			52	2	2				
+200			52	2	2				
+201			52	2	2				
+202			52	2	3				
+203			52	2	2				
+204			52	2	2				
+205			49	1	1				
+206			49	2	2				
+207			44	2	1				
+208			51	2	2				
+209			50	2	4				
+210			50	3	19				
+211			45	1	1				
+212			52	1	1				
+213	qPyd	QI	46	1	0				
+214			42	1	1				
+215			39	1	4				
+216			45	2	79		d/index.crates.io-1949cf8c6b5b557f/dlmalloc-0.2.14/src/dlmalloc.rs:1257,1263		assertion failed: psize <= size + max_overhead | assertion failed: psize >= size + min_overhead
+217			43	1	1				
+218			44	2	11				
+219			43	1	1				
+220	gYAg	RI	59	2	0		p9/memory_growth.rs:39		
+221			41	1	2				
+222			36	2	1				
+223			44	1	0				
+224			44	2	3				
+225			43	0	1				
+226			43	0	1				
+227			42	1	0				
+228			42	1	0				
+229			36	2	1				
+230			35	1	10				
+231			33	2	1				
+232			33	2	1				
+233			33	2	1				
+234			33	2	1				
+235			36	0	7				
+236			32	1	3				
+237			32	1	4				
+238			31	1	1				
+239			31	1	1				
+240			29	1	0				
+241			30	1	0				
+242			98	1	18				
+243			29	1	5				
+244			27	0	1				
+245	N6Hy,Vc8F	yL	25	1	0		/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/panicking.rs:144		
+246	mRiR	MI, OI.build	25	1	0				
+247			24	1	44				
+248	WGgC	MI	24	1	0				
+249			21	1	1				
+250			21	1	2				
+251			18	1	1				
+252	UlVu	OI.build	44667	99	0		/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/sync.rs:416; hashbrown-0.17.1/src/raw.rs:36; p1d/lib.rs:57		recursive use of an object detected which would lead to unsafe aliasing in rust
+253			18	0	0				
+254			18	0	0				
+255			18	1	1				
+256	Xu8A	MI	216	4	0				
+257			15	1	4				
+258	k1Rh	rI	39	2	0				
+259			14	0	0				
+260			14	0	0				
+261			14	0	0				
+262			12	1	1				
+263			1	0	0				
+264			9	1	76				
+265			10	0	0				
+266			9	1	8				
+267	F8Tq	xI	8	0	0				
+268			8	0	0				
+269			8	0	0				
+270			8	0	0				
+271			8	0	0				
+272			7	0	0				
+273	jAr0	OI.build, rI	6	1	0				
+274			6	1	0				
+275			6	1	0				
+276			6	0	0				
+277			5	1	22		/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/raw_vec/mod.rs:28		
+278			5	1	0				
+279			5	1	2				attempt to divide by zeroattempt to divide with ove
+280			5	1	0				
+281			5	1	2				called `Option::unwrap()` on a `None` value
+282			5	1	1				attempt to divide with overflowuser-provided comparison functio
+283			5	1	4		/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/slice/sort/shared/smallsort.rs:854		
+284			5	1	0				
+285			5	1	0				
+286			4	1	2				null pointer passed to rust
+287			4	1	3	new Error			
+288			4	1	0				RefCell already borrowed
+289			4	0	0				
+290	J6OF	jI	3	1	0				
+291	Be8q	iI	3	0	0				
+292			3	0	0				
+293	DxrQ	YI	1	0	0				
+294			1	0	0				

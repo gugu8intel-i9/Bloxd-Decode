@@ -1,6 +1,6 @@
 
 
-[Full decode](BLOXD-FULL-DECODE.md) · [Block IDs](data/block-ids.tsv) · [Block properties](data/block-properties.tsv) · [Scripting API](data/script-api.md) · [WASM functions](data/functions) · [WASM modules](data/wasm.md) · [Routes](data/routes.txt) · [Versioned names](data/versioned-names.txt)
+[Full decode](BLOXD-FULL-DECODE.md) · [Block IDs](data/block-ids.tsv) · [Block properties](data/block-properties.tsv) · [Scripting API](data/script-api.md) · [WASM functions](data/functions) · [Imports](data/imports.tsv) · [Exports](data/exports.tsv) · [WASM modules](data/wasm.md) · [Routes](data/routes.txt) · [Versioned names](data/versioned-names.txt)
 
 ## Regenerating `data/`
 
@@ -11,6 +11,7 @@ python3 tools/fetch.py
 (cd tools && npm install && npx playwright install chromium)
 node tools/extract.js
 python3 tools/extract_static.py
+node tools/glue.js
 python3 tools/funcmap.py
 ```
 
