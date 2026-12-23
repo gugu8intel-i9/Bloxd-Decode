@@ -1,425 +1,425 @@
-index	export	wat_lines	calls	called_by	source_locations	messages
-5		3865	26	1	p1d/lib.rs:57; p23/recorder.rs:184	
-6		3092	9	4	p23/recorder.rs:184	
-7		2157	2	4		
-8		2204	33	1	d/index.crates.io-1949cf8c6b5b557f/miniz_oxide-0.9.1/src/deflate/buffer.rs:50,51,52; p22/container.rs:193,194	called `Result::unwrap()` on an `Err` value
-9		4172	39	1	p1d/lib.rs:57; std:core/src/slice/sort/select.rs:29,37,38,42,43,55,56,118,128,129	
-10		1457	2	1	d/index.crates.io-1949cf8c6b5b557f/miniz_oxide-0.9.1/src/deflate/core.rs:974,993,994,998,1002,1003,1007,1014,1023,1028,1057,1076,1091,1100,1106,1122,1123,1145	
-11		2701	23	3	p1d/lib.rs:57; p2c/rle.rs:241,311,313	
-12		982	11	2		
-13		1879	7	1	d/index.crates.io-1949cf8c6b5b557f/miniz_oxide-0.9.1/src/deflate/core.rs:602,625,626,657,804,831,1195,1197,1198,1255,1264,1266,1273,1709	assertion failed: code < MAX_HUFF_SYMBOLS_2
-14		12362	125	1	p1d/lib.rs:57	
-15		880	12	1		
-16		666	13	2		
-17		630	3	1		
-18		526	3	2		
-19		486	5	1		
-20		890	24	1		
-21		472	6	5	dlmalloc-0.2.14/src/dlmalloc.rs:1257,1263	assertion failed: psize <= size + max_overhead | assertion failed: psize >= size + min_overhead
-22		457	0	2		
-23		467	3	2		
-24		432	0	1		
-25		423	9	1		
-26		408	5	3		
-27		406	5	1		
-28		386	1	3		
-29		391	3	2	dlmalloc-0.2.14/src/dlmalloc.rs:1357	
-30		371	2	3		
-31		358	4	2	p15/rec/seal.rs:937,939	
-32		339	0	1		
-33		358	0	10		
-34		386	1	2		
-35		322	1	1		
-36		1471	19	1		
-37		290	6	3		
-38		279	3	1		
-39		282	0	0		
-40		276	2	2		
-41		263	0	9		
-42		456	7	2		
-43		714	8	2	std:core/src/slice/sort/select.rs:190,191,196,197,206,210,241,264,267,270,272,275,277,282,284	
-44		265	8	2		
-45		241	6	4		
-46		463	10	2	p23/write.rs:91,102,107; std:core/src/slice/index.rs:1009	
-47		260	1	2		
-48		235	2	2		
-49		1026	9	2		
-50		245	1	2		
-51		237	8	1	p15/rec/write.rs:196,203	
-52		239	2	2		
-53		224	1	1		
-54		225	3	1		
-55		215	8	1	p15/rec/write.rs:196,203	
-56		211	2	3		
-57		194	1	1		
-58		188	1	1		
-59		831	4	1		
-60		189	0	4		
-61		324	2	2		
-62		172	1	1		
-63		463	4	2		
-64		284	7	4		
-65		169	5	2		
-66		161	2	2		
-67		168	2	3		
-68		154	1	1		
-69		160	0	1		
-70		162	0	3		
-71		273	3	4		
-72		157	3	1		
-73		150	5	1		
-74		131	1	10		
-75		149	0	3		
-76		144	0	3		
-77		133	1	0		
-78		142	2	1		
-79		447	11	2		
-80		139	1	3		
-81		139	1	2		
-82		175	4	1		
-83		139	1	4		
-84		129	0	3		
-85		129	1	0		
-86		129	1	0		
-87		128	4	2		
-88		131	0	1		
-89		125	1	4		
-90		127	0	1		
-91		131	1	3		
-92		129	2	2		
-93		238	5	6		
-94		130	0	1		
-95		130	0	3		
-96		134	1	1	d/index.crates.io-1949cf8c6b5b557f/miniz_oxide-0.9.1/src/deflate/core.rs:2371,2372	
-97		123	6	2		
-98		123	0	1		
-99		123	1	0		
-100		124	1	3		
-101		124	0	1		
-102		122	5	5		
-103		123	1	2		
-104		123	0	2		
-105		124	3	3		
-106		125	0	1		
-107		127	7	2		
-108		2741	6	1	d/index.crates.io-1949cf8c6b5b557f/miniz_oxide-0.9.1/src/deflate/core.rs:1981,2061,2188,2193,2276,2493; d/index.crates.io-1949cf8c6b5b557f/miniz_oxide-0.9.1/src/deflate/stored.rs:47,58	
-109		121	0	1		
-110		118	0	7		
-111		406	7	1		
-112		114	0	2		
-113		117	3	1		
-114		118	0	1		
-115		117	0	1		
-116		117	1	2		
-117		107	2	4		
-118		118	0	2		
-119		145	0	1		
-120		340	1	1		
-121		253	4	6		
-122		162	1	1	/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/sys/sync/rwlock/no_threads.rs:24,65	
-123		113	1	5		
-124		108	0	1		
-125		106	1	1		
-126		107	1	3		
-127		101	3	2		
-128		106	3	2		
-129		100	0	1		
-130		99	1	3		
-131		105	1	2		
-132		106	1	1	std:core/src/slice/sort/select.rs:300,303,306	
-133		104	0	1		
-134		100	0	1		
-135		101	2	1		
-136		45	2	1		
-137		186	13	2		
-138		97	3	1		
-139		96	3	0		
-140		90	0	2		
-141		42	2	2		
-142		93	2	1	d/index.crates.io-1949cf8c6b5b557f/miniz_oxide-0.9.1/src/deflate/core.rs:748,753	assertion failed: bits <= ((1u32 << len) - 1u32)
-143		87	1	18		
-144		175	2	4		
-145		90	2	3		
-146	o84T	392	16	0		
-147		86	7	2		
-148		90	0	2		
-149		87	1	3	p15/rec/write.rs:28,29,30	
-150		249	0	2		
-151		89	3	5		
-152		86	1	2		
-153		85	2	2		
-154		82	0	4		
-155		209	3	2		
-156		83	2	2		
-157		87	1	1		
-158		87	1	1		
-159		81	1	10		
-160		79	2	2		
-161		81	0	2		
-162		75	1	1		
-163		81	1	1		
-164		74	0	2		
-165		75	1	3		
-166		72	0	2		
-167		76	1	1		
-168		126	1	2		
-169		77	1	1		
-170		76	2	6		
-171		70	2	2	p15/rec/write.rs:73,74	
-172		130	3	2		
-173		75	0	2		
-174		75	1	1		
-175		72	1	2		
-176		68	1	6		
-177		76	0	2		
-178		69	0	3		
-179		76	5	1		
-180		74	1	2		
-181		66	0	2		
-182		69	0	1		
-183		68	2	2		
-184		63	2	1		
-185		68	0	1		
-186		66	1	2		
-187		63	4	1		
-188		60	3	1	d/index.crates.io-1949cf8c6b5b557f/miniz_oxide-0.9.1/src/deflate/core.rs:1601	called `Result::unwrap()` on an `Err` value
-189	NTOi	221	5	0		
-190		62	0	2		
-191		63	0	3		
-192		64	1	1		
-193		75	7	1		
-194		64	0	1		
-195		60	1	4		
-196		58	2	3		
-197		67	0	1		
-198		64	6	4		
-199		185	5	0	std:alloc/src/string.rs:2953	a Display implementation returned an error unexpectedly | panicked at 
-200		55	4	2		
-201		61	0	2		
-202		60	3	1		
-203		132	5	1		
-204		58	1	3	p15/rec/write.rs:81,82	
-205		58	0	3		
-206		55	1	16		
-207		58	2	2		
-208		55	3	1	p15/rec/write.rs:65	
-209		59	1	0		
-210		55	2	1	p15/rec/rows.rs:35	
-211		201	0	2		
-212		55	2	2		
-213		56	1	1		
-214		59	3	1		
-215		59	6	3		
-216		51	1	3		
-217		53	2	13		
-218		52	2	6		
-219		52	0	1		
-220		53	1	1		
-221		51	1	1		
-222		53	2	2		
-223		34	2	2		
-224		48	1	1		
-225		50	2	5		
-226		158	0	2		
-227		50	2	3		
-228		39	0	3		
-229		3554	16	1		
-230		50	2	1		
-231		48	2	5		
-232		48	2	5		
-233		48	1	2		
-234		46	1	1		
-235		44	1	6		
-236		35	0	2		
-237		44	0	2		
-238		46	4	4		
-239		47	5	2		
-240		47	1	3		
-241		44	1	1		
-242		151	2	2		
-243		42	0	4		
-244		43	1	2		
-245		40	0	2		
-246		43	1	18		
-247		43	1	8		
-248		45	2	14	dlmalloc-0.2.14/src/dlmalloc.rs:1257,1263	assertion failed: psize <= size + max_overhead | assertion failed: psize >= size + min_overhead
-249		39	1	4		
-250	etWt	111	5	0		attempted to take ownership of Rust value while it was borrowed
-251		42	2	1		
-252		44	1	19		
-253		44	1	4		
-254		43	3	2		
-255		43	2	9		
-256	TDLF	112	4	0		
-257	wXZN	175	5	0		
-258	yqV6	1447	5	0		
-259	MFfb	249	5	0		
-260		39	1	1		
-261		41	1	1		
-262		41	1	1		
-263		42	1	0		
-264		36	2	6		
-265		43	0	1		
-266		43	0	1		
-267		40	1	3		
-268		39	0	3		
-269		231	3	2	p1b/out.rs:158	
-270		42	1	0		
-271		39	2	1		
-272		39	2	1		
-273		90	4	2	std:alloc/src/raw_vec/mod.rs:811	
-274		40	1	1		
-275		36	1	1	/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/vec/mod.rs:2258	
-276		36	1	10		
-277		33	1	2		
-278		38	1	3		
-279		30	1	5		
-280		38	0	8		
-281		35	0	0		
-282		39	0	1		
-283		36	0	4		
-284		36	0	1		
-285		34	2	2		
-286		34	2	5		
-287		35	0	0		
-288		44	5	8		
-289		31	0	0		
-290		32	2	5		
-291		32	2	1		
-292		32	2	2		
-293		32	2	1		
-294		32	2	2		
-295		32	2	2		
-296		32	2	2		
-297		32	2	2		
-298		32	2	2		
-299		28	3	3		
-300		32	2	3		
-301		32	2	2		
-302		29	1	0		
-303		31	2	15		
-304		83	3	2	std:alloc/src/raw_vec/mod.rs:811	
-305		30	1	1		
-306		30	1	1		
-307		30	1	3	std:core/src/slice/index.rs:1009,1020	
-308		28	1	11		
-309		30	0	2		
-310		30	2	0		
-311		20	2	3		
-312		27	1	2		
-313		29	2	13		
-314		23	1	6		
-315		29	2	2		
-316		98	1	17		
-317	FQFQ	25	1	0		
-318		25	3	1		
-319		187	1	0		
-320		226	1	0		
-321		25	2	0		
-322		27	0	1		
-323		26	1	5		
-324		25	2	3		
-325		26	1	9		
-326		23	1	2		
-327		26	0	6		
-328	xFS0	21	2	0		
-329	n9Kt	24	1	0		
-330		22	2	2		
-331		24	1	1		
-332		79	0	0		
-333		20	1	2		
-334		20	2	1		
-335		19	2	4		
-336		23	0	2		
-337		20	2	5		
-338		20	0	1		
-339		20	0	4		
-340		19	1	3		
-341		19	1	2		
-342		47	1	14		
-343		17	1	0		
-344		19	0	2		
-345	Ri7V	837	9	0	/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/fmt.rs:657	a formatting trait implementation returned an error when the underlying stream did not
-346		18	0	1		
-347		17	1	4		
-348		17	0	7		
-349		17	1	6		
-350		18	1	2		
-351		17	1	2	std:core/src/slice/index.rs:1009	
-352		17	1	6		
-353		17	1	2		
-354		16	1	0		
-355		15	0	1		
-356		14	0	2		
-357		15	2	10		
-358		10	2	2		
-359		13	2	2		
-360		12	1	0		
-361		13	0	1		
-362		12	1	0		
-363		11	1	4	hashbrown-0.17.1/src/raw.rs:36	
-364		11	1	2		
-365		11	0	2		
-366		10	1	0		
-367		10	1	0		
-368		11	2	12		
-369		12	2	30	/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/raw_vec/mod.rs:28	
-370		9	0	4		
-371		9	0	3		
-372		9	0	4		
-373		9	1	5		
-374		8	0	1		
-375		8	0	0		
-376		8	0	0		
-377		8	0	5		
-378		7	0	1		
-379		7	0	0		
-380		6	0	3		
-381		6	1	9		
-382		50	3	0		
-383		54	3	0		
-384		6	1	0		
-385		6	0	0		
-386		6	1	0		
-387		5	1	0		
-388		44	1	1	p23/recorder.rs:184	
-389		5	0	2		
-390		5	1	0		
-391		5	1	0		
-392		5	1	2		called `Option::unwrap()` on a `None` value
-393		5	1	0		
-394		2	1	0		
-395		4	1	0		
-396		4	1	3		
-397		4	1	3		null pointer passed to rust
-398		4	1	2		recursive use of an object detected which would lead to unsafe aliasing in rust
-399		4	1	21		
-400		4	0	2		
-401		4	0	2		
-402		4	0	4		
-403		4	1	1		
-404		4	1	2		
-405		4	1	1		
-406		4	1	2		
-407		4	1	1		
-408		4	1	7		
-409		4	1	9		
-410		4	0	0		
-411		27	0	7		
-412		4	1	0		
-413		3	0	0		
-414		3	0	0		
-415	F7pp	69	6	0		
-416	Vmrx	44	4	0		
-417	wFPc	34	3	0		
-418	sc18	41	3	0		
-419	H0ma	28	3	0		
-420	mnTi	28	3	0		
-421	RNyx	28	3	0		
-422	b4da	743	12	0		
-423	ZVHt,ioaA	61	2	0	/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/panicking.rs:144	
-424	DGI7	1	0	0		
-425	giSc	1	1	0		
-426		1	0	0		
-427		1	0	0		
-428		1	0	0		
+index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations	only_caller_file	messages
+5			3865	26	1		p1d/lib.rs:57; p23/recorder.rs:184		
+6			3092	9	4		p23/recorder.rs:184		
+7			2157	2	4				
+8			2204	33	1		d/index.crates.io-1949cf8c6b5b557f/miniz_oxide-0.9.1/src/deflate/buffer.rs:50,51,52; p22/container.rs:193,194		called `Result::unwrap()` on an `Err` value
+9			4172	39	1		p1d/lib.rs:57; std:core/src/slice/sort/select.rs:29,37,38,42,43,55,56,118,128,129		
+10			1457	2	1		d/index.crates.io-1949cf8c6b5b557f/miniz_oxide-0.9.1/src/deflate/core.rs:974,993,994,998,1002,1003,1007,1014,1023,1028,1057,1076,1091,1100,1106,1122,1123,1145		
+11			2701	23	3		p1d/lib.rs:57; p2c/rle.rs:241,311,313		
+12			982	11	2				
+13			1879	7	1		d/index.crates.io-1949cf8c6b5b557f/miniz_oxide-0.9.1/src/deflate/core.rs:602,625,626,657,804,831,1195,1197,1198,1255,1264,1266,1273,1709		assertion failed: code < MAX_HUFF_SYMBOLS_2
+14			12362	125	1		p1d/lib.rs:57		
+15			880	12	1				
+16			666	13	2				
+17			630	3	1				
+18			526	3	2				
+19			486	5	1				
+20			890	24	1				
+21			472	6	5		dlmalloc-0.2.14/src/dlmalloc.rs:1257,1263		assertion failed: psize <= size + max_overhead | assertion failed: psize >= size + min_overhead
+22			457	0	2				
+23			467	3	2				
+24			432	0	1				
+25			423	9	1			p1d/lib.rs	
+26			408	5	3				
+27			406	5	1				
+28			386	1	3				
+29			391	3	2		dlmalloc-0.2.14/src/dlmalloc.rs:1357		
+30			371	2	3				
+31			358	4	2		p15/rec/seal.rs:937,939		
+32			339	0	1				
+33			358	0	10				
+34			386	1	2				
+35			322	1	1				
+36			1471	19	1			p1d/lib.rs	
+37			290	6	3				
+38			279	3	1			p1d/lib.rs	
+39			282	0	0				
+40			276	2	2				
+41			263	0	9				
+42			456	7	2				
+43			714	8	1		std:core/src/slice/sort/select.rs:190,191,196,197,206,210,241,264,267,270,272,275,277,282,284		
+44			265	8	2				
+45			241	6	4				
+46			463	10	2		p23/write.rs:91,102,107; std:core/src/slice/index.rs:1009		
+47			260	1	2				
+48			235	2	2			p1d/lib.rs	
+49			1026	9	2				
+50			245	1	2				
+51			237	8	1		p15/rec/write.rs:196,203		
+52			239	2	2				
+53			224	1	1				
+54			225	3	1				
+55			215	8	1		p15/rec/write.rs:196,203		
+56			211	2	3				
+57			194	1	1			p1d/lib.rs	
+58			188	1	1			p1d/lib.rs	
+59			831	4	1				
+60			189	0	4				
+61			324	2	2				
+62			172	1	1				
+63			463	4	2				
+64			284	7	4				
+65			169	5	2				
+66			161	2	2				
+67			168	2	3				
+68			154	1	1			p1d/lib.rs	
+69			160	0	1				
+70			162	0	3				
+71			273	3	4				
+72			157	3	1				
+73			150	5	1			p1d/lib.rs	
+74			131	1	10				
+75			149	0	3				
+76			144	0	3				
+77			133	1	0				
+78			142	2	1				
+79			447	11	2				
+80			139	1	3				
+81			139	1	2				
+82			175	4	1			p1d/lib.rs	
+83			139	1	4				
+84			129	0	3				
+85			129	1	0				
+86			129	1	0				
+87			128	4	2				
+88			131	0	1			p1d/lib.rs	
+89			125	1	4				
+90			127	0	1				
+91			131	1	3				
+92			129	2	2				
+93			238	5	6				
+94			130	0	1				
+95			130	0	3				
+96			134	1	1		d/index.crates.io-1949cf8c6b5b557f/miniz_oxide-0.9.1/src/deflate/core.rs:2371,2372		
+97			123	6	2				
+98			123	0	1			p1d/lib.rs	
+99			123	1	0				
+100			124	1	3				
+101			124	0	1				
+102			122	5	5				
+103			123	1	2				
+104			123	0	2				
+105			124	3	3				
+106			125	0	1				
+107			127	7	2				
+108			2741	6	1		d/index.crates.io-1949cf8c6b5b557f/miniz_oxide-0.9.1/src/deflate/core.rs:1981,2061,2188,2193,2276,2493; d/index.crates.io-1949cf8c6b5b557f/miniz_oxide-0.9.1/src/deflate/stored.rs:47,58		
+109			121	0	1			p1d/lib.rs	
+110			118	0	7				
+111			406	7	1				
+112			114	0	2				
+113			117	3	1				
+114			118	0	1				
+115			117	0	1			d/index.crates.io-1949cf8c6b5b557f/miniz_oxide-0.9.1/src/deflate/core.rs	
+116			117	1	2				
+117			107	2	4				
+118			118	0	2				
+119			145	0	1			p1d/lib.rs	
+120			340	1	1			p1d/lib.rs	
+121			253	4	6				
+122			162	1	1		/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/sys/sync/rwlock/no_threads.rs:24,65		
+123			113	1	5				
+124			108	0	1			d/index.crates.io-1949cf8c6b5b557f/miniz_oxide-0.9.1/src/deflate/core.rs	
+125			106	1	1				
+126			107	1	3				
+127			101	3	2				
+128			106	3	2				
+129			100	0	1			p1d/lib.rs	
+130			99	1	3				
+131			105	1	2				
+132			106	1	1		std:core/src/slice/sort/select.rs:300,303,306		
+133			104	0	1			p1d/lib.rs	
+134			100	0	1			p23/recorder.rs	
+135			101	2	1			p23/recorder.rs	
+136			45	2	1				
+137			186	13	2				
+138			97	3	1			p1d/lib.rs	
+139			96	3	0				
+140			90	0	2				
+141			42	2	2				
+142			93	2	1		d/index.crates.io-1949cf8c6b5b557f/miniz_oxide-0.9.1/src/deflate/core.rs:748,753		assertion failed: bits <= ((1u32 << len) - 1u32)
+143			87	1	18				
+144			175	2	4				
+145			90	2	3				
+146	o84T	XI.yLI	392	16	0				
+147			86	7	2				
+148			90	0	2				
+149			87	1	3		p15/rec/write.rs:28,29,30		
+150			249	0	2				
+151			89	3	5				
+152			86	1	2				
+153			85	2	2				
+154			82	0	4				
+155			209	3	2				
+156			83	2	2				
+157			87	1	1			p23/recorder.rs	
+158			87	1	1				
+159			81	1	10				
+160			79	2	2				
+161			81	0	2				
+162			75	1	1				
+163			81	1	1				
+164			74	0	2				
+165			75	1	3				
+166			72	0	2				
+167			76	1	1			p1d/lib.rs	
+168			126	1	2				
+169			77	1	1				
+170			76	2	6				
+171			70	2	2		p15/rec/write.rs:73,74		
+172			130	3	2				
+173			75	0	2			p1d/lib.rs	
+174			75	1	1				
+175			72	1	1			p1d/lib.rs	
+176			68	1	6				
+177			76	0	2				
+178			69	0	3				
+179			76	5	1				
+180			74	1	2				
+181			66	0	2				
+182			69	0	1				
+183			68	2	2				
+184			63	2	1				
+185			68	0	1				
+186			66	1	2				
+187			63	4	1				
+188			60	3	1		d/index.crates.io-1949cf8c6b5b557f/miniz_oxide-0.9.1/src/deflate/core.rs:1601		called `Result::unwrap()` on an `Err` value
+189	NTOi	XI.command	221	5	0				
+190			62	0	2				
+191			63	0	3				
+192			64	1	1				
+193			75	7	1			p1d/lib.rs	
+194			64	0	1			p23/write.rs	
+195			60	1	4				
+196			58	2	3				
+197			67	0	1			p1d/lib.rs	
+198			64	6	4				
+199			185	5	0	console.error	std:alloc/src/string.rs:2953		a Display implementation returned an error unexpectedly | panicked at 
+200			55	4	2				
+201			61	0	2				
+202			60	3	1			p1d/lib.rs	
+203			132	5	1			p1d/lib.rs	
+204			58	1	3		p15/rec/write.rs:81,82		
+205			58	0	3				
+206			55	1	16				
+207			58	2	2				
+208			55	3	1		p15/rec/write.rs:65		
+209			59	1	0				
+210			55	2	1		p15/rec/rows.rs:35		
+211			201	0	2				
+212			55	2	2				
+213			56	1	1			p23/write.rs	
+214			59	3	1			p1d/lib.rs	
+215			59	6	3				
+216			51	1	3				
+217			53	2	13				
+218			52	2	6				
+219			52	0	1			p1d/lib.rs	
+220			53	1	1				
+221			51	1	1				
+222			53	2	2				
+223			34	2	2				
+224			48	1	1			p1d/lib.rs	
+225			50	2	5				
+226			158	0	2				
+227			50	2	3				
+228			39	0	3				
+229			3554	16	1				
+230			50	2	1				
+231			48	2	5				
+232			48	2	5				
+233			48	1	2				
+234			46	1	1				
+235			44	1	6				
+236			35	0	2				
+237			44	0	2			p15/rec/write.rs	
+238			46	4	4				
+239			47	5	2				
+240			47	1	3				
+241			44	1	1			p23/write.rs	
+242			151	2	2				
+243			42	0	4				
+244			43	1	2				
+245			40	0	2				
+246			43	1	18				
+247			43	1	8				
+248			45	2	14		dlmalloc-0.2.14/src/dlmalloc.rs:1257,1263		assertion failed: psize <= size + max_overhead | assertion failed: psize >= size + min_overhead
+249			39	1	4				
+250	etWt	OI, XI.free	111	5	0				attempted to take ownership of Rust value while it was borrowed
+251			42	2	1			p1d/lib.rs	
+252			44	1	19				
+253			44	1	4				
+254			43	3	2				
+255			43	2	9				
+256	TDLF	XI.JLI	112	4	0				
+257	wXZN	XI.feed	175	5	0				
+258	yqV6	XI.constructor	1447	5	0				
+259	MFfb	XI.stage	249	5	0				
+260			39	1	1				
+261			41	1	1			p1d/lib.rs	
+262			41	1	1			p1d/lib.rs	
+263			42	1	0				
+264			36	2	6				
+265			43	0	1				
+266			43	0	1				
+267			40	1	3				
+268			39	0	3				
+269			231	3	2		p1b/out.rs:158		
+270			42	1	0				
+271			39	2	1			p1d/lib.rs	
+272			39	2	1			p1d/lib.rs	
+273			90	4	2		std:alloc/src/raw_vec/mod.rs:811		
+274			40	1	1				
+275			36	1	1		/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/vec/mod.rs:2258		
+276			36	1	10				
+277			33	1	2				
+278			38	1	3				
+279			30	1	5				
+280			38	0	8				
+281			35	0	0				
+282			39	0	1			p1d/lib.rs	
+283			36	0	4				
+284			36	0	1				
+285			34	2	2				
+286			34	2	5				
+287			35	0	0				
+288			44	5	8				
+289			31	0	0				
+290			32	2	5				
+291			32	2	1			p1d/lib.rs	
+292			32	2	2				
+293			32	2	1				
+294			32	2	2				
+295			32	2	2				
+296			32	2	2				
+297			32	2	2				
+298			32	2	2				
+299			28	3	3				
+300			32	2	3				
+301			32	2	2				
+302			29	1	0				
+303			31	2	15				
+304			83	3	2		std:alloc/src/raw_vec/mod.rs:811		
+305			30	1	1			p1d/lib.rs	
+306			30	1	1				
+307			30	1	3		std:core/src/slice/index.rs:1009,1020		
+308			28	1	11				
+309			30	0	2				
+310			30	2	0				
+311			20	2	3				
+312			27	1	2				
+313			29	2	13				
+314			23	1	6				
+315			29	2	2				
+316			98	1	17				
+317	FQFQ	aI	25	1	0				
+318			25	3	1				
+319			187	1	0				
+320			226	1	0				
+321			25	2	0				
+322			27	0	1				
+323			26	1	5				
+324			25	2	3				
+325			26	1	9				
+326			23	1	2				
+327			26	0	6				
+328	xFS0	XI.HeI	21	2	0				
+329	n9Kt	aI	24	1	0				
+330			22	2	2				
+331			24	1	1				
+332			79	0	0				
+333			20	1	2				
+334			20	2	1				
+335			19	2	4				
+336			23	0	2				
+337			20	2	5				
+338			20	0	1			p1d/lib.rs	
+339			20	0	4				
+340			19	1	3				
+341			19	1	2				
+342			47	1	14				
+343			17	1	0	performance.now			
+344			19	0	2				
+345	Ri7V	aI	837	9	0		/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/fmt.rs:657		a formatting trait implementation returned an error when the underlying stream did not
+346			18	0	1			p1d/lib.rs	
+347			17	1	4				
+348			17	0	7				
+349			17	1	6				
+350			18	1	2				
+351			17	1	2		std:core/src/slice/index.rs:1009		
+352			17	1	6				
+353			17	1	2				
+354			16	1	0				
+355			15	0	1			p1d/lib.rs	
+356			14	0	2				
+357			15	2	10				
+358			10	2	2				
+359			13	2	2				
+360			12	1	0				
+361			13	0	1			p1d/lib.rs	
+362			12	1	0				
+363			11	1	4		hashbrown-0.17.1/src/raw.rs:36		
+364			11	1	2				
+365			11	0	2				
+366			10	1	0				
+367			10	1	0				
+368			11	2	12				
+369			12	2	30		/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/raw_vec/mod.rs:28		
+370			9	0	4				
+371			9	0	3				
+372			9	0	4				
+373			9	1	5				
+374			8	0	1			p1d/lib.rs	
+375			8	0	0				
+376			8	0	0				
+377			8	0	5				
+378			7	0	1				
+379			7	0	0				
+380			6	0	3				
+381			6	1	9				
+382			50	3	0				
+383			54	3	0				
+384			6	1	0				
+385			6	0	0				
+386			6	1	0				
+387			5	1	0				
+388			44	1	1		p23/recorder.rs:184		
+389			5	0	2				
+390			5	1	0				
+391			5	1	0				
+392			5	1	2				called `Option::unwrap()` on a `None` value
+393			5	1	0				
+394			2	1	0				
+395			4	1	0				
+396			4	1	3	new Error			
+397			4	1	3				null pointer passed to rust
+398			4	1	2				recursive use of an object detected which would lead to unsafe aliasing in rust
+399			4	1	21				
+400			4	0	2				
+401			4	0	2				
+402			4	0	4				
+403			4	1	1				
+404			4	1	2				
+405			4	1	1				
+406			4	1	2				
+407			4	1	1				
+408			4	1	7				
+409			4	1	9				
+410			4	0	0				
+411			27	0	7				
+412			4	1	0				
+413			3	0	0				
+414			3	0	0				
+415	F7pp	XI.busy	69	6	0				
+416	Vmrx	XI.vLI	44	4	0				
+417	wFPc	XI.HLI	34	3	0				
+418	sc18	XI.TLI	41	3	0				
+419	H0ma	XI.pLI	28	3	0				
+420	mnTi	XI.zLI	28	3	0				
+421	RNyx	XI.hLI	28	3	0				
+422	b4da	XI.step	743	12	0				
+423	ZVHt,ioaA	lI	61	2	0		/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/panicking.rs:144		
+424	DGI7	SI	1	0	0				
+425	giSc	fI	1	1	0	memory			
+426			1	0	0				
+427			1	0	0				
+428			1	0	0				

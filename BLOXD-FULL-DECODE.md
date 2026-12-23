@@ -41,6 +41,7 @@ Earlier versions of this document got these wrong:
 17. bloxd network capture, decoded
 18. Extracted tables
 19. Functions and block properties
+20. What the scrambled names do
 
 Not included: exact memory positions or layouts of players and entities, and a byte map of each message.
 
@@ -2030,3 +2031,22 @@ Same build as section 18.
 
 ### Block properties
 **[Confirmed]** `data/block-properties.tsv` lists, for block IDs 1 to 11,222: break time (`ttb`), tool type, tool level, drops, model, solidity and walking speed multiplier. An empty cell means bloxd's table doesn't set it, not that it's zero or false.
+
+---
+
+<!-- from tools/glue.js -->
+## What the scrambled names do
+
+Same build. The JavaScript glue beside each module says what its short names are for.
+
+- **[Confirmed]** `data/imports.tsv` covers every function import of all 10 modules, with the browser names its JavaScript body reaches. `(none named)` means the body only passes values or handles around.
+- **[Confirmed]** `data/exports.tsv` covers every function export, with the JavaScript functions that call it.
+- **[Confirmed]** Some method names survive scrambling. The replay module has `open`, `play`, `pause`, `seek`, `step`, `stage`, `crop` and `save`. The game core has `frame`, `attach`, `detach`, `resize`, `orbit`, `craft` and `salvage`. The shader pack module has `hooks`, `features` and `variantFlags`.
+- A name is the JavaScript caller's name. It tells you what the page uses the export for, not what the Rust function was called. Names such as `XI.pLI` are still scrambled.
+
+### New columns in `data/functions/`
+| Column | Meaning |
+|---|---|
+| `js_callers` | **[Confirmed]** For exports, the JavaScript functions that call it |
+| `browser_calls` | **[Confirmed]** Browser names reached by the imports this function calls directly |
+| `only_caller_file` | **[Guess]** For a function with no location of its own: every direct caller has one, and they all point to this one file. 462 functions. Calls through a table aren't counted |

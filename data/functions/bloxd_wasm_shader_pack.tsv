@@ -1,277 +1,277 @@
-index	export	wat_lines	calls	called_by	source_locations	messages
-10		5162	9	2	std:core/src/slice/sort/stable/quicksort.rs:71,77	
-11		4881	8	2	std:core/src/slice/sort/stable/quicksort.rs:71,77	
-12		4863	8	2	std:core/src/slice/sort/stable/quicksort.rs:71,77	
-13		4624	33	4	p28/header_info.rs:115,122; std:std/src/sync/once.rs:226	#define can't be inside #ifdef, #ifndef or #else; flags are defined for the whole pack. | #define takes only a flag name; values use const. | A line starting with # must be #define, #ifdef, #ifndef, #else or #endif. | BLOXD_LIGHTING was removed in apiVersion 5; test bloxdLit() in code instead.
-14		4688	4	2		
-15		3566	23	1	p28/compiler.rs:264,266,269,301	
-16		3172	9	2	std:core/src/slice/sort/stable/quicksort.rs:71,77	
-17		2763	11	4	p28/tokenizer.rs:261,297; p28/tokenizer/numbers.rs:34	
-18		19878	63	1	p28/accessors.rs:219,223; p28/compiler/variant_pass.rs:55,72; p28/declarations.rs:123,222,240,249; p28/header_info.rs:184; p28/pack_analysis.rs:124,127,170,172,195,230,279,293,306; p28/pack_analysis/calls.rs:52,60,61,74,77,78,81,89,90,113,123; p28/pack_analysis/roles.rs:72,119; p28/pack_analysis/rules.rs:85,281,301,328,331; p28/texture_names.rs:83,84,93,258; std:std/src/sync/once.rs:226	Packs can only use var, var<private> and var<function>: the engine assigns bindings, and packs get data only through the shader pack API. | Packs can't declare names starting with bloxd, other than the hook functions bloxd<Terrain|Liquid|Model><Vertex|Surface|Light>, bloxdSkyLight and bloxdCloudTexture. | override isn't allowed in packs, since the engine owns pipeline constants; use const.
-19		2157	2	4		
-20		1696	3	2		
-21		2242	8	2	/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/str.rs:223,224	
-22		1575	9	2	p28/emit.rs:98; p28/pack_analysis.rs:80	
-23		1462	0	1		
-24		1434	0	2		
-25		1426	2	2		
-26		1424	2	2		
-27		1402	2	2		
-28		1142	16	2	p28/header_info.rs:184; std:std/src/sync/once.rs:226	
-29		1366	11	1	p28/compiler.rs:374,375; p28/emit.rs:44,51	
-30		833	7	2		
-31		1722	16	2	p28/compiler.rs:129	
-32		762	3	5	/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/str/pattern.rs:1398,1665,1711,1712	
-33		757	15	2	p28/texture_names.rs:115; std:core/src/cell/once.rs:325	
-34		939	9	4	std:core/src/str/pattern.rs:1131,1523	called `Option::unwrap_throw()` on a `None` value
-35		699	4	2	p28/declarations.rs:249	
-36		688	6	2	p28/tokenizer.rs:116,119,123,133,141,147	
-37		598	5	5	std:alloc/src/str.rs:175,200	attempt to join into collection with len > usize::MAX
-38		642	1	1		
-39		629	2	4	std:core/src/str/pattern.rs:1131,1523	
-40		488	2	1		
-41		528	2	1		
-42		497	2	1		
-43		1051	6	2		
-44		492	1	1	p28/pack_analysis.rs:254	
-45		458	3	2		
-46		472	6	20	dlmalloc-0.2.14/src/dlmalloc.rs:1257,1263	assertion failed: psize <= size + max_overhead | assertion failed: psize >= size + min_overhead
-47		437	6	3		
-48		457	0	2		
-49		434	6	4		
-50		431	6	2		
-51		396	2	2		
-52		407	3	1		
-53		392	0	1		
-54		403	8	2	p28/emit.rs:44,49,51	
-55		848	7	2		
-56		391	3	2	dlmalloc-0.2.14/src/dlmalloc.rs:1357	
-57		571	0	7		
-58		392	2	1	p28/pack_analysis.rs:254	
-59		390	2	6		
-60		346	8	2	p28/emit.rs:44,51	
-61		331	5	7	std:alloc/src/str.rs:175,200	attempt to join into collection with len > usize::MAX
-62		324	6	3		
-63		328	0	6		
-64		309	6	1		
-65		314	8	1	p28/emit.rs:44,51	
-66		309	0	23		
-67		322	1	7		
-68		308	8	2		
-69		215	3	2		
-70		310	5	2	std:std/src/sync/once.rs:226	
-71		306	5	2	p28/declarations.rs:123,125	
-72		310	2	2	p28/preprocessor.rs:83	
-73		297	3	2		
-74		301	3	2		
-75		287	1	1		
-76		280	2	1		
-77		1015	0	2		
-78		269	1	2		
-79		263	0	13		
-80		265	1	1		
-81		277	3	1		
-82		263	4	3		
-83		250	0	2		
-84		252	5	1		
-85		244	1	2		
-86		255	5	1	std:alloc/src/str.rs:175,200	attempt to join into collection with len > usize::MAX
-87		248	0	2		
-88		245	3	3		
-89		236	2	0		
-90		225	6	2		
-91		245	0	1		
-92		239	2	2		
-93		226	1	6		
-94		226	1	5		
-95		224	1	6		
-96		226	2	2		
-97		221	0	1		
-98		220	1	3		
-99		220	1	6		
-100		613	6	1		
-101		218	3	2		
-102		210	3	2		
-103		226	2	2		
-104		193	1	1		
-105		211	2	3		
-106		203	4	1	p28/texture_names.rs:22	
-107		197	1	2		
-108		194	2	4		
-109		194	4	23	/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/fmt.rs:657	a formatting trait implementation returned an error when the underlying stream did not
-110		187	1	1		
-111		189	0	1		
-112		187	1	1		
-113		188	0	2		
-114		189	0	4		
-115		178	1	2		
-116		181	1	1	p28/pack_analysis/roles.rs:46,49	
-117		166	2	2		
-118		168	0	0		
-119		172	0	1		
-120		169	2	1		
-121		169	2	1		
-122		169	4	1	p28/texture_names.rs:155	
-123		166	1	2	p28/declarations.rs:168,177	
-124		153	3	1		fn bloxdValidateSkyCells(@builtin(global_invocation_id) g: vec3u) {
-125		157	1	1		
-126		157	1	1		
-127		162	0	3		
-128		148	5	1		
-129		144	1	0		
-130		127	1	7		
-131		149	0	9		
-132		134	1	2		
-133		140	4	4		
-134		132	2	1		
-135		131	1	0		
-136		136	2	7		
-137		129	1	0		
-138		131	1	2		
-139		124	1	0		
-140		123	2	2		
-141		109	1	2		
-142		124	0	2		
-143		116	0	1		
-144		107	1	2		
-145		143	2	1	/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/sys/sync/rwlock/no_threads.rs:24,65	rwlock overflowed read locks
-146		107	2	2		
-147		99	1	1		
-148		97	1	2		
-149		98	4	6		
-150		101	2	2		
-151		101	2	2		
-152		95	1	1	/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/unicode/unicode_data.rs:47	
-153		95	1	1	/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/unicode/unicode_data.rs:47	
-154		99	1	1		
-155		96	3	0		
-156	vQy8	95	5	0		attempted to take ownership of Rust value while it was borrowed
-157		1	0	0		
-158		75	1	4		
-159		82	2	15		
-160		1	0	0		
-161		76	2	32		
-162		72	3	2		
-163		71	1	0		
-164		75	2	0		
-165		68	1	0		
-166		126	3	3		
-167		198	4	0	std:alloc/src/string.rs:2953	a Display implementation returned an error unexpectedly | panicked at 
-168		64	2	1	std:std/src/sync/once.rs:226	
-169		59	1	0		
-170		69	3	6		
-171		49	1	0		
-172		49	1	0		
-173		52	2	4		
-174		52	2	5		
-175		52	2	2		
-176		52	2	2		
-177		52	2	3		
-178		52	2	3		
-179		52	2	5		
-180		52	2	8		
-181		52	2	4		
-182		52	2	1		
-183		52	2	1		
-184		53	1	2		
-185		50	3	1		
-186		43	1	1		
-187		50	1	0		
-188		45	2	67	dlmalloc-0.2.14/src/dlmalloc.rs:1257,1263	assertion failed: psize <= size + max_overhead | assertion failed: psize >= size + min_overhead
-189		39	1	2		
-190		1	0	0		
-191		1	0	0		
-192		1	0	0		
-193		1	0	0		
-194		44	1	0		
-195		44	2	8		
-196		43	0	2		
-197		42	1	0		
-198		35	1	27		
-199		36	0	27		
-200		34	2	8		
-201	dWPg	20204	67	0	p28/compiler.rs:434,458,478,484,502; p28/compiler/variant_pass.rs:133; p28/emit.rs:44,51; p28/header_info.rs:184; p28/pack_analysis.rs:80; p28/validation_module.rs:207,208,214,216,250,258	#define can't be inside #ifdef, #ifndef or #else; flags are defined for the whole pack. | A line starting with # must be #define, #ifdef, #ifndef, #else or #endif. | BLOXD_LIGHTING was removed in apiVersion 5; test bloxdLit() in code instead. | Names starting with bloxd, in any case, are reserved for the engine, so packs can't #define them.
-202		31	1	0		
-203		30	2	0		
-204	l8lV	1516	15	0		diagnostic message
-205		98	1	26		
-206		25	1	4		
-207		29	1	0		
-208		27	0	1		
-209	vgLj	1545	18	0	p28/validation_module.rs:326,328,334,335	message type
-210		25	2	12		
-211	DBgo	25	1	0		
-212	OYXu	949	14	0		texture name
-213	Jiag	24	1	0		
-214		19	1	2	d/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.106/src/futures/jspi.rs:181	
-215		18	1	0		
-216		18	1	0		
-217		18	1	0		
-218		22	0	0		
-219	PdPG	223	8	0	p28/header_info.rs:184	
-220	J8Kq	181	7	0		texture name
-221		18	1	0		
-222		18	1	0		
-223		18	1	0		
-224		18	1	0		
-225		16	1	0		
-226	kkCZ	149	7	0		
-227	ibeP	179	7	0		
-228	IAOj	143	5	0		
-229	vyAt	149	7	0		
-230	D1zz	149	7	0		
-231	CQ6C	217	5	0		
-232	Yc7N	174	7	0		
-233	pTAb	140	5	0		
-234	ryzI	274	9	0		
-235	XbkQ	274	8	0		
-236		1	0	0		
-237	A5HE	84	3	0		
-238	R4BV	143	5	0		
-239	ZiEc	152	5	0		
-240	CtAV	2745	18	0	p28/public_header.rs:145,149,234	
-241		1	0	0		
-242		1	0	0		
-243		1	0	0		
-244		1	0	0		
-245		4	1	7		
-246		1	0	0		
-247		13	1	0		closure invoked recursively or after being dropped
-248		12	1	0		
-249		5	1	7	hashbrown-0.17.1/src/raw.rs:36	
-250		10	1	0		
-251		11	2	58		
-252		12	2	68	/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/raw_vec/mod.rs:28	
-253		9	1	3		
-254		8	1	0		
-255		8	1	0		
-256	gSld	6	1	0		
-257		8	0	0		
-258		8	0	0		
-259		586	4	11	/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/str/mod.rs:486	called `Option::unwrap()` on a `None` value
-260		7	0	0		
-261		6	1	0		
-262		406	2	0	/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/fmt/mod.rs:2949,2958	
-263		6	1	0		
-264		6	0	0		
-265		10	0	0		
-266		5	1	0		
-267		5	1	0		
-268		5	1	0		
-269		5	1	0		
-270		5	1	6	/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/slice/sort/shared/smallsort.rs:854	
-271		8	0	0		
-272		4	1	0		
-273		4	1	6		
-274		4	1	12		null pointer passed to rust
-275		4	1	11		recursive use of an object detected which would lead to unsafe aliasing in rust
-276		4	0	0		
-277		27	0	11		
-278		8	0	0		
-279		4	1	0		RefCell already borrowed
-280		4	1	0		RefCell already mutably borrowed
-281	InFC,nEH4	61	2	0	/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/panicking.rs:144	
-282		3	0	0		
-283		3	0	0		
-284	XKYb	1	0	0		
-285		1	0	0		
+index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations	only_caller_file	messages
+10			5162	9	1		std:core/src/slice/sort/stable/quicksort.rs:71,77		
+11			4881	8	1		std:core/src/slice/sort/stable/quicksort.rs:71,77		
+12			4863	8	1		std:core/src/slice/sort/stable/quicksort.rs:71,77		
+13			4624	33	4		p28/header_info.rs:115,122; std:std/src/sync/once.rs:226		#define can't be inside #ifdef, #ifndef or #else; flags are defined for the whole pack. | #define takes only a flag name; values use const. | A line starting with # must be #define, #ifdef, #ifndef, #else or #endif. | BLOXD_LIGHTING was removed in apiVersion 5; test bloxdLit() in code instead.
+14			4688	4	1				
+15			3566	23	1		p28/compiler.rs:264,266,269,301		
+16			3172	9	1		std:core/src/slice/sort/stable/quicksort.rs:71,77		
+17			2763	11	4		p28/tokenizer.rs:261,297; p28/tokenizer/numbers.rs:34		
+18			19878	63	1		p28/accessors.rs:219,223; p28/compiler/variant_pass.rs:55,72; p28/declarations.rs:123,222,240,249; p28/header_info.rs:184; p28/pack_analysis.rs:124,127,170,172,195,230,279,293,306; p28/pack_analysis/calls.rs:52,60,61,74,77,78,81,89,90,113,123; p28/pack_analysis/roles.rs:72,119; p28/pack_analysis/rules.rs:85,281,301,328,331; p28/texture_names.rs:83,84,93,258; std:std/src/sync/once.rs:226		Packs can only use var, var<private> and var<function>: the engine assigns bindings, and packs get data only through the shader pack API. | Packs can't declare names starting with bloxd, other than the hook functions bloxd<Terrain|Liquid|Model><Vertex|Surface|Light>, bloxdSkyLight and bloxdCloudTexture. | override isn't allowed in packs, since the engine owns pipeline constants; use const.
+19			2157	2	4				
+20			1696	3	2				
+21			2242	8	2		/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/str.rs:223,224		
+22			1575	9	2		p28/emit.rs:98; p28/pack_analysis.rs:80		
+23			1462	0	1				
+24			1434	0	2				
+25			1426	2	2				
+26			1424	2	2				
+27			1402	2	2				
+28			1142	16	2		p28/header_info.rs:184; std:std/src/sync/once.rs:226		
+29			1366	11	1		p28/compiler.rs:374,375; p28/emit.rs:44,51		
+30			833	7	2				
+31			1722	16	2		p28/compiler.rs:129		
+32			762	3	5		/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/str/pattern.rs:1398,1665,1711,1712		
+33			757	15	2		p28/texture_names.rs:115; std:core/src/cell/once.rs:325		
+34			939	9	4	DBgo, Jiag, charCodeAt, encode, encodeInto, set, setInt32, slice, subarray, written | charCodeAt	std:core/src/str/pattern.rs:1131,1523		called `Option::unwrap_throw()` on a `None` value
+35			699	4	2		p28/declarations.rs:249		
+36			688	6	2		p28/tokenizer.rs:116,119,123,133,141,147		
+37			598	5	5		std:alloc/src/str.rs:175,200		attempt to join into collection with len > usize::MAX
+38			642	1	1			p28/compiler.rs	
+39			629	2	4		std:core/src/str/pattern.rs:1131,1523		
+40			488	2	1				
+41			528	2	1				
+42			497	2	1				
+43			1051	6	2				
+44			492	1	1		p28/pack_analysis.rs:254		
+45			458	3	2				
+46			472	6	20		dlmalloc-0.2.14/src/dlmalloc.rs:1257,1263		assertion failed: psize <= size + max_overhead | assertion failed: psize >= size + min_overhead
+47			437	6	3				
+48			457	0	2				
+49			434	6	4				
+50			431	6	2				
+51			396	2	2				
+52			407	3	1				
+53			392	0	1			p28/compiler.rs	
+54			403	8	2		p28/emit.rs:44,49,51		
+55			848	7	2				
+56			391	3	2		dlmalloc-0.2.14/src/dlmalloc.rs:1357		
+57			571	0	7				
+58			392	2	1		p28/pack_analysis.rs:254		
+59			390	2	6				
+60			346	8	2		p28/emit.rs:44,51		
+61			331	5	7		std:alloc/src/str.rs:175,200		attempt to join into collection with len > usize::MAX
+62			324	6	3				
+63			328	0	6				
+64			309	6	1				
+65			314	8	1		p28/emit.rs:44,51		
+66			309	0	23				
+67			322	1	7				
+68			308	8	1				
+69			215	3	2				
+70			310	5	2		std:std/src/sync/once.rs:226		
+71			306	5	2		p28/declarations.rs:123,125		
+72			310	2	2		p28/preprocessor.rs:83		
+73			297	3	2				
+74			301	3	1				
+75			287	1	1			p28/texture_names.rs	
+76			280	2	1				
+77			1015	0	2				
+78			269	1	2				
+79			263	0	13				
+80			265	1	1				
+81			277	3	1			p28/header_info.rs	
+82			263	4	3				
+83			250	0	2				
+84			252	5	1				
+85			244	1	2				
+86			255	5	1		std:alloc/src/str.rs:175,200		attempt to join into collection with len > usize::MAX
+87			248	0	2				
+88			245	3	3				
+89			236	2	0				
+90			225	6	2				
+91			245	0	1				
+92			239	2	2				
+93			226	1	6				
+94			226	1	5				
+95			224	1	6				
+96			226	2	2				
+97			221	0	1			p28/compiler.rs	
+98			220	1	3				
+99			220	1	6				
+100			613	6	1				
+101			218	3	2				
+102			210	3	2				
+103			226	2	2				
+104			193	1	1				
+105			211	2	3				
+106			203	4	1		p28/texture_names.rs:22		
+107			197	1	2				
+108			194	2	4				
+109			194	4	23		/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/fmt.rs:657		a formatting trait implementation returned an error when the underlying stream did not
+110			187	1	1			p28/tokenizer.rs	
+111			189	0	1			p28/preprocessor.rs	
+112			187	1	1				
+113			188	0	2				
+114			189	0	4				
+115			178	1	2				
+116			181	1	1		p28/pack_analysis/roles.rs:46,49		
+117			166	2	2				
+118			168	0	0				
+119			172	0	1			/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/str.rs	
+120			169	2	1				
+121			169	2	1				
+122			169	4	1		p28/texture_names.rs:155		
+123			166	1	2		p28/declarations.rs:168,177		
+124			153	3	1				fn bloxdValidateSkyCells(@builtin(global_invocation_id) g: vec3u) {
+125			157	1	1				
+126			157	1	1				
+127			162	0	3				
+128			148	5	1				
+129			144	1	0				
+130			127	1	7				
+131			149	0	9				
+132			134	1	2				
+133			140	4	4				
+134			132	2	1				
+135			131	1	0				
+136			136	2	7				
+137			129	1	0				
+138			131	1	2				
+139			124	1	0				
+140			123	2	1				
+141			109	1	2				
+142			124	0	2				
+143			116	0	1			/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/str.rs	
+144			107	1	2				
+145			143	2	1		/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/sys/sync/rwlock/no_threads.rs:24,65		rwlock overflowed read locks
+146			107	2	1				
+147			99	1	1				
+148			97	1	2				
+149			98	4	6				
+150			101	2	1				
+151			101	2	1				
+152			95	1	1		/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/unicode/unicode_data.rs:47		
+153			95	1	1		/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/unicode/unicode_data.rs:47		
+154			99	1	1				
+155			96	3	0				
+156	vQy8	XI.free	95	5	0				attempted to take ownership of Rust value while it was borrowed
+157			1	0	0				
+158			75	1	4				
+159			82	2	15				
+160			1	0	0				
+161			76	2	32				
+162			72	3	2				
+163			71	1	0				
+164			75	2	0				
+165			68	1	0				
+166			126	3	3				
+167			198	4	0	console.error	std:alloc/src/string.rs:2953		a Display implementation returned an error unexpectedly | panicked at 
+168			64	2	1		std:std/src/sync/once.rs:226		
+169			59	1	0				
+170			69	3	6				
+171			49	1	0				
+172			49	1	0				
+173			52	2	4				
+174			52	2	5				
+175			52	2	2				
+176			52	2	2				
+177			52	2	3				
+178			52	2	3				
+179			52	2	5				
+180			52	2	8				
+181			52	2	4				
+182			52	2	1			p28/declarations.rs	
+183			52	2	1				
+184			53	1	2				
+185			50	3	1				
+186			43	1	1				
+187			50	1	0				
+188			45	2	67		dlmalloc-0.2.14/src/dlmalloc.rs:1257,1263		assertion failed: psize <= size + max_overhead | assertion failed: psize >= size + min_overhead
+189			39	1	2				
+190			1	0	0				
+191			1	0	0				
+192			1	0	0				
+193			1	0	0				
+194			44	1	0				
+195			44	2	8				
+196			43	0	2				
+197			42	1	0				
+198			35	1	27				
+199			36	0	27				
+200			34	2	8				
+201	dWPg	aI	20204	67	0	DBgo, Jiag, charCodeAt, encode, encodeInto, set, setInt32, slice, subarray, written	p28/compiler.rs:434,458,478,484,502; p28/compiler/variant_pass.rs:133; p28/emit.rs:44,51; p28/header_info.rs:184; p28/pack_analysis.rs:80; p28/validation_module.rs:207,208,214,216,250,258		#define can't be inside #ifdef, #ifndef or #else; flags are defined for the whole pack. | A line starting with # must be #define, #ifdef, #ifndef, #else or #endif. | BLOXD_LIGHTING was removed in apiVersion 5; test bloxdLit() in code instead. | Names starting with bloxd, in any case, are reserved for the engine, so packs can't #define them.
+202			31	1	0				
+203			30	2	0				
+204	l8lV	GI	1516	15	0				diagnostic message
+205			98	1	26				
+206			25	1	4				
+207			29	1	0				
+208			27	0	1				
+209	vgLj	XI.mapValidationMessage	1545	18	0		p28/validation_module.rs:326,328,334,335		message type
+210			25	2	12				
+211	DBgo	GI, JI, aI, vI	25	1	0				
+212	OYXu	vI	949	14	0				texture name
+213	Jiag	JI	24	1	0				
+214			19	1	2		d/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.106/src/futures/jspi.rs:181		
+215			18	1	0				
+216			18	1	0				
+217			18	1	0				
+218			22	0	0				
+219	PdPG	yI	223	8	0		p28/header_info.rs:184		
+220	J8Kq	cI	181	7	0				texture name
+221			18	1	0				
+222			18	1	0				
+223			18	1	0				
+224			18	1	0				
+225			16	1	0				
+226	kkCZ	XI.RLI	149	7	0				
+227	ibeP	XI.moduleCodes	179	7	0				
+228	IAOj	XI.variantFlags	143	5	0				
+229	vyAt	XI.tLI	149	7	0				
+230	D1zz	XI.qLI	149	7	0				
+231	CQ6C	XI.validationModuleKeys	217	5	0				
+232	Yc7N	XI.validationModuleCodes	174	7	0				
+233	pTAb	XI.hooks	140	5	0				
+234	ryzI	XI.reads	274	9	0				
+235	XbkQ	XI.features	274	8	0				
+236			1	0	0				
+237	A5HE	HI	84	3	0				
+238	R4BV	KI	143	5	0				
+239	ZiEc	SI	152	5	0				
+240	CtAV	uI	2745	18	0		p28/public_header.rs:145,149,234		
+241			1	0	0				
+242			1	0	0				
+243			1	0	0				
+244			1	0	0				
+245			4	1	7				
+246			1	0	0				
+247			13	1	0				closure invoked recursively or after being dropped
+248			12	1	0				
+249			5	1	7		hashbrown-0.17.1/src/raw.rs:36		
+250			10	1	0				
+251			11	2	58				
+252			12	2	68		/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/raw_vec/mod.rs:28		
+253			9	1	3				
+254			8	1	0				
+255			8	1	0				
+256	gSld	GI, HI, KI, SI, XI.RLI, XI.features, XI.hooks, XI.mapValidationMessage, XI.moduleCodes, XI.qLI, XI.reads, XI.tLI, XI.validationModuleCodes, XI.validationModuleKeys, XI.variantFlags, cI, uI, vI, yI	6	1	0				
+257			8	0	0				
+258			8	0	0				
+259			586	4	10		/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/str/mod.rs:486		called `Option::unwrap()` on a `None` value
+260			7	0	0				
+261			6	1	0				
+262			406	2	0		/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/fmt/mod.rs:2949,2958		
+263			6	1	0				
+264			6	0	0				
+265			10	0	0				
+266			5	1	0				
+267			5	1	0				
+268			5	1	0				
+269			5	1	0				
+270			5	1	6		/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/slice/sort/shared/smallsort.rs:854		
+271			8	0	0				
+272			4	1	0				
+273			4	1	6	new Error			
+274			4	1	12				null pointer passed to rust
+275			4	1	11				recursive use of an object detected which would lead to unsafe aliasing in rust
+276			4	0	0				
+277			27	0	11				
+278			8	0	0				
+279			4	1	0				RefCell already borrowed
+280			4	1	0				RefCell already mutably borrowed
+281	InFC,nEH4	fI	61	2	0		/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/panicking.rs:144		
+282			3	0	0				
+283			3	0	0				
+284	XKYb	TI	1	0	0				
+285			1	0	0				

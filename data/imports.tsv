@@ -1,0 +1,1031 @@
+module	index	import	reaches
+bloxd_wasm_anim	0	ETKM	console.error
+bloxd_wasm_anim	1	Rkg1	(none named)
+bloxd_wasm_anim	2	fj85	new Error
+bloxd_wasm_anim	3	MgMb	(none named)
+bloxd_wasm_anim	4	qVO8	XkTL, setInt32, x2m8
+bloxd_wasm_models	0	MTAn	(none named)
+bloxd_wasm_models	1	ObBa	(none named)
+bloxd_wasm_models	2	rHyY	console.error
+bloxd_wasm_models	3	lg2u	(none named)
+bloxd_wasm_models	4	ce9S	new Error
+bloxd_wasm_recorder	0	HXKw	performance.now
+bloxd_wasm_recorder	1	TTdl	console.error
+bloxd_wasm_recorder	2	QLu5	new Error
+bloxd_wasm_recorder	3	uvUH	(none named)
+bloxd_wasm_recorder	4	Ry4t	memory
+bloxd_wasm_replay	0	W0J2	performance.now
+bloxd_wasm_replay	1	rGpG	console.error
+bloxd_wasm_replay	2	keMu	new Error
+bloxd_wasm_replay	3	Zrlp	(none named)
+bloxd_wasm_replay	4	w1QZ	memory
+bloxd_wasm_shader_pack	0	JRzh	console.error
+bloxd_wasm_shader_pack	1	oEfE	(none named)
+bloxd_wasm_shader_pack	2	O2PL	(none named)
+bloxd_wasm_shader_pack	3	C4Ly	charCodeAt
+bloxd_wasm_shader_pack	4	qXEn	new Error
+bloxd_wasm_shader_pack	5	uBEa	(none named)
+bloxd_wasm_shader_pack	6	tjVf	(none named)
+bloxd_wasm_shader_pack	7	IQBS	(none named)
+bloxd_wasm_shader_pack	8	EcdX	DBgo, Jiag, charCodeAt, encode, encodeInto, set, setInt32, slice, subarray, written
+bloxd_wasm_shader_pack	9	Sjxy	(none named)
+bloxd_wasm_textures	0	uJqq	console.error
+bloxd_wasm_textures	1	cPZu	new Error
+bloxd_wasm_textures	2	N1o5	push
+bloxd_wasm_webgl1	0	LGOV	now
+bloxd_wasm_webgl1	1	OvO5	document
+bloxd_wasm_webgl1	2	R4PM	createElement
+bloxd_wasm_webgl1	3	EQkF	(none named)
+bloxd_wasm_webgl1	4	jc5E	(none named)
+bloxd_wasm_webgl1	5	Gp5D	width
+bloxd_wasm_webgl1	6	R1UI	height
+bloxd_wasm_webgl1	7	CcQO	getContext
+bloxd_wasm_webgl1	8	HLUI	new OffscreenCanvas
+bloxd_wasm_webgl1	9	Vk4Y	getContext
+bloxd_wasm_webgl1	10	F3Kg	new Uint8Array
+bloxd_wasm_webgl1	11	KJ1U	(none named)
+bloxd_wasm_webgl1	12	AjDA	Array.isArray
+bloxd_wasm_webgl1	13	C9v9	new Error
+bloxd_wasm_webgl1	14	vyrS	(none named)
+bloxd_wasm_webgl1	15	JRTS	setFloat64, setInt32
+bloxd_wasm_webgl1	16	SsaG	(none named)
+bloxd_wasm_webgl1	17	xTaj	(none named)
+bloxd_wasm_webgl1	18	YkXM	(none named)
+bloxd_wasm_webgl1	19	gVHc	Reflect.set
+bloxd_wasm_webgl1	20	cq3d	_wbg_cb_unref
+bloxd_wasm_webgl1	21	v6RA	endQuery
+bloxd_wasm_webgl1	22	XYLG	deleteQuery
+bloxd_wasm_webgl1	23	d62d	(none named)
+bloxd_wasm_webgl1	24	LeU5	(none named)
+bloxd_wasm_webgl1	25	dDpB	__wrap
+bloxd_wasm_webgl1	26	mpxM	Date.now
+bloxd_wasm_webgl1	27	Y4cp	console.warn
+bloxd_wasm_webgl1	28	EEEs	getError
+bloxd_wasm_webgl1	29	rwth	getError
+bloxd_wasm_webgl1	30	rkbb	getContext
+bloxd_wasm_webgl1	31	rPbO	(none named)
+bloxd_wasm_webgl1	32	JrMz	width
+bloxd_wasm_webgl1	33	bRZ6	height
+bloxd_wasm_webgl1	34	oAI0	CRmN, new Promise
+bloxd_wasm_webgl1	35	mXUE	removeEventListener
+bloxd_wasm_webgl1	36	XWEH	localStorage
+bloxd_wasm_webgl1	37	dSe2	GOmd, dy7t, getItem, setInt32
+bloxd_wasm_webgl1	38	Mm9F	location
+bloxd_wasm_webgl1	39	gzm5	GOmd, dy7t, search, setInt32
+bloxd_wasm_webgl1	40	rvTg	(none named)
+bloxd_wasm_webgl1	41	wrc0	GOmd, dy7t, get, setInt32
+bloxd_wasm_webgl1	42	dQuK	style
+bloxd_wasm_webgl1	43	wVVA	GOmd, dy7t, getPropertyValue, setInt32
+bloxd_wasm_webgl1	44	fqA9	setTimeout
+bloxd_wasm_webgl1	45	T09P	clearRect
+bloxd_wasm_webgl1	46	nK3d	drawImage
+bloxd_wasm_webgl1	47	gLXa	new Object
+bloxd_wasm_webgl1	48	sRFs	close
+bloxd_wasm_webgl1	49	FmEP	beginQuery
+bloxd_wasm_webgl1	50	PBIH	generateMipmap
+bloxd_wasm_webgl1	51	exmO	generateMipmap
+bloxd_wasm_webgl1	52	WmTX	viewport
+bloxd_wasm_webgl1	53	sZi2	viewport
+bloxd_wasm_webgl1	54	cVKQ	depthRange
+bloxd_wasm_webgl1	55	xO0Y	depthRange
+bloxd_wasm_webgl1	56	X3w1	drawArraysInstanced
+bloxd_wasm_webgl1	57	DR50	drawArraysInstancedANGLE
+bloxd_wasm_webgl1	58	elXY	drawArrays
+bloxd_wasm_webgl1	59	YdHu	drawArrays
+bloxd_wasm_webgl1	60	WKAy	bindFramebuffer
+bloxd_wasm_webgl1	61	gw1j	bindFramebuffer
+bloxd_wasm_webgl1	62	yF4z	blitFramebuffer
+bloxd_wasm_webgl1	63	s8lh	drawElementsInstanced
+bloxd_wasm_webgl1	64	NuFC	drawElementsInstancedANGLE
+bloxd_wasm_webgl1	65	V6mE	drawElements
+bloxd_wasm_webgl1	66	N2AQ	drawElements
+bloxd_wasm_webgl1	67	AXmb	multiDrawArraysWEBGL
+bloxd_wasm_webgl1	68	NUjF	isContextLost
+bloxd_wasm_webgl1	69	taAg	(none named)
+bloxd_wasm_webgl1	70	S59h	(none named)
+bloxd_wasm_webgl1	71	by0n	(none named)
+bloxd_wasm_webgl1	72	TFaD	subarray
+bloxd_wasm_webgl1	73	vL2r	set
+bloxd_wasm_webgl1	74	Fvuz	probe
+bloxd_wasm_webgl1	75	gth1	performance.now
+bloxd_wasm_webgl1	76	QZPv	Date.now
+bloxd_wasm_webgl1	77	KT62	console.error
+bloxd_wasm_webgl1	78	l4NM	gameCall
+bloxd_wasm_webgl1	79	ApdW	bindBuffer
+bloxd_wasm_webgl1	80	XkYr	bindBuffer
+bloxd_wasm_webgl1	81	fyhG	readPixels
+bloxd_wasm_webgl1	82	un44	readPixels
+bloxd_wasm_webgl1	83	njWl	readPixels
+bloxd_wasm_webgl1	84	UqwP	useProgram
+bloxd_wasm_webgl1	85	dlEe	useProgram
+bloxd_wasm_webgl1	86	CXwv	bindTexture
+bloxd_wasm_webgl1	87	KOck	bindTexture
+bloxd_wasm_webgl1	88	bSOc	createQuery
+bloxd_wasm_webgl1	89	aXb7	linkProgram
+bloxd_wasm_webgl1	90	sTMN	linkProgram
+bloxd_wasm_webgl1	91	MK2A	attachShader
+bloxd_wasm_webgl1	92	QuwW	attachShader
+bloxd_wasm_webgl1	93	QM7r	createBuffer
+bloxd_wasm_webgl1	94	NCgk	createBuffer
+bloxd_wasm_webgl1	95	DanO	createShader
+bloxd_wasm_webgl1	96	p92E	createShader
+bloxd_wasm_webgl1	97	ST5h	deleteShader
+bloxd_wasm_webgl1	98	gOnO	deleteShader
+bloxd_wasm_webgl1	99	nyXH	detachShader
+bloxd_wasm_webgl1	100	Eqyo	detachShader
+bloxd_wasm_webgl1	101	Yp0H	shaderSource
+bloxd_wasm_webgl1	102	ZmIU	shaderSource
+bloxd_wasm_webgl1	103	btoQ	uniform1f
+bloxd_wasm_webgl1	104	KuBW	uniform1f
+bloxd_wasm_webgl1	105	zlZV	uniform1i
+bloxd_wasm_webgl1	106	bu4x	uniform1i
+bloxd_wasm_webgl1	107	W8nD	uniform1ui
+bloxd_wasm_webgl1	108	tBdQ	uniform2f
+bloxd_wasm_webgl1	109	WmKm	uniform2f
+bloxd_wasm_webgl1	110	M1wI	uniform4f
+bloxd_wasm_webgl1	111	ot9H	uniform4f
+bloxd_wasm_webgl1	112	ePGr	activeTexture
+bloxd_wasm_webgl1	113	nIFD	activeTexture
+bloxd_wasm_webgl1	114	ZkY1	compileShader
+bloxd_wasm_webgl1	115	kgVK	compileShader
+bloxd_wasm_webgl1	116	AJyt	createProgram
+bloxd_wasm_webgl1	117	BsDh	createProgram
+bloxd_wasm_webgl1	118	Y0m9	createTexture
+bloxd_wasm_webgl1	119	TvwD	createTexture
+bloxd_wasm_webgl1	120	GOA9	deleteProgram
+bloxd_wasm_webgl1	121	uSOZ	deleteProgram
+bloxd_wasm_webgl1	122	f0n1	bindVertexArrayOES
+bloxd_wasm_webgl1	123	hDTZ	bindVertexArray
+bloxd_wasm_webgl1	124	iFp5	getParameter
+bloxd_wasm_webgl1	125	YLfP	getParameter
+bloxd_wasm_webgl1	126	fRSH	texParameteri
+bloxd_wasm_webgl1	127	tL0f	texParameteri
+bloxd_wasm_webgl1	128	hVEL	createFramebuffer
+bloxd_wasm_webgl1	129	I7Uw	createFramebuffer
+bloxd_wasm_webgl1	130	UflR	deleteFramebuffer
+bloxd_wasm_webgl1	131	DKOl	deleteFramebuffer
+bloxd_wasm_webgl1	132	nn78	(none named)
+bloxd_wasm_webgl1	133	D2ZA	deleteVertexArrayOES
+bloxd_wasm_webgl1	134	pb7z	deleteVertexArray
+bloxd_wasm_webgl1	135	IvAW	GOmd, dy7t, getShaderInfoLog, setInt32
+bloxd_wasm_webgl1	136	yzB3	GOmd, dy7t, getShaderInfoLog, setInt32
+bloxd_wasm_webgl1	137	pyc0	bindAttribLocation
+bloxd_wasm_webgl1	138	rp6n	bindAttribLocation
+bloxd_wasm_webgl1	139	LD0P	GOmd, dy7t, setInt32
+bloxd_wasm_webgl1	140	TTJP	GOmd, dy7t, getProgramInfoLog, setInt32
+bloxd_wasm_webgl1	141	YlaR	GOmd, dy7t, getProgramInfoLog, setInt32
+bloxd_wasm_webgl1	142	bvXH	getUniformLocation
+bloxd_wasm_webgl1	143	k1Qm	getUniformLocation
+bloxd_wasm_webgl1	144	GuhX	getProgramParameter
+bloxd_wasm_webgl1	145	v9Og	getProgramParameter
+bloxd_wasm_webgl1	146	LjXB	getQueryParameter
+bloxd_wasm_webgl1	147	nI2F	getShaderParameter
+bloxd_wasm_webgl1	148	XxmT	getShaderParameter
+bloxd_wasm_webgl1	149	FLng	vertexAttribPointer
+bloxd_wasm_webgl1	150	ekvI	vertexAttribPointer
+bloxd_wasm_webgl1	151	r72U	vertexAttribIPointer
+bloxd_wasm_webgl1	152	feVb	queueMicrotask
+bloxd_wasm_webgl1	153	G9No	(none named)
+bloxd_wasm_webgl1	154	RSaG	resolve
+bloxd_wasm_webgl1	155	k12P	(none named)
+bloxd_wasm_webgl1	156	b1G3	(none named)
+bloxd_wasm_webgl1	157	f2DK	(none named)
+bloxd_wasm_webgl1	158	r0dy	(none named)
+bloxd_wasm_webgl1	159	pkW6	(none named)
+bloxd_wasm_webgl1	160	jWJy	then
+bloxd_wasm_webgl1	161	Xvwn	(none named)
+bloxd_wasm_webgl1	162	lfLh	Reflect.get
+bloxd_wasm_webgl1	163	sCOU	(none named)
+bloxd_wasm_webgl1	164	drT6	width
+bloxd_wasm_webgl1	165	Ntsf	width
+bloxd_wasm_webgl1	166	RlHu	height
+bloxd_wasm_webgl1	167	gxkH	height
+bloxd_wasm_webgl1	168	SIVu	drawingBufferWidth
+bloxd_wasm_webgl1	169	cypw	drawingBufferHeight
+bloxd_wasm_webgl1	170	Q38l	restoreContext
+bloxd_wasm_webgl1	171	QDZS	getExtension
+bloxd_wasm_webgl1	172	hWkH	getSupportedExtensions
+bloxd_wasm_webgl1	173	OfPh	(none named)
+bloxd_wasm_webgl1	174	shSi	(none named)
+bloxd_wasm_webgl1	175	CIaH	getShaderPrecisionFormat
+bloxd_wasm_webgl1	176	GTzH	getShaderPrecisionFormat
+bloxd_wasm_webgl1	177	GBo3	rangeMin
+bloxd_wasm_webgl1	178	mPx3	rangeMax
+bloxd_wasm_webgl1	179	aOsH	precision
+bloxd_wasm_webgl1	180	VPlI	console.info
+bloxd_wasm_webgl1	181	ho1D	bufferData
+bloxd_wasm_webgl1	182	E10J	bufferData
+bloxd_wasm_webgl1	183	x2P3	disable
+bloxd_wasm_webgl1	184	B1zC	pixelStorei
+bloxd_wasm_webgl1	185	PFsR	disable
+bloxd_wasm_webgl1	186	l57E	pixelStorei
+bloxd_wasm_webgl1	187	zgpt	deleteRenderbuffer
+bloxd_wasm_webgl1	188	f3r8	deleteRenderbuffer
+bloxd_wasm_webgl1	189	F0mi	deleteTexture
+bloxd_wasm_webgl1	190	OSn4	deleteTexture
+bloxd_wasm_webgl1	191	kuvI	(none named)
+bloxd_wasm_webgl1	192	ZGSM	Reflect.has
+bloxd_wasm_webgl1	193	yDUp	console.error
+bloxd_wasm_webgl1	194	vfHd	colorMask
+bloxd_wasm_webgl1	195	qBj8	colorMask
+bloxd_wasm_webgl1	196	eDxF	depthMask
+bloxd_wasm_webgl1	197	H00e	depthMask
+bloxd_wasm_webgl1	198	T504	clearColor
+bloxd_wasm_webgl1	199	PveH	clearColor
+bloxd_wasm_webgl1	200	kqNN	clearDepth
+bloxd_wasm_webgl1	201	Jzv9	clearDepth
+bloxd_wasm_webgl1	202	Leb1	clear
+bloxd_wasm_webgl1	203	W0Dq	clear
+bloxd_wasm_webgl1	204	ktg7	framebufferRenderbuffer
+bloxd_wasm_webgl1	205	F2Kk	framebufferRenderbuffer
+bloxd_wasm_webgl1	206	iwrf	framebufferTexture2D
+bloxd_wasm_webgl1	207	Mv9h	framebufferTexture2D
+bloxd_wasm_webgl1	208	GJUu	framebufferTextureLayer
+bloxd_wasm_webgl1	209	m9wN	createRenderbuffer
+bloxd_wasm_webgl1	210	had8	createRenderbuffer
+bloxd_wasm_webgl1	211	fTU4	bindRenderbuffer
+bloxd_wasm_webgl1	212	phqN	bindRenderbuffer
+bloxd_wasm_webgl1	213	Xsym	renderbufferStorage
+bloxd_wasm_webgl1	214	w9A4	renderbufferStorage
+bloxd_wasm_webgl1	215	NqTq	texImage2D
+bloxd_wasm_webgl1	216	NHhx	bufferSubData
+bloxd_wasm_webgl1	217	oDvg	copyTexSubImage2D
+bloxd_wasm_webgl1	218	U9va	copyTexSubImage2D
+bloxd_wasm_webgl1	219	b32D	deleteBuffer
+bloxd_wasm_webgl1	220	Dru7	deleteBuffer
+bloxd_wasm_webgl1	221	Y3v6	bindBufferRange
+bloxd_wasm_webgl1	222	DbYI	texParameterf
+bloxd_wasm_webgl1	223	O0m5	texParameterf
+bloxd_wasm_webgl1	224	U3LF	createVertexArray
+bloxd_wasm_webgl1	225	u6fx	createVertexArrayOES
+bloxd_wasm_webgl1	226	deVl	enableVertexAttribArray
+bloxd_wasm_webgl1	227	TemY	enableVertexAttribArray
+bloxd_wasm_webgl1	228	Inun	vertexAttribDivisor
+bloxd_wasm_webgl1	229	WDGS	vertexAttribDivisorANGLE
+bloxd_wasm_webgl1	230	lmYx	getActiveUniform
+bloxd_wasm_webgl1	231	K9XM	size
+bloxd_wasm_webgl1	232	yR2M	type
+bloxd_wasm_webgl1	233	dEPT	GOmd, dy7t, name, setInt32
+bloxd_wasm_webgl1	234	HOal	getActiveUniform
+bloxd_wasm_webgl1	235	UKDm	enable
+bloxd_wasm_webgl1	236	eS5c	enable
+bloxd_wasm_webgl1	237	eZDa	blendFuncSeparate
+bloxd_wasm_webgl1	238	GGnD	blendFuncSeparate
+bloxd_wasm_webgl1	239	RjUW	blendEquationSeparate
+bloxd_wasm_webgl1	240	fXKQ	blendEquationSeparate
+bloxd_wasm_webgl1	241	WTAb	cullFace
+bloxd_wasm_webgl1	242	niiC	cullFace
+bloxd_wasm_webgl1	243	WuVc	frontFace
+bloxd_wasm_webgl1	244	OozA	frontFace
+bloxd_wasm_webgl1	245	Rd4t	depthFunc
+bloxd_wasm_webgl1	246	vgGn	depthFunc
+bloxd_wasm_webgl1	247	BKYP	polygonOffset
+bloxd_wasm_webgl1	248	SHWd	polygonOffset
+bloxd_wasm_webgl1	249	z19q	uniform4fv
+bloxd_wasm_webgl1	250	a9Ux	uniform4fv
+bloxd_wasm_webgl1	251	dQq4	texSubImage2D
+bloxd_wasm_webgl1	252	FJIl	vertexAttribI4ui
+bloxd_wasm_webgl1	253	OT9J	vertexAttribI4i
+bloxd_wasm_webgl1	254	g7yB	vertexAttrib4f
+bloxd_wasm_webgl1	255	PxRK	vertexAttrib4f
+bloxd_wasm_webgl1	256	wCUP	bufferData
+bloxd_wasm_webgl1	257	rwFI	bufferData
+bloxd_wasm_webgl1	258	ZHdR	deleteSampler
+bloxd_wasm_webgl1	259	BpQ0	alpha
+bloxd_wasm_webgl1	260	j1yE	premultipliedAlpha
+bloxd_wasm_webgl1	261	JbWD	antialias
+bloxd_wasm_webgl1	262	N5gp	depth
+bloxd_wasm_webgl1	263	X6Uo	stencil
+bloxd_wasm_webgl1	264	JhKf	preserveDrawingBuffer
+bloxd_wasm_webgl1	265	Wok0	powerPreference
+bloxd_wasm_webgl1	266	jcOk	(none named)
+bloxd_wasm_webgl1	267	k3A8	name
+bloxd_wasm_webgl1	268	edhn	message
+bloxd_wasm_webgl1	269	rV7b	(none named)
+bloxd_wasm_webgl1	270	luoO	loseContext
+bloxd_wasm_webgl1	271	kdmq	addEventListener
+bloxd_wasm_webgl1	272	TZO9	preventDefault
+bloxd_wasm_webgl1	273	pgG6	width
+bloxd_wasm_webgl1	274	EYqY	height
+bloxd_wasm_webgl1	275	RM57	new Error
+bloxd_wasm_webgl1	276	qSem	(none named)
+bloxd_wasm_webgl1	277	TkaA	GOmd, dy7t, setInt32
+bloxd_wasm_webgl1	278	f5j3	(none named)
+bloxd_wasm_webgl1	279	RWKR	texSubImage2D
+bloxd_wasm_webgl1	280	HJ39	texSubImage2D
+bloxd_wasm_webgl1	281	qqEd	texSubImage2D
+bloxd_wasm_webgl1	282	latE	(none named)
+bloxd_wasm_webgl1	283	cIqq	(none named)
+bloxd_wasm_webgl1	284	kaCn	(none named)
+bloxd_wasm_webgl1	285	PNCI	(none named)
+bloxd_wasm_webgl1	286	cnXL	(none named)
+bloxd_wasm_webgl1	287	k8O4	(none named)
+bloxd_wasm_webgl	0	C5Fa	now
+bloxd_wasm_webgl	1	WXgo	document
+bloxd_wasm_webgl	2	GY09	createElement
+bloxd_wasm_webgl	3	uDat	(none named)
+bloxd_wasm_webgl	4	GbSu	(none named)
+bloxd_wasm_webgl	5	M0zl	width
+bloxd_wasm_webgl	6	myDI	height
+bloxd_wasm_webgl	7	xz6k	getContext
+bloxd_wasm_webgl	8	BlCw	new OffscreenCanvas
+bloxd_wasm_webgl	9	FJDT	getContext
+bloxd_wasm_webgl	10	rlt8	new Uint8Array
+bloxd_wasm_webgl	11	ruA9	(none named)
+bloxd_wasm_webgl	12	kSTQ	Array.isArray
+bloxd_wasm_webgl	13	SGl5	new Error
+bloxd_wasm_webgl	14	NEwC	(none named)
+bloxd_wasm_webgl	15	TrHi	setFloat64, setInt32
+bloxd_wasm_webgl	16	ZKxe	(none named)
+bloxd_wasm_webgl	17	bqgZ	(none named)
+bloxd_wasm_webgl	18	rjtN	(none named)
+bloxd_wasm_webgl	19	wcVl	console.error
+bloxd_wasm_webgl	20	QROL	Reflect.set
+bloxd_wasm_webgl	21	hHA6	clearRect
+bloxd_wasm_webgl	22	C1SR	drawImage
+bloxd_wasm_webgl	23	tACN	_wbg_cb_unref
+bloxd_wasm_webgl	24	mGL4	endQuery
+bloxd_wasm_webgl	25	DAKb	deleteQuery
+bloxd_wasm_webgl	26	LVWh	(none named)
+bloxd_wasm_webgl	27	hChu	(none named)
+bloxd_wasm_webgl	28	pSkt	__wrap
+bloxd_wasm_webgl	29	IXMJ	console.warn
+bloxd_wasm_webgl	30	qPNN	getContext
+bloxd_wasm_webgl	31	En61	(none named)
+bloxd_wasm_webgl	32	Bx0N	width
+bloxd_wasm_webgl	33	JSzD	height
+bloxd_wasm_webgl	34	su7T	Date.now
+bloxd_wasm_webgl	35	PrIb	new Promise, p9bs
+bloxd_wasm_webgl	36	SZKG	removeEventListener
+bloxd_wasm_webgl	37	KDeG	localStorage
+bloxd_wasm_webgl	38	VNnL	cyXA, d8kg, getItem, setInt32
+bloxd_wasm_webgl	39	H3Yj	location
+bloxd_wasm_webgl	40	gCAv	cyXA, d8kg, search, setInt32
+bloxd_wasm_webgl	41	vKVQ	(none named)
+bloxd_wasm_webgl	42	rqdL	cyXA, d8kg, get, setInt32
+bloxd_wasm_webgl	43	jw7h	style
+bloxd_wasm_webgl	44	syxp	cyXA, d8kg, getPropertyValue, setInt32
+bloxd_wasm_webgl	45	AAHj	setTimeout
+bloxd_wasm_webgl	46	H6jb	new Object
+bloxd_wasm_webgl	47	VmTp	close
+bloxd_wasm_webgl	48	V3ox	(none named)
+bloxd_wasm_webgl	49	jcD0	beginQuery
+bloxd_wasm_webgl	50	Lyca	texParameteri
+bloxd_wasm_webgl	51	iab5	texParameteri
+bloxd_wasm_webgl	52	QNIk	generateMipmap
+bloxd_wasm_webgl	53	TePD	generateMipmap
+bloxd_wasm_webgl	54	CIKA	viewport
+bloxd_wasm_webgl	55	JiQT	viewport
+bloxd_wasm_webgl	56	oS6x	depthRange
+bloxd_wasm_webgl	57	cakH	depthRange
+bloxd_wasm_webgl	58	L5fC	drawArraysInstanced
+bloxd_wasm_webgl	59	BotO	drawArraysInstancedANGLE
+bloxd_wasm_webgl	60	WSel	drawArrays
+bloxd_wasm_webgl	61	MKoZ	drawArrays
+bloxd_wasm_webgl	62	H79s	bindFramebuffer
+bloxd_wasm_webgl	63	QDQW	bindFramebuffer
+bloxd_wasm_webgl	64	a874	blitFramebuffer
+bloxd_wasm_webgl	65	qcRb	invalidateFramebuffer
+bloxd_wasm_webgl	66	ggZw	multiDrawArraysWEBGL
+bloxd_wasm_webgl	67	DC5W	drawElementsInstanced
+bloxd_wasm_webgl	68	KydG	drawElementsInstancedANGLE
+bloxd_wasm_webgl	69	kQZs	drawElements
+bloxd_wasm_webgl	70	cwPh	drawElements
+bloxd_wasm_webgl	71	YCBY	isContextLost
+bloxd_wasm_webgl	72	cLMN	flush
+bloxd_wasm_webgl	73	HgbO	flush
+bloxd_wasm_webgl	74	rBBL	(none named)
+bloxd_wasm_webgl	75	wW2o	(none named)
+bloxd_wasm_webgl	76	Xb12	subarray
+bloxd_wasm_webgl	77	izyI	set
+bloxd_wasm_webgl	78	u2SG	probe
+bloxd_wasm_webgl	79	eLUn	performance.now
+bloxd_wasm_webgl	80	bHKc	Date.now
+bloxd_wasm_webgl	81	SkN0	console.error
+bloxd_wasm_webgl	82	ArWP	gameCall
+bloxd_wasm_webgl	83	Puo5	fenceSync
+bloxd_wasm_webgl	84	SyKD	bindBuffer
+bloxd_wasm_webgl	85	rDWE	bindBuffer
+bloxd_wasm_webgl	86	lHVY	deleteSync
+bloxd_wasm_webgl	87	WIq4	readPixels
+bloxd_wasm_webgl	88	QrqZ	readPixels
+bloxd_wasm_webgl	89	SGry	readPixels
+bloxd_wasm_webgl	90	yTZZ	useProgram
+bloxd_wasm_webgl	91	sLgs	useProgram
+bloxd_wasm_webgl	92	S9dl	createQuery
+bloxd_wasm_webgl	93	qoga	attachShader
+bloxd_wasm_webgl	94	LtX4	attachShader
+bloxd_wasm_webgl	95	SWtj	createBuffer
+bloxd_wasm_webgl	96	LCUD	createBuffer
+bloxd_wasm_webgl	97	Bxz1	deleteBuffer
+bloxd_wasm_webgl	98	tZ8S	deleteBuffer
+bloxd_wasm_webgl	99	mZqD	deleteShader
+bloxd_wasm_webgl	100	bzZ6	deleteShader
+bloxd_wasm_webgl	101	ANgQ	detachShader
+bloxd_wasm_webgl	102	sC7V	detachShader
+bloxd_wasm_webgl	103	Lsvq	uniform1f
+bloxd_wasm_webgl	104	RQHl	uniform1f
+bloxd_wasm_webgl	105	MrSG	uniform1ui
+bloxd_wasm_webgl	106	XPol	uniform2f
+bloxd_wasm_webgl	107	DDyX	uniform2f
+bloxd_wasm_webgl	108	YstV	deleteProgram
+bloxd_wasm_webgl	109	ZN2i	deleteProgram
+bloxd_wasm_webgl	110	C2Jh	texStorage2D
+bloxd_wasm_webgl	111	JLMp	texStorage3D
+bloxd_wasm_webgl	112	D6bc	pixelStorei
+bloxd_wasm_webgl	113	SNKJ	pixelStorei
+bloxd_wasm_webgl	114	vS5Z	bindBufferBase
+bloxd_wasm_webgl	115	wjYG	bufferData
+bloxd_wasm_webgl	116	r8rc	bufferData
+bloxd_wasm_webgl	117	vdVd	bindBufferRange
+bloxd_wasm_webgl	118	vCGB	bindVertexArrayOES
+bloxd_wasm_webgl	119	qC6E	bindVertexArray
+bloxd_wasm_webgl	120	NJa6	getParameter
+bloxd_wasm_webgl	121	TkpQ	getParameter
+bloxd_wasm_webgl	122	RbHi	createFramebuffer
+bloxd_wasm_webgl	123	cjQK	createFramebuffer
+bloxd_wasm_webgl	124	BxUc	deleteFramebuffer
+bloxd_wasm_webgl	125	Uuez	deleteFramebuffer
+bloxd_wasm_webgl	126	oQbm	(none named)
+bloxd_wasm_webgl	127	NEpt	createVertexArray
+bloxd_wasm_webgl	128	a4HC	createVertexArrayOES
+bloxd_wasm_webgl	129	RdlG	deleteVertexArrayOES
+bloxd_wasm_webgl	130	RsqZ	deleteVertexArray
+bloxd_wasm_webgl	131	kyag	getBufferSubData
+bloxd_wasm_webgl	132	AMLt	cyXA, d8kg, getShaderInfoLog, setInt32
+bloxd_wasm_webgl	133	qHw8	cyXA, d8kg, getShaderInfoLog, setInt32
+bloxd_wasm_webgl	134	uaDh	copyBufferSubData
+bloxd_wasm_webgl	135	VURL	cyXA, d8kg, setInt32
+bloxd_wasm_webgl	136	wbyD	getUniformLocation
+bloxd_wasm_webgl	137	oIkF	getUniformLocation
+bloxd_wasm_webgl	138	uijd	endTransformFeedback
+bloxd_wasm_webgl	139	ZDFL	getSyncParameter
+bloxd_wasm_webgl	140	E9Be	bindTransformFeedback
+bloxd_wasm_webgl	141	OAWy	getProgramParameter
+bloxd_wasm_webgl	142	HTuo	getProgramParameter
+bloxd_wasm_webgl	143	YHAR	getQueryParameter
+bloxd_wasm_webgl	144	MLRT	beginTransformFeedback
+bloxd_wasm_webgl	145	ubdF	createTransformFeedback
+bloxd_wasm_webgl	146	A4c0	deleteTransformFeedback
+bloxd_wasm_webgl	147	Za3I	getShaderParameter
+bloxd_wasm_webgl	148	mC4u	getShaderParameter
+bloxd_wasm_webgl	149	CGy4	vertexAttribPointer
+bloxd_wasm_webgl	150	MW6n	vertexAttribPointer
+bloxd_wasm_webgl	151	sM5x	vertexAttribIPointer
+bloxd_wasm_webgl	152	nusi	enable
+bloxd_wasm_webgl	153	sEl7	enable
+bloxd_wasm_webgl	154	Vuze	disable
+bloxd_wasm_webgl	155	nQhD	disable
+bloxd_wasm_webgl	156	bPPF	getError
+bloxd_wasm_webgl	157	tzpI	getError
+bloxd_wasm_webgl	158	Gs06	queueMicrotask
+bloxd_wasm_webgl	159	DA4W	(none named)
+bloxd_wasm_webgl	160	C2f2	resolve
+bloxd_wasm_webgl	161	mDui	(none named)
+bloxd_wasm_webgl	162	d1tO	(none named)
+bloxd_wasm_webgl	163	vbxF	(none named)
+bloxd_wasm_webgl	164	tIzg	(none named)
+bloxd_wasm_webgl	165	xv8u	(none named)
+bloxd_wasm_webgl	166	IaRG	then
+bloxd_wasm_webgl	167	wbyh	(none named)
+bloxd_wasm_webgl	168	CLL0	Reflect.get
+bloxd_wasm_webgl	169	ZAiA	(none named)
+bloxd_wasm_webgl	170	GxCB	width
+bloxd_wasm_webgl	171	DdQY	width
+bloxd_wasm_webgl	172	gfWc	height
+bloxd_wasm_webgl	173	OW7M	height
+bloxd_wasm_webgl	174	UrLm	drawingBufferWidth
+bloxd_wasm_webgl	175	f6JY	drawingBufferHeight
+bloxd_wasm_webgl	176	wTPx	restoreContext
+bloxd_wasm_webgl	177	kjPh	getExtension
+bloxd_wasm_webgl	178	CatK	getSupportedExtensions
+bloxd_wasm_webgl	179	the8	(none named)
+bloxd_wasm_webgl	180	VdMJ	(none named)
+bloxd_wasm_webgl	181	bm8b	console.info
+bloxd_wasm_webgl	182	W85l	(none named)
+bloxd_wasm_webgl	183	XYKj	Reflect.has
+bloxd_wasm_webgl	184	hZEi	new Array
+bloxd_wasm_webgl	185	yJUM	push
+bloxd_wasm_webgl	186	olKD	deleteRenderbuffer
+bloxd_wasm_webgl	187	YvWa	deleteRenderbuffer
+bloxd_wasm_webgl	188	gscn	activeTexture
+bloxd_wasm_webgl	189	FK5q	activeTexture
+bloxd_wasm_webgl	190	GwA1	bindTexture
+bloxd_wasm_webgl	191	lwqg	bindTexture
+bloxd_wasm_webgl	192	rBJ9	deleteTexture
+bloxd_wasm_webgl	193	Igig	deleteTexture
+bloxd_wasm_webgl	194	OeJq	colorMask
+bloxd_wasm_webgl	195	STPf	colorMask
+bloxd_wasm_webgl	196	mkif	depthMask
+bloxd_wasm_webgl	197	G6W4	depthMask
+bloxd_wasm_webgl	198	aCnB	clearColor
+bloxd_wasm_webgl	199	Pg2K	clearColor
+bloxd_wasm_webgl	200	QQp2	clearDepth
+bloxd_wasm_webgl	201	Yvez	clearDepth
+bloxd_wasm_webgl	202	iXZM	clear
+bloxd_wasm_webgl	203	AUU7	clear
+bloxd_wasm_webgl	204	UxW0	framebufferRenderbuffer
+bloxd_wasm_webgl	205	f488	framebufferRenderbuffer
+bloxd_wasm_webgl	206	tTau	framebufferTexture2D
+bloxd_wasm_webgl	207	XBZY	framebufferTexture2D
+bloxd_wasm_webgl	208	TOP0	framebufferTextureLayer
+bloxd_wasm_webgl	209	freY	createRenderbuffer
+bloxd_wasm_webgl	210	omZc	createRenderbuffer
+bloxd_wasm_webgl	211	U2sP	bindRenderbuffer
+bloxd_wasm_webgl	212	k5yb	bindRenderbuffer
+bloxd_wasm_webgl	213	xuHx	renderbufferStorage
+bloxd_wasm_webgl	214	gNEq	renderbufferStorage
+bloxd_wasm_webgl	215	GfTZ	renderbufferStorageMultisample
+bloxd_wasm_webgl	216	AMwk	createTexture
+bloxd_wasm_webgl	217	WjEH	createTexture
+bloxd_wasm_webgl	218	aO2A	bufferSubData
+bloxd_wasm_webgl	219	sM5e	texSubImage2D
+bloxd_wasm_webgl	220	E4JH	texSubImage3D
+bloxd_wasm_webgl	221	s0Tv	copyTexSubImage2D
+bloxd_wasm_webgl	222	CkFB	copyTexSubImage2D
+bloxd_wasm_webgl	223	Mkm2	copyTexSubImage3D
+bloxd_wasm_webgl	224	Qe7U	blendFuncSeparate
+bloxd_wasm_webgl	225	KdNZ	blendFuncSeparate
+bloxd_wasm_webgl	226	asfj	blendEquationSeparate
+bloxd_wasm_webgl	227	Hi6j	blendEquationSeparate
+bloxd_wasm_webgl	228	aeQP	cullFace
+bloxd_wasm_webgl	229	Fiti	cullFace
+bloxd_wasm_webgl	230	fNgk	frontFace
+bloxd_wasm_webgl	231	F0cn	frontFace
+bloxd_wasm_webgl	232	Eu4j	depthFunc
+bloxd_wasm_webgl	233	ItW6	depthFunc
+bloxd_wasm_webgl	234	syoq	polygonOffset
+bloxd_wasm_webgl	235	opfc	polygonOffset
+bloxd_wasm_webgl	236	bX63	texParameterf
+bloxd_wasm_webgl	237	Ts75	texParameterf
+bloxd_wasm_webgl	238	Z0ri	bindSampler
+bloxd_wasm_webgl	239	IUEG	enableVertexAttribArray
+bloxd_wasm_webgl	240	wdiN	enableVertexAttribArray
+bloxd_wasm_webgl	241	CNpi	vertexAttribDivisor
+bloxd_wasm_webgl	242	IfEw	vertexAttribDivisorANGLE
+bloxd_wasm_webgl	243	pYTJ	cyXA, d8kg, getProgramInfoLog, setInt32
+bloxd_wasm_webgl	244	bp8k	cyXA, d8kg, getProgramInfoLog, setInt32
+bloxd_wasm_webgl	245	FwKm	getUniformBlockIndex
+bloxd_wasm_webgl	246	SCb6	uniformBlockBinding
+bloxd_wasm_webgl	247	iRCR	getActiveUniformBlockParameter
+bloxd_wasm_webgl	248	RFXz	uniform1i
+bloxd_wasm_webgl	249	Wvu1	uniform1i
+bloxd_wasm_webgl	250	jDIJ	vertexAttribI4ui
+bloxd_wasm_webgl	251	RiJT	vertexAttribI4i
+bloxd_wasm_webgl	252	YoMl	vertexAttrib4f
+bloxd_wasm_webgl	253	Dxoe	vertexAttrib4f
+bloxd_wasm_webgl	254	H5YE	createProgram
+bloxd_wasm_webgl	255	kcwI	createProgram
+bloxd_wasm_webgl	256	nkMM	transformFeedbackVaryings
+bloxd_wasm_webgl	257	HRAz	linkProgram
+bloxd_wasm_webgl	258	q5Zf	linkProgram
+bloxd_wasm_webgl	259	MGV1	createShader
+bloxd_wasm_webgl	260	u8B2	createShader
+bloxd_wasm_webgl	261	oY4M	shaderSource
+bloxd_wasm_webgl	262	yMEu	shaderSource
+bloxd_wasm_webgl	263	IjnY	compileShader
+bloxd_wasm_webgl	264	cO0G	compileShader
+bloxd_wasm_webgl	265	yZOw	createSampler
+bloxd_wasm_webgl	266	nHLb	samplerParameteri
+bloxd_wasm_webgl	267	Ep2q	samplerParameterf
+bloxd_wasm_webgl	268	sPn3	loseContext
+bloxd_wasm_webgl	269	oaKT	deleteSampler
+bloxd_wasm_webgl	270	KOMX	alpha
+bloxd_wasm_webgl	271	QD4m	premultipliedAlpha
+bloxd_wasm_webgl	272	ad5u	antialias
+bloxd_wasm_webgl	273	ZToj	depth
+bloxd_wasm_webgl	274	gYGC	stencil
+bloxd_wasm_webgl	275	Eb64	preserveDrawingBuffer
+bloxd_wasm_webgl	276	Ozmv	powerPreference
+bloxd_wasm_webgl	277	MAex	(none named)
+bloxd_wasm_webgl	278	aQP8	name
+bloxd_wasm_webgl	279	Ajqg	message
+bloxd_wasm_webgl	280	yCB3	(none named)
+bloxd_wasm_webgl	281	gYVm	addEventListener
+bloxd_wasm_webgl	282	v13K	preventDefault
+bloxd_wasm_webgl	283	HTBM	texSubImage3D
+bloxd_wasm_webgl	284	NatN	texSubImage3D
+bloxd_wasm_webgl	285	Acce	texSubImage2D
+bloxd_wasm_webgl	286	TYF6	texSubImage2D
+bloxd_wasm_webgl	287	ABoE	texSubImage2D
+bloxd_wasm_webgl	288	TTnR	texSubImage3D
+bloxd_wasm_webgl	289	tP4h	width
+bloxd_wasm_webgl	290	f64I	height
+bloxd_wasm_webgl	291	Vzqg	new Error
+bloxd_wasm_webgl	292	KdeA	(none named)
+bloxd_wasm_webgl	293	HOg1	cyXA, d8kg, setInt32
+bloxd_wasm_webgl	294	Eczx	(none named)
+bloxd_wasm_webgl	295	Sgzk	(none named)
+bloxd_wasm_webgl	296	GGZc	(none named)
+bloxd_wasm_webgl	297	lpDH	(none named)
+bloxd_wasm_webgl	298	GqSl	(none named)
+bloxd_wasm_webgl	299	PBJj	buffer, byteLength, memory, new Float32Array, subarray
+bloxd_wasm_webgl	300	Lmor	buffer, byteLength, memory, new Int16Array, subarray
+bloxd_wasm_webgl	301	FaJl	(none named)
+bloxd_wasm_webgl	302	mz0J	subarray
+bloxd_wasm_webgl	303	bc6M	(none named)
+bloxd_wasm_webgl	304	PZwH	(none named)
+bloxd_wasm_webgl	305	yhok	(none named)
+bloxd_wasm_webgpu	0	XXCd	(none named)
+bloxd_wasm_webgpu	1	TvR8	now
+bloxd_wasm_webgpu	2	BRON	document
+bloxd_wasm_webgpu	3	RxjW	createElement
+bloxd_wasm_webgpu	4	niLy	(none named)
+bloxd_wasm_webgpu	5	NS33	(none named)
+bloxd_wasm_webgpu	6	n4Us	width
+bloxd_wasm_webgpu	7	Mr3F	height
+bloxd_wasm_webgpu	8	QwcA	getContext
+bloxd_wasm_webgpu	9	H4dP	new OffscreenCanvas
+bloxd_wasm_webgpu	10	Kohu	getContext
+bloxd_wasm_webgpu	11	JzZl	new Uint8Array
+bloxd_wasm_webgpu	12	CINI	(none named)
+bloxd_wasm_webgpu	13	mjdN	Array.isArray
+bloxd_wasm_webgpu	14	ePHw	new Error
+bloxd_wasm_webgpu	15	o19a	(none named)
+bloxd_wasm_webgpu	16	hg06	setFloat64, setInt32
+bloxd_wasm_webgpu	17	UzFz	(none named)
+bloxd_wasm_webgpu	18	IHwf	(none named)
+bloxd_wasm_webgpu	19	ktGQ	lost
+bloxd_wasm_webgpu	20	R5FB	then
+bloxd_wasm_webgpu	21	nDil	Reflect.set
+bloxd_wasm_webgpu	22	cruO	submit
+bloxd_wasm_webgpu	23	LF3Z	(none named)
+bloxd_wasm_webgpu	24	lSLH	(none named)
+bloxd_wasm_webgpu	25	LQQF	__wrap
+bloxd_wasm_webgpu	26	PhMv	width
+bloxd_wasm_webgpu	27	ODcA	height
+bloxd_wasm_webgpu	28	kUZW	requestAdapter
+bloxd_wasm_webgpu	29	S2AS	(none named)
+bloxd_wasm_webgpu	30	AQQG	(none named)
+bloxd_wasm_webgpu	31	Q7fj	new Object
+bloxd_wasm_webgpu	32	ioHz	featureLevel
+bloxd_wasm_webgpu	33	bONs	requestAdapter
+bloxd_wasm_webgpu	34	yYVw	limits
+bloxd_wasm_webgpu	35	esug	features
+bloxd_wasm_webgpu	36	BAWB	console.warn
+bloxd_wasm_webgpu	37	XbLG	limits
+bloxd_wasm_webgpu	38	twu0	features
+bloxd_wasm_webgpu	39	yzW2	console.info
+bloxd_wasm_webgpu	40	shA6	console.warn
+bloxd_wasm_webgpu	41	lUVW	then
+bloxd_wasm_webgpu	42	fjBO	_wbg_cb_unref
+bloxd_wasm_webgpu	43	XJkk	destroy
+bloxd_wasm_webgpu	44	yZgs	new Array
+bloxd_wasm_webgpu	45	Cs9j	push
+bloxd_wasm_webgpu	46	cjlY	createTexture
+bloxd_wasm_webgpu	47	pEWr	(none named)
+bloxd_wasm_webgpu	48	szRt	(none named)
+bloxd_wasm_webgpu	49	riqo	name
+bloxd_wasm_webgpu	50	reKw	FdO4, fsdH, setInt32
+bloxd_wasm_webgpu	51	X4Cd	message
+bloxd_wasm_webgpu	52	ml4S	destroy
+bloxd_wasm_webgpu	53	skoC	YTGe, new Promise
+bloxd_wasm_webgpu	54	YUof	localStorage
+bloxd_wasm_webgpu	55	dqhM	FdO4, fsdH, getItem, setInt32
+bloxd_wasm_webgpu	56	lF2n	location
+bloxd_wasm_webgpu	57	hpBP	FdO4, fsdH, search, setInt32
+bloxd_wasm_webgpu	58	lOTU	(none named)
+bloxd_wasm_webgpu	59	qX7i	FdO4, fsdH, get, setInt32
+bloxd_wasm_webgpu	60	Od2X	getContext
+bloxd_wasm_webgpu	61	hlIF	close
+bloxd_wasm_webgpu	62	zb3L	pushErrorScope
+bloxd_wasm_webgpu	63	prhp	pushErrorScope
+bloxd_wasm_webgpu	64	gXv2	popErrorScope
+bloxd_wasm_webgpu	65	XZFM	writeBuffer
+bloxd_wasm_webgpu	66	XfWz	copyBufferToBuffer
+bloxd_wasm_webgpu	67	sUGE	end
+bloxd_wasm_webgpu	68	HTEI	setBindGroup
+bloxd_wasm_webgpu	69	D61S	setBindGroup
+bloxd_wasm_webgpu	70	NyvB	setVertexBuffer
+bloxd_wasm_webgpu	71	kUca	drawIndexedIndirect
+bloxd_wasm_webgpu	72	OMe9	finish
+bloxd_wasm_webgpu	73	h8uL	setPipeline
+bloxd_wasm_webgpu	74	F9Ff	setBindGroup
+bloxd_wasm_webgpu	75	lTJK	dispatchWorkgroups
+bloxd_wasm_webgpu	76	NDSS	setPipeline
+bloxd_wasm_webgpu	77	C9cX	setBindGroup
+bloxd_wasm_webgpu	78	MQOL	draw
+bloxd_wasm_webgpu	79	u9YZ	end
+bloxd_wasm_webgpu	80	UkmR	setViewport
+bloxd_wasm_webgpu	81	dvEV	executeBundles
+bloxd_wasm_webgpu	82	yGC3	resolveQuerySet
+bloxd_wasm_webgpu	83	xXxf	setIndexBuffer
+bloxd_wasm_webgpu	84	sDPN	setBindGroup
+bloxd_wasm_webgpu	85	Ol1E	setVertexBuffer
+bloxd_wasm_webgpu	86	pVcO	drawIndexed
+bloxd_wasm_webgpu	87	SIAU	setScissorRect
+bloxd_wasm_webgpu	88	tBSS	set
+bloxd_wasm_webgpu	89	Jqdc	(none named)
+bloxd_wasm_webgpu	90	wuMk	(none named)
+bloxd_wasm_webgpu	91	OqoD	(none named)
+bloxd_wasm_webgpu	92	IU3h	subarray
+bloxd_wasm_webgpu	93	S3Ht	set
+bloxd_wasm_webgpu	94	uLwo	probe
+bloxd_wasm_webgpu	95	spEh	performance.now
+bloxd_wasm_webgpu	96	EipQ	Date.now
+bloxd_wasm_webgpu	97	wvjd	console.error
+bloxd_wasm_webgpu	98	hXcQ	gameCall
+bloxd_wasm_webgpu	99	FQ1u	queueMicrotask
+bloxd_wasm_webgpu	100	zlpX	(none named)
+bloxd_wasm_webgpu	101	fZgu	resolve
+bloxd_wasm_webgpu	102	GIlY	(none named)
+bloxd_wasm_webgpu	103	mJcv	(none named)
+bloxd_wasm_webgpu	104	SOUM	(none named)
+bloxd_wasm_webgpu	105	Tyr3	(none named)
+bloxd_wasm_webgpu	106	QuYS	then
+bloxd_wasm_webgpu	107	Cj3i	(none named)
+bloxd_wasm_webgpu	108	xpl1	Reflect.get
+bloxd_wasm_webgpu	109	DObo	(none named)
+bloxd_wasm_webgpu	110	I6Xx	Date.now
+bloxd_wasm_webgpu	111	PjSx	Reflect.deleteProperty
+bloxd_wasm_webgpu	112	YPFy	(none named)
+bloxd_wasm_webgpu	113	MF9J	addressModeU
+bloxd_wasm_webgpu	114	peJ3	addressModeV
+bloxd_wasm_webgpu	115	VEwb	addressModeW
+bloxd_wasm_webgpu	116	qBi4	lodMaxClamp
+bloxd_wasm_webgpu	117	AaNy	lodMinClamp
+bloxd_wasm_webgpu	118	sYsh	magFilter
+bloxd_wasm_webgpu	119	hbzf	minFilter
+bloxd_wasm_webgpu	120	KGkT	mipmapFilter
+bloxd_wasm_webgpu	121	CYM2	maxAnisotropy
+bloxd_wasm_webgpu	122	G2HV	label
+bloxd_wasm_webgpu	123	H5FL	createSampler
+bloxd_wasm_webgpu	124	EOsz	Reflect.has
+bloxd_wasm_webgpu	125	hz36	binding
+bloxd_wasm_webgpu	126	xAP9	resource
+bloxd_wasm_webgpu	127	KPPD	resource
+bloxd_wasm_webgpu	128	l4Rq	buffer
+bloxd_wasm_webgpu	129	GcJ0	offset
+bloxd_wasm_webgpu	130	of7j	size
+bloxd_wasm_webgpu	131	sYMc	resource
+bloxd_wasm_webgpu	132	sKzH	entries
+bloxd_wasm_webgpu	133	SMYN	layout
+bloxd_wasm_webgpu	134	dtNL	createBindGroup
+bloxd_wasm_webgpu	135	RBZN	code
+bloxd_wasm_webgpu	136	wgIS	label
+bloxd_wasm_webgpu	137	NW8C	createShaderModule
+bloxd_wasm_webgpu	138	UX7L	createCommandEncoder
+bloxd_wasm_webgpu	139	G9fu	bindGroupLayouts
+bloxd_wasm_webgpu	140	fD0b	label
+bloxd_wasm_webgpu	141	avDf	createPipelineLayout
+bloxd_wasm_webgpu	142	jFxw	(none named)
+bloxd_wasm_webgpu	143	n0vd	reject
+bloxd_wasm_webgpu	144	KifI	binding
+bloxd_wasm_webgpu	145	qdnw	visibility
+bloxd_wasm_webgpu	146	XexX	type
+bloxd_wasm_webgpu	147	Q0BZ	sampler
+bloxd_wasm_webgpu	148	kjpg	multisampled
+bloxd_wasm_webgpu	149	awoZ	externalTexture
+bloxd_wasm_webgpu	150	dDGN	hasDynamicOffset
+bloxd_wasm_webgpu	151	zi1G	minBindingSize
+bloxd_wasm_webgpu	152	puOA	type
+bloxd_wasm_webgpu	153	RrHC	buffer
+bloxd_wasm_webgpu	154	Wzcg	sampleType
+bloxd_wasm_webgpu	155	hGfW	viewDimension
+bloxd_wasm_webgpu	156	wkhz	texture
+bloxd_wasm_webgpu	157	XhpS	format
+bloxd_wasm_webgpu	158	RqP2	access
+bloxd_wasm_webgpu	159	Apqp	viewDimension
+bloxd_wasm_webgpu	160	ARyK	storageTexture
+bloxd_wasm_webgpu	161	RGSx	entries
+bloxd_wasm_webgpu	162	vXY9	label
+bloxd_wasm_webgpu	163	l8c7	createBindGroupLayout
+bloxd_wasm_webgpu	164	ngex	bytesPerRow
+bloxd_wasm_webgpu	165	ME5P	rowsPerImage
+bloxd_wasm_webgpu	166	xLF4	offset
+bloxd_wasm_webgpu	167	K2um	width
+bloxd_wasm_webgpu	168	jzrW	height
+bloxd_wasm_webgpu	169	XGZ2	depthOrArrayLayers
+bloxd_wasm_webgpu	170	inlB	writeTexture
+bloxd_wasm_webgpu	171	ZmSl	setPipeline
+bloxd_wasm_webgpu	172	ZF88	setIndexBuffer
+bloxd_wasm_webgpu	173	coaP	(none named)
+bloxd_wasm_webgpu	174	jjyW	(none named)
+bloxd_wasm_webgpu	175	tQHt	(none named)
+bloxd_wasm_webgpu	176	lmfW	(none named)
+bloxd_wasm_webgpu	177	A9SY	loadOp
+bloxd_wasm_webgpu	178	eTzN	storeOp
+bloxd_wasm_webgpu	179	Ii7C	view
+bloxd_wasm_webgpu	180	Fxr2	clearValue
+bloxd_wasm_webgpu	181	Ezp3	resolveTarget
+bloxd_wasm_webgpu	182	SCQY	colorAttachments
+bloxd_wasm_webgpu	183	c4Qd	view
+bloxd_wasm_webgpu	184	XWUk	depthClearValue
+bloxd_wasm_webgpu	185	LHgp	depthLoadOp
+bloxd_wasm_webgpu	186	fiCi	depthStoreOp
+bloxd_wasm_webgpu	187	S8Jn	depthReadOnly
+bloxd_wasm_webgpu	188	dLqa	stencilClearValue
+bloxd_wasm_webgpu	189	QeYx	stencilLoadOp
+bloxd_wasm_webgpu	190	OWlX	stencilStoreOp
+bloxd_wasm_webgpu	191	OvwG	stencilReadOnly
+bloxd_wasm_webgpu	192	sf5Y	depthStencilAttachment
+bloxd_wasm_webgpu	193	T7bo	querySet
+bloxd_wasm_webgpu	194	cOwQ	beginningOfPassWriteIndex
+bloxd_wasm_webgpu	195	QHqZ	endOfPassWriteIndex
+bloxd_wasm_webgpu	196	YOP6	timestampWrites
+bloxd_wasm_webgpu	197	azrx	beginRenderPass
+bloxd_wasm_webgpu	198	GzVJ	copyTextureToTexture
+bloxd_wasm_webgpu	199	B5am	FdO4, fsdH, label, setInt32
+bloxd_wasm_webgpu	200	Uci6	label
+bloxd_wasm_webgpu	201	SXd2	finish
+bloxd_wasm_webgpu	202	E1mI	finish
+bloxd_wasm_webgpu	203	DVUj	width
+bloxd_wasm_webgpu	204	pA0u	height
+bloxd_wasm_webgpu	205	PVDE	device
+bloxd_wasm_webgpu	206	PHbi	format
+bloxd_wasm_webgpu	207	tGmp	usage
+bloxd_wasm_webgpu	208	IQDm	alphaMode
+bloxd_wasm_webgpu	209	O5f5	mode
+bloxd_wasm_webgpu	210	skAL	toneMapping
+bloxd_wasm_webgpu	211	QHOT	(none named)
+bloxd_wasm_webgpu	212	uGV2	viewFormats
+bloxd_wasm_webgpu	213	qw5o	configure
+bloxd_wasm_webgpu	214	U762	copyExternalImageToTexture
+bloxd_wasm_webgpu	215	TcCk	new Error
+bloxd_wasm_webgpu	216	HQ7M	(none named)
+bloxd_wasm_webgpu	217	t0Vh	FdO4, fsdH, setInt32
+bloxd_wasm_webgpu	218	QNtc	(none named)
+bloxd_wasm_webgpu	219	UHfp	label
+bloxd_wasm_webgpu	220	moG4	querySet
+bloxd_wasm_webgpu	221	kbK1	beginningOfPassWriteIndex
+bloxd_wasm_webgpu	222	xTpx	endOfPassWriteIndex
+bloxd_wasm_webgpu	223	LGQV	timestampWrites
+bloxd_wasm_webgpu	224	FPEl	beginComputePass
+bloxd_wasm_webgpu	225	IMAD	texture
+bloxd_wasm_webgpu	226	W9zC	mipLevel
+bloxd_wasm_webgpu	227	ecJm	(none named)
+bloxd_wasm_webgpu	228	GlMi	(none named)
+bloxd_wasm_webgpu	229	Vt0a	(none named)
+bloxd_wasm_webgpu	230	Go3x	origin
+bloxd_wasm_webgpu	231	zVhE	aspect
+bloxd_wasm_webgpu	232	lj4T	mapAsync
+bloxd_wasm_webgpu	233	HlHO	onSubmittedWorkDone
+bloxd_wasm_webgpu	234	c5fv	unmap
+bloxd_wasm_webgpu	235	ziTU	size
+bloxd_wasm_webgpu	236	ESdw	usage
+bloxd_wasm_webgpu	237	yCmG	mappedAtCreation
+bloxd_wasm_webgpu	238	FW8r	label
+bloxd_wasm_webgpu	239	bMOL	createBuffer
+bloxd_wasm_webgpu	240	Eahk	format
+bloxd_wasm_webgpu	241	fj8i	size
+bloxd_wasm_webgpu	242	lx80	usage
+bloxd_wasm_webgpu	243	D23h	label
+bloxd_wasm_webgpu	244	D01P	dimension
+bloxd_wasm_webgpu	245	uGvj	mipLevelCount
+bloxd_wasm_webgpu	246	gjy6	sampleCount
+bloxd_wasm_webgpu	247	OOUY	viewFormats
+bloxd_wasm_webgpu	248	Hr0h	count
+bloxd_wasm_webgpu	249	epuz	type
+bloxd_wasm_webgpu	250	uLLQ	label
+bloxd_wasm_webgpu	251	sgxx	createQuerySet
+bloxd_wasm_webgpu	252	fY9D	module
+bloxd_wasm_webgpu	253	qRZn	entryPoint
+bloxd_wasm_webgpu	254	lVXX	format
+bloxd_wasm_webgpu	255	NkcH	offset
+bloxd_wasm_webgpu	256	SObz	shaderLocation
+bloxd_wasm_webgpu	257	DpVy	arrayStride
+bloxd_wasm_webgpu	258	noep	attributes
+bloxd_wasm_webgpu	259	qrQ4	stepMode
+bloxd_wasm_webgpu	260	bXL9	buffers
+bloxd_wasm_webgpu	261	rC4m	layout
+bloxd_wasm_webgpu	262	qZ16	layout
+bloxd_wasm_webgpu	263	SssZ	vertex
+bloxd_wasm_webgpu	264	m6j5	label
+bloxd_wasm_webgpu	265	UE9R	format
+bloxd_wasm_webgpu	266	DPZk	depthCompare
+bloxd_wasm_webgpu	267	bjiI	depthWriteEnabled
+bloxd_wasm_webgpu	268	rhWj	depthBias
+bloxd_wasm_webgpu	269	SGbm	depthBiasClamp
+bloxd_wasm_webgpu	270	MGUS	depthBiasSlopeScale
+bloxd_wasm_webgpu	271	cMg1	compare
+bloxd_wasm_webgpu	272	drOg	depthFailOp
+bloxd_wasm_webgpu	273	DoOi	failOp
+bloxd_wasm_webgpu	274	DRpW	passOp
+bloxd_wasm_webgpu	275	JHpu	stencilBack
+bloxd_wasm_webgpu	276	IEJ9	stencilFront
+bloxd_wasm_webgpu	277	jUPc	stencilReadMask
+bloxd_wasm_webgpu	278	x1Do	stencilWriteMask
+bloxd_wasm_webgpu	279	X0Q0	depthStencil
+bloxd_wasm_webgpu	280	u4Lp	format
+bloxd_wasm_webgpu	281	YGAi	dstFactor
+bloxd_wasm_webgpu	282	Z3Ro	operation
+bloxd_wasm_webgpu	283	Iloe	srcFactor
+bloxd_wasm_webgpu	284	VwIc	alpha
+bloxd_wasm_webgpu	285	QeaE	color
+bloxd_wasm_webgpu	286	x4eh	blend
+bloxd_wasm_webgpu	287	Z8lz	writeMask
+bloxd_wasm_webgpu	288	djWf	module
+bloxd_wasm_webgpu	289	KstE	targets
+bloxd_wasm_webgpu	290	E7XZ	entryPoint
+bloxd_wasm_webgpu	291	PR4Y	fragment
+bloxd_wasm_webgpu	292	l3F2	count
+bloxd_wasm_webgpu	293	KlCX	mask
+bloxd_wasm_webgpu	294	F3c2	alphaToCoverageEnabled
+bloxd_wasm_webgpu	295	TCbZ	multisample
+bloxd_wasm_webgpu	296	L0zo	cullMode
+bloxd_wasm_webgpu	297	X3Tx	frontFace
+bloxd_wasm_webgpu	298	Ulcn	stripIndexFormat
+bloxd_wasm_webgpu	299	pIct	topology
+bloxd_wasm_webgpu	300	J5Yr	unclippedDepth
+bloxd_wasm_webgpu	301	w9Xy	primitive
+bloxd_wasm_webgpu	302	QJcj	createRenderPipeline
+bloxd_wasm_webgpu	303	huld	module
+bloxd_wasm_webgpu	304	i0Ef	entryPoint
+bloxd_wasm_webgpu	305	Gkrv	layout
+bloxd_wasm_webgpu	306	BbqI	layout
+bloxd_wasm_webgpu	307	rl4p	compute
+bloxd_wasm_webgpu	308	qFbu	label
+bloxd_wasm_webgpu	309	J2Rj	createComputePipeline
+bloxd_wasm_webgpu	310	Kwmj	colorFormats
+bloxd_wasm_webgpu	311	S6Gl	label
+bloxd_wasm_webgpu	312	s32T	depthStencilFormat
+bloxd_wasm_webgpu	313	lKPH	depthReadOnly
+bloxd_wasm_webgpu	314	gFNG	stencilReadOnly
+bloxd_wasm_webgpu	315	Ato4	sampleCount
+bloxd_wasm_webgpu	316	Faq0	createRenderBundleEncoder
+bloxd_wasm_webgpu	317	X9Zl	maxTextureDimension1D
+bloxd_wasm_webgpu	318	PeU4	maxTextureDimension2D
+bloxd_wasm_webgpu	319	FUrY	maxTextureDimension3D
+bloxd_wasm_webgpu	320	OroA	maxTextureArrayLayers
+bloxd_wasm_webgpu	321	tPwr	maxBindGroups
+bloxd_wasm_webgpu	322	KaRV	maxBindGroupsPlusVertexBuffers
+bloxd_wasm_webgpu	323	G5ov	maxBindingsPerBindGroup
+bloxd_wasm_webgpu	324	a7Je	maxDynamicUniformBuffersPerPipelineLayout
+bloxd_wasm_webgpu	325	z7Oa	maxDynamicStorageBuffersPerPipelineLayout
+bloxd_wasm_webgpu	326	XQgN	maxSampledTexturesPerShaderStage
+bloxd_wasm_webgpu	327	uyNE	maxSamplersPerShaderStage
+bloxd_wasm_webgpu	328	fm2T	maxStorageBuffersPerShaderStage
+bloxd_wasm_webgpu	329	msCE	maxStorageTexturesPerShaderStage
+bloxd_wasm_webgpu	330	DfxV	maxUniformBuffersPerShaderStage
+bloxd_wasm_webgpu	331	CEiR	maxUniformBufferBindingSize
+bloxd_wasm_webgpu	332	CwA7	maxStorageBufferBindingSize
+bloxd_wasm_webgpu	333	HW6w	maxVertexBuffers
+bloxd_wasm_webgpu	334	F0f3	maxBufferSize
+bloxd_wasm_webgpu	335	eLGl	maxVertexAttributes
+bloxd_wasm_webgpu	336	DeRI	maxVertexBufferArrayStride
+bloxd_wasm_webgpu	337	Bnzr	maxInterStageShaderVariables
+bloxd_wasm_webgpu	338	JGwD	minUniformBufferOffsetAlignment
+bloxd_wasm_webgpu	339	ErnS	minStorageBufferOffsetAlignment
+bloxd_wasm_webgpu	340	vOUp	maxColorAttachments
+bloxd_wasm_webgpu	341	affq	maxColorAttachmentBytesPerSample
+bloxd_wasm_webgpu	342	SmgH	maxComputeWorkgroupStorageSize
+bloxd_wasm_webgpu	343	Mu4j	maxComputeInvocationsPerWorkgroup
+bloxd_wasm_webgpu	344	DraK	maxComputeWorkgroupSizeX
+bloxd_wasm_webgpu	345	OWop	maxComputeWorkgroupSizeY
+bloxd_wasm_webgpu	346	mzKV	maxComputeWorkgroupSizeZ
+bloxd_wasm_webgpu	347	P7XQ	maxComputeWorkgroupsPerDimension
+bloxd_wasm_webgpu	348	pTpw	has
+bloxd_wasm_webgpu	349	QWOD	new Object
+bloxd_wasm_webgpu	350	Mu5F	requiredLimits
+bloxd_wasm_webgpu	351	VmOk	requiredFeatures
+bloxd_wasm_webgpu	352	ZUqe	label
+bloxd_wasm_webgpu	353	nPyL	requestDevice
+bloxd_wasm_webgpu	354	x6YM	queue
+bloxd_wasm_webgpu	355	jdQL	getContext
+bloxd_wasm_webgpu	356	rQJe	unconfigure
+bloxd_wasm_webgpu	357	vbYA	info
+bloxd_wasm_webgpu	358	gEGQ	FdO4, description, fsdH, setInt32
+bloxd_wasm_webgpu	359	Jwpj	isFallbackAdapter
+bloxd_wasm_webgpu	360	yKEJ	subgroupMinSize
+bloxd_wasm_webgpu	361	ucul	subgroupMaxSize
+bloxd_wasm_webgpu	362	b3dk	getPreferredCanvasFormat, indexOf
+bloxd_wasm_webgpu	363	jyAM	getCurrentTexture
+bloxd_wasm_webgpu	364	UowX	dimension
+bloxd_wasm_webgpu	365	Kipa	format
+bloxd_wasm_webgpu	366	ikxw	aspect
+bloxd_wasm_webgpu	367	gsTj	baseArrayLayer
+bloxd_wasm_webgpu	368	GgmX	arrayLayerCount
+bloxd_wasm_webgpu	369	zBXn	baseMipLevel
+bloxd_wasm_webgpu	370	Tk5I	mipLevelCount
+bloxd_wasm_webgpu	371	Sqgk	label
+bloxd_wasm_webgpu	372	SOTB	usage
+bloxd_wasm_webgpu	373	NpnE	createView
+bloxd_wasm_webgpu	374	XvhD	popErrorScope
+bloxd_wasm_webgpu	375	G2ZX	(none named)
+bloxd_wasm_webgpu	376	oYpJ	FdO4, fsdH, message, setInt32
+bloxd_wasm_webgpu	377	gc85	(none named)
+bloxd_wasm_webgpu	378	gQ6E	getMappedRange
+bloxd_wasm_webgpu	379	getP	new Uint8Array
+bloxd_wasm_webgpu	380	tUsr	powerPreference
+bloxd_wasm_webgpu	381	oQVh	Window
+bloxd_wasm_webgpu	382	YjNY	navigator
+bloxd_wasm_webgpu	383	ygMJ	gpu
+bloxd_wasm_webgpu	384	My5R	WorkerGlobalScope
+bloxd_wasm_webgpu	385	zW6o	navigator
+bloxd_wasm_webgpu	386	QqlZ	indexOf, reason
+bloxd_wasm_webgpu	387	hCiC	FdO4, fsdH, message, setInt32
+bloxd_wasm_webgpu	388	TXjw	(none named)
+bloxd_wasm_webgpu	389	vdxF	(none named)
+bloxd_wasm_webgpu	390	zrSa	(none named)
+bloxd_wasm_webgpu	391	ueB4	(none named)
+bloxd_wasm_webgpu	392	sXvP	(none named)
+bloxd_wasm_webgpu	393	tIyY	(none named)
+bloxd_wasm_webgpu	394	r0pn	(none named)
+bloxd_wasm_webgpu	395	sYgi	(none named)
+bloxd_wasm_webgpu	396	XaZE	(none named)
+bloxd_wasm_workers	0	K5Hs	(none named)
+bloxd_wasm_workers	1	OxQn	(none named)
+bloxd_wasm_workers	2	QTm1	(none named)
+bloxd_wasm_workers	3	JQAK	console.error
+bloxd_wasm_workers	4	KNFP	(none named)
+bloxd_wasm_workers	5	ZSkM	new Error
