@@ -1,9 +1,9 @@
 # bloxd.io: full decode
 
-What I could work out about bloxd.io from the files its site sends to the browser, in one file. Taken from the live site in December 2026 (client version 891).
+What I could work out about bloxd.io from the files its site sends to the browser, in one file. First taken from the live site in December 2026 (client version 891), then checked against the version live on **23 December 2026**. Section 1 lists what changed. Later sections describe version 891 unless they say otherwise.
 
 ## Summary
-- bloxd runs on its own **Rust engine compiled to WebAssembly**. The old **Babylon.js + Noa** engine is still shipped, but games no longer use it.
+- bloxd runs on its own **Rust engine compiled to WebAssembly**. The old **Babylon.js + Noa** game engine has now been removed.
 - There are **3 builds of the game core**: WebGPU, WebGL 2 and WebGL 1. The page tries WebGPU first, unless something rules it out.
 - **JavaScript runs the page**: menus, the server connection, input, sound, workers. **The core runs the game**: world, movement, drawing, messages.
 - JavaScript passes data to the core through four **shared queues**: net, input, cmd and worker.
@@ -11,8 +11,8 @@ What I could work out about bloxd.io from the files its site sends to the browse
 - The browser can **generate terrain itself** from the map's settings.
 - Custom worlds have a full **scripting system**, and shader packs have their own.
 
-## Corrections in this version
-Earlier versions got these wrong:
+## Corrections
+Earlier versions of this document got these wrong:
 - Translations are **not** the biggest part of the site. None ship in these files.
 - The 3 compute shaders make **shadows and clouds**. They don't hide unseen blocks.
 - The ten small game-mode files are **not empty**.
@@ -22,23 +22,86 @@ Earlier versions got these wrong:
 - The memory zones and part of the message section are now marked as **guesses**.
 
 ## Contents
-1. World, rules and systems (start here)
-2. bloxd.io: everything, decoded
-3. bloxd.io main WASM — what its 305 imports actually call
-4. bloxd `bloxd-wasm-webgpu` chunk, decoded
-5. bloxd workers WASM: what it calls
-6. bloxd networking: how it works
-7. bloxd `wasmPlay` chunk, decoded
-8. bloxd `wasmClientJoin` chunk, decoded
-9. bloxd `wasmClientGame` chunk, decoded
-10. The rest of the WASM pieces
-11. bloxd WASM core: what the message bytes look like
-12. How bloxd's game memory is organised
-13. bloxd `babylon-backend` chunk, decoded
-14. bloxd renderer capture, decoded
-15. bloxd network capture, decoded
+1. What changed in the new version (start here)
+2. World, rules and systems
+3. bloxd.io: everything, decoded
+4. bloxd.io main WASM — what its 305 imports actually call
+5. bloxd `bloxd-wasm-webgpu` chunk, decoded
+6. bloxd workers WASM: what it calls
+7. bloxd networking: how it works
+8. bloxd `wasmPlay` chunk, decoded
+9. bloxd `wasmClientJoin` chunk, decoded
+10. bloxd `wasmClientGame` chunk, decoded
+11. The rest of the WASM pieces
+12. bloxd WASM core: what the message bytes look like
+13. How bloxd's game memory is organised
+14. bloxd `babylon-backend` chunk, decoded
+15. bloxd renderer capture, decoded
+16. bloxd network capture, decoded
 
 Not included: exact memory positions or layouts of players and entities, and a byte map of each message.
+
+---
+
+<!-- from bloxd-whats-new.md -->
+## bloxd: what changed in the new version
+
+Compares the version decoded first (client version 891, main file `ad8fa6df`) with the one live on 23 December 2026 (main file `6adffc56`). I couldn't find a version number in the new files.
+**[Confirmed]** = read directly in the files. **[Guess]** = my best reading, not proven.
+
+### The short version
+- The **old game engine is gone**. Only a plain copy of Babylon.js is left, for a chart in Studio.
+- **Terrain building moved further into Rust.** The workers module more than doubled in size.
+- **Glass panes** arrived, and the highest block ID jumped from 8,832 to **11,222**.
+- **Head hits** are now the melee critical hits, not falling hits.
+- The game core works the same way and grew by about 3%.
+
+### 1. The old engine has been removed
+- **[Confirmed]** `babylon-backend`, `procGenWorker`, `homeDesign` and `homeDesignFoundation` no longer exist as files.
+- **[Confirmed]** The old engine's biggest file (physics, terrain meshes, animations) had 844 names found nowhere else. **None** are in the new files. The same goes for all 44 from `babylon-backend`.
+- **[Confirmed]** The Babylon.js library still ships (1.2 MB, chunk 334), but only one page file asks for it: the **heatmap in Studio** that shows creators where players went.
+- **[Confirmed]** The `babylon` setting is still accepted. It still means the WebGL 2 core.
+- This settles an open question from the first version, where one shared file could still load the old engine.
+
+### 2. The Rust modules
+| Module | Old size | New size | Functions |
+|---|---|---|---|
+| WebGL 2 core | 6.59 MB | 6.84 MB | 3,273 → 3,366 |
+| WebGPU core | 6.12 MB | 6.31 MB | 3,363 → 3,425 |
+| WebGL 1 core | 5.31 MB | 5.51 MB | 3,132 → 3,205 |
+| **Workers** | 223 KB | **507 KB** | 173 → **347** |
+| `bloxd_wasm_bg` (old base) | 397 KB | **removed** | 391 → 0 |
+| Animation, models, recorder, replay | — | almost the same | no change |
+
+- **[Confirmed]** The core's outside calls barely changed: 305 → 307 (WebGL 2), 398 → 398 (WebGPU), 287 → 289 (WebGL 1).
+- **[Confirmed]** All the short scrambled names (such as `yhB5`) are different. Names listed elsewhere in this document only fit the old version. What the calls do still applies.
+- **[Confirmed]** The core has new source files for noise (`simplex.rs`), byte handling (`bytes.rs`) and `object_blocks/hood.rs`.
+
+### 3. Terrain building
+- **[Confirmed]** The workers module now has its own code for **caves, ravines, filling, loot chests and noise**. Source names include `caves/mod.rs`, `loot/mod.rs` and `worldgen_caves.rs`.
+- **[Confirmed]** The JavaScript generator asks Rust for a cave chunk first, and uses its own slower method if Rust isn't available.
+- **[Confirmed]** The world rules are the **same**: sea level 0, bedrock at -100, the same five ores at the same depths, and biome weights that still add up to 252.
+
+### 4. Blocks
+- **[Confirmed]** New **glass panes**: plain, 16 colours and patterned. They join up with their neighbours. Crouch while placing one to keep its edges.
+- **[Confirmed]** Every way a pane can join has its own block ID. **[Guess]** That's most of the jump to 11,222.
+- **[Confirmed]** Meshing (turning blocks into shapes) has a new file just for panes, `greedy/panes.rs`.
+
+### 5. Rules and creator tools
+- **[Confirmed]** From 21 December: a melee hit is critical only if it hits the **head**, for **1.25×** damage. Before, it was a falling hit for 1.35×. The server checks the aim.
+- **[Confirmed]** The scripting list is the same size: **261** entries, with none added or removed.
+- **[Confirmed]** New world option `airKeepsSurfaceVelocity`: jumping off a conveyor keeps its speed until you land.
+- **[Confirmed]** Selling in your own game: payouts are due to start in January. The membership lock dropped from 30 days to **7**.
+- **[Confirmed]** Shop items can show the SuperGem or MemberCore icon, once you're allowed to sell.
+
+### 6. Around the game
+- **[Confirmed]** New text and screens for match history, saved matches, Play of the Game, SuperGem subscriptions, gift cards and creator earnings.
+- **[Confirmed]** The newest update notes: gift cards and the Infection Mall map (16 December), Snowball Forts (11 December), nine new characters (4 December) and achievements (2 December).
+- **[Confirmed]** The same 25 game-mode files exist. The Plots one grew 16%.
+- **[Confirmed]** The site is now 706 script files, 41 MB in total.
+
+### How far this goes
+I compared every file by name, size and text, then read the parts that changed most. I didn't redo the full line-by-line decode, or join a live game on this version. The other sections describe version 891 unless they say otherwise.
 
 ---
 
@@ -50,7 +113,7 @@ Read from the live site's December 2026 files. Labels used here:
 
 ### 1. How the world is stored
 - **[Confirmed]** The world is cut into **chunks of 32 × 32 × 32 blocks**. The world generator refuses any other size ("chunk size N is not the encoder's 32").
-- **[Confirmed]** Each block is one number (its ID), 16 bits. The highest ID in this version is **8,832**. Rotated or altered versions of a block get their own ID, with names like `Crystal|meta|rot2|side`.
+- **[Confirmed]** Each block is one number (its ID), 16 bits. The highest ID is **11,222** (it was 8,832 in version 891). Rotated or altered versions of a block get their own ID, with names like `Crystal|meta|rot2|side`.
 - **[Confirmed]** A raw chunk is 32,768 blocks, or 64 KB. It's squeezed by storing **runs**: "how many in a row", then "which block". Each number takes 7 bits per byte, and the top bit means "more follows". An all-stone chunk shrinks to a few bytes.
 - **[Confirmed]** This is the "voxel-crunch" format. The Rust worker names it in an error ("malformed voxel-crunch runs"), and the older JavaScript code contains the same method.
 - **[Confirmed]** Special blocks (chests with loot and so on) are kept in a separate list beside the chunk.
@@ -135,7 +198,7 @@ If a worker runs out of memory or crashes, it reports `lost` with a reason.
 
 Reasons WebGPU gets ruled out: no WebGPU, software-only graphics, Firefox 148, old Chromium on Windows, some Intel and AMD graphics, a recent graphics crash, too few memory slots, or being in a test group that is held back.
 
-**The old engine:** game play only ever picks one of the three Rust cores. One shared chunk (226) can still load the old Babylon code. I didn't find what triggers it.
+**The old engine:** removed in the 23 December 2026 version. Game play only ever picks one of the three Rust cores.
 
 ### 5. Shader packs
 **[Confirmed]** Players can write shader packs in WGSL (the WebGPU shader language). Settings sit in `pack.json`, currently at `apiVersion` 5.
