@@ -43,6 +43,7 @@ Earlier versions of this document got these wrong:
 19. Functions and block properties
 20. What the scrambled names do
 21. Shader declarations
+22. Trait tables
 
 Not included: exact memory positions or layouts of players and entities, and a byte map of each message.
 
@@ -2063,3 +2064,14 @@ Same build. The render modules hold their shaders as plain text in the WASM data
 - **[Confirmed]** WebGPU carries WGSL. The two WebGL builds carry GLSL; names such as `_group_1_binding_4_vs` follow the WGSL group and binding numbers.
 - The shader text itself is written to `site/shaders/` and isn't committed.
 - **[Unknown]** Which shaders run in a given scene. This is a static read, so a declaration can also be unused.
+
+---
+
+<!-- from tools/vtables.py -->
+## Trait tables
+
+Same build. Rust calls trait methods through a table in the data section: `[drop, size, align, method, ...]`, with functions stored as indices into the WASM table.
+
+- **[Guess]** `data/vtables.tsv` lists 509 places that fit this layout and whose address the code loads. The match is a heuristic: two tables that sit together can be read as one long one, and ordinary data can look like a table.
+- `methods` are function indices, the same ones `data/functions/` uses.
+- `method_source_files` names the files from any method's panic locations, standard library left out. 72 tables have one. It hints at which type a table belongs to.
