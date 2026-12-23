@@ -42,6 +42,7 @@ Earlier versions of this document got these wrong:
 18. Extracted tables
 19. Functions and block properties
 20. What the scrambled names do
+21. Shader declarations
 
 Not included: exact memory positions or layouts of players and entities, and a byte map of each message.
 
@@ -2050,3 +2051,15 @@ Same build. The JavaScript glue beside each module says what its short names are
 | `js_callers` | **[Confirmed]** For exports, the JavaScript functions that call it |
 | `browser_calls` | **[Confirmed]** Browser names reached by the imports this function calls directly |
 | `only_caller_file` | **[Guess]** For a function with no location of its own: every direct caller has one, and they all point to this one file. 462 functions. Calls through a table aren't counted |
+
+---
+
+<!-- from tools/shaders.py -->
+## Shader declarations
+
+Same build. The render modules hold their shaders as plain text in the WASM data section.
+
+- **[Confirmed]** `data/shaders.tsv` lists 709 declarations: entry points, bindings, uniforms, attributes, varyings and struct fields.
+- **[Confirmed]** WebGPU carries WGSL. The two WebGL builds carry GLSL; names such as `_group_1_binding_4_vs` follow the WGSL group and binding numbers.
+- The shader text itself is written to `site/shaders/` and isn't committed.
+- **[Unknown]** Which shaders run in a given scene. This is a static read, so a declaration can also be unused.

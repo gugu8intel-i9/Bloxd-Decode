@@ -1,0 +1,710 @@
+module	kind	name	detail
+bloxd_wasm_shader_pack	compute_entry	bloxdValidateSkyCells	
+bloxd_wasm_shader_pack	struct	BloxdFlags	opaque, emissive, vegetation, dirt, sand, rock, slab, stairs, flat, placed, held, dropped, thrown, lifeform, flowing
+bloxd_wasm_shader_pack	struct	BloxdLight	colour
+bloxd_wasm_shader_pack	struct	BloxdLightIn	litColour, directional, diffuse, emissive, ambient, blockLight, skyLight, ambientLightColour, skyLightColour, heldLight, fogColour, fogAlpha, position, normal, localPosition, flags, textureId, textureRotation, uv, mipLevel
+bloxd_wasm_shader_pack	struct	BloxdOpaqueBehind	hit, position, distance
+bloxd_wasm_shader_pack	struct	BloxdSky	colour
+bloxd_wasm_shader_pack	struct	BloxdSkyIn	position, direction, screenPosition, luminance, turbidity, rayleigh, yCameraOffset, tint, fogColour, fogAlpha, sunOpacity, moonOpacity, starOpacity, skyLightColour, ambientLightColour
+bloxd_wasm_shader_pack	struct	BloxdSurface	colour, alpha, emission, enchantColour, overlayColour
+bloxd_wasm_shader_pack	struct	BloxdSurfaceIn	colour, alpha, enchantTier, enchantColour, enchantSpeed, overlayColour, position, normal, localPosition, flags, textureId, textureRotation, uv, mipLevel
+bloxd_wasm_shader_pack	struct	BloxdVertex	position
+bloxd_wasm_shader_pack	struct	BloxdVertexIn	position, normal, localPosition, flags
+bloxd_wasm_webgl	struct	BloxdSpBoxExit	t, axis, cell
+bloxd_wasm_webgl	struct	BloxdSpVolumeBox	lo, first, size
+bloxd_wasm_webgl	struct	LiteSceneUniforms	viewProjection, view, vEyePosition
+bloxd_wasm_webgl	uniform	_group_0_binding_0_fs	sampler2D
+bloxd_wasm_webgl	uniform	_group_1_binding_2_vs	sampler2D
+bloxd_wasm_webgl	uniform	_group_1_binding_3_fs	sampler2D
+bloxd_wasm_webgl	uniform	_group_1_binding_4_fs	usampler2D
+bloxd_wasm_webgl	uniform	_group_1_binding_4_vs	usampler2D
+bloxd_wasm_webgl	uniform	_group_1_binding_6_fs	sampler2D
+bloxd_wasm_webgl	uniform	_group_1_binding_6_vs	sampler2D
+bloxd_wasm_webgl	uniform	_group_2_binding_10_fs	sampler2DArray
+bloxd_wasm_webgl	uniform	_group_2_binding_11_fs	sampler2DArray
+bloxd_wasm_webgl	uniform	_group_2_binding_12_vs	sampler2D
+bloxd_wasm_webgl	uniform	_group_2_binding_13_fs	sampler2DArray
+bloxd_wasm_webgl	uniform	_group_2_binding_15_fs	sampler2DArray
+bloxd_wasm_webgl	uniform	_group_2_binding_17_fs	sampler2DArray
+bloxd_wasm_webgl	uniform	_group_2_binding_19_fs	sampler2DArray
+bloxd_wasm_webgl	uniform	_group_2_binding_1_fs	sampler2D
+bloxd_wasm_webgl	uniform	_group_2_binding_21_fs	sampler2DArray
+bloxd_wasm_webgl	uniform	_group_2_binding_23_fs	sampler2D
+bloxd_wasm_webgl	uniform	_group_2_binding_25_vs	sampler2D
+bloxd_wasm_webgl	uniform	_group_2_binding_26_fs	sampler2D
+bloxd_wasm_webgl	uniform	_group_2_binding_3_fs	sampler2D
+bloxd_wasm_webgl	uniform	_group_2_binding_3_fs	sampler2DArray
+bloxd_wasm_webgl	uniform	_group_2_binding_4_fs	sampler2DArray
+bloxd_wasm_webgl	uniform	_group_2_binding_5_fs	sampler2DArray
+bloxd_wasm_webgl	uniform	_group_2_binding_5_fs	samplerCube
+bloxd_wasm_webgl	uniform	_group_2_binding_6_fs	sampler2DArray
+bloxd_wasm_webgl	uniform	_group_2_binding_7_fs	sampler2DArray
+bloxd_wasm_webgl	uniform	_group_2_binding_8_fs	sampler2DArray
+bloxd_wasm_webgl	uniform	_group_2_binding_9_fs	sampler2DArray
+bloxd_wasm_webgl	uniform	_group_3_binding_0_fs	sampler2D
+bloxd_wasm_webgl	uniform	naga_clip_y	float
+bloxd_wasm_webgl	uniform	naga_frag_y	vec2
+bloxd_wasm_webgl	uniform	naga_vs_first_instance	uint
+bloxd_wasm_webgl1	attribute	aArmourTint	vec3
+bloxd_wasm_webgl1	attribute	aAtlasIdx1	vec4
+bloxd_wasm_webgl1	attribute	aAtlasIdx2	vec4
+bloxd_wasm_webgl1	attribute	aAtlasIdxFaces012	vec3
+bloxd_wasm_webgl1	attribute	aAtlasIdxFaces345	vec3
+bloxd_wasm_webgl1	attribute	aEnchantmentColour	vec3
+bloxd_wasm_webgl1	attribute	aEnchantmentSpeed	float
+bloxd_wasm_webgl1	attribute	aHueColour	vec4
+bloxd_wasm_webgl1	attribute	aLightLevels	vec4
+bloxd_wasm_webgl1	attribute	aOffset	vec3
+bloxd_wasm_webgl1	attribute	aOpacity	float
+bloxd_wasm_webgl1	attribute	aOverlayColour	vec4
+bloxd_wasm_webgl1	attribute	aPackedLightLevels	float
+bloxd_wasm_webgl1	attribute	aPosition	vec3
+bloxd_wasm_webgl1	attribute	aRotation	vec3
+bloxd_wasm_webgl1	attribute	a_chunk	vec4
+bloxd_wasm_webgl1	attribute	a_colour	vec4
+bloxd_wasm_webgl1	attribute	a_light	vec4
+bloxd_wasm_webgl1	attribute	a_record0	vec4
+bloxd_wasm_webgl1	attribute	a_record1	vec4
+bloxd_wasm_webgl1	attribute	a_record2	vec4
+bloxd_wasm_webgl1	attribute	a_seed	vec4
+bloxd_wasm_webgl1	attribute	a_size	float
+bloxd_wasm_webgl1	attribute	a_spawn	vec4
+bloxd_wasm_webgl1	attribute	a_velocity	vec4
+bloxd_wasm_webgl1	attribute	a_vertexIndex	float
+bloxd_wasm_webgl1	attribute	color	vec4
+bloxd_wasm_webgl1	attribute	instanceColor	vec4
+bloxd_wasm_webgl1	attribute	normal	vec3
+bloxd_wasm_webgl1	attribute	normal	vec4
+bloxd_wasm_webgl1	attribute	position	vec3
+bloxd_wasm_webgl1	attribute	texAtlasIndices	float
+bloxd_wasm_webgl1	attribute	uv	vec2
+bloxd_wasm_webgl1	attribute	uv2	vec2
+bloxd_wasm_webgl1	attribute	world0	vec4
+bloxd_wasm_webgl1	attribute	world1	vec4
+bloxd_wasm_webgl1	attribute	world2	vec4
+bloxd_wasm_webgl1	attribute	world3	vec4
+bloxd_wasm_webgl1	struct	BloxdSpBoxExit	t, axis, cell
+bloxd_wasm_webgl1	struct	BloxdSpVolumeBox	lo, first, size
+bloxd_wasm_webgl1	struct	VertexInputs	position, normal, color, uv, texAtlasIndices, aPackedLightLevels, unshaded, connect
+bloxd_wasm_webgl1	uniform	diffuseSampler	sampler2D
+bloxd_wasm_webgl1	uniform	diffuseTexture	sampler2D
+bloxd_wasm_webgl1	uniform	emissiveSampler	sampler2D
+bloxd_wasm_webgl1	uniform	f0_0_0[1]	vec4
+bloxd_wasm_webgl1	uniform	f0_0_8[1]	vec4
+bloxd_wasm_webgl1	uniform	f1_0_0[12]	vec4
+bloxd_wasm_webgl1	uniform	f1_0_0[7]	vec4
+bloxd_wasm_webgl1	uniform	f1_0_24[2]	vec4
+bloxd_wasm_webgl1	uniform	f1_0_24[7]	vec4
+bloxd_wasm_webgl1	uniform	f1_0_2[1]	vec4
+bloxd_wasm_webgl1	uniform	f1_0_76[2]	vec4
+bloxd_wasm_webgl1	uniform	f1_1_4[1]	vec4
+bloxd_wasm_webgl1	uniform	f1_1_4[3]	vec4
+bloxd_wasm_webgl1	uniform	f2_0_0[11]	vec4
+bloxd_wasm_webgl1	uniform	f2_0_0[2]	vec4
+bloxd_wasm_webgl1	uniform	f2_0_0[4]	vec4
+bloxd_wasm_webgl1	uniform	f2_0_0[5]	vec4
+bloxd_wasm_webgl1	uniform	f2_0_14[1]	vec4
+bloxd_wasm_webgl1	uniform	f2_0_19[4]	vec4
+bloxd_wasm_webgl1	uniform	f2_0_9[1]	vec4
+bloxd_wasm_webgl1	uniform	naga_clip_y	float
+bloxd_wasm_webgl1	uniform	naga_frag_y	vec2
+bloxd_wasm_webgl1	uniform	opacitySampler	sampler2D
+bloxd_wasm_webgl1	uniform	rampTexture	sampler2D
+bloxd_wasm_webgl1	uniform	reflectionCubeSampler	samplerCube
+bloxd_wasm_webgl1	uniform	textureAtlas0	sampler2D
+bloxd_wasm_webgl1	uniform	u_image	sampler2D
+bloxd_wasm_webgl1	uniform	u_source	vec4
+bloxd_wasm_webgl1	uniform	u_target	vec4
+bloxd_wasm_webgl1	uniform	v0_0_0[4]	vec4
+bloxd_wasm_webgl1	uniform	v0_0_0[8]	vec4
+bloxd_wasm_webgl1	uniform	v0_0_8[1]	vec4
+bloxd_wasm_webgl1	uniform	v1_0_0[78]	vec4
+bloxd_wasm_webgl1	uniform	v1_0_26[9]	vec4
+bloxd_wasm_webgl1	uniform	v1_0_35[1]	vec4
+bloxd_wasm_webgl1	uniform	v1_0_7[13]	vec4
+bloxd_wasm_webgl1	uniform	v1_1_0[4]	vec4
+bloxd_wasm_webgl1	uniform	v1_1_0[7]	vec4
+bloxd_wasm_webgl1	uniform	v2_0_0[1]	vec4
+bloxd_wasm_webgl1	uniform	v2_0_0[5]	vec4
+bloxd_wasm_webgl1	uniform	v2_0_1[1]	vec4
+bloxd_wasm_webgl1	uniform	v2_0_22[2]	vec4
+bloxd_wasm_webgl1	uniform	v2_0_24[16]	vec4
+bloxd_wasm_webgl1	uniform	v2_0_3[2]	vec4
+bloxd_wasm_webgl1	uniform	v2_0_44[1]	vec4
+bloxd_wasm_webgl1	uniform	v2_0_45[1]	vec4
+bloxd_wasm_webgl1	uniform	v2_0_5[16]	vec4
+bloxd_wasm_webgl1	uniform	v2_0_9[1]	vec4
+bloxd_wasm_webgl1	uniform	v2_12_t[86]	vec4
+bloxd_wasm_webgl1	uniform	v2_25_n	float
+bloxd_wasm_webgl1	uniform	v2_25_t[64]	vec4
+bloxd_wasm_webgl1	varying	vAtlasIdx1	vec4
+bloxd_wasm_webgl1	varying	vAtlasIdx2	vec3
+bloxd_wasm_webgl1	varying	vCell	vec4
+bloxd_wasm_webgl1	varying	vColor	vec3
+bloxd_wasm_webgl1	varying	vColor	vec4
+bloxd_wasm_webgl1	varying	vColour	vec4
+bloxd_wasm_webgl1	varying	vConnect	float
+bloxd_wasm_webgl1	varying	vDiffuseUV	vec2
+bloxd_wasm_webgl1	varying	vEmissiveUV	vec2
+bloxd_wasm_webgl1	varying	vEnchantRgbAndRotY	vec4
+bloxd_wasm_webgl1	varying	vFog	float
+bloxd_wasm_webgl1	varying	vFogDistance	vec3
+bloxd_wasm_webgl1	varying	vHueColour	vec4
+bloxd_wasm_webgl1	varying	vLight	vec3
+bloxd_wasm_webgl1	varying	vLightAndOpacity	vec4
+bloxd_wasm_webgl1	varying	vLightLevels	vec4
+bloxd_wasm_webgl1	varying	vMainAndDiffuseUV	vec4
+bloxd_wasm_webgl1	varying	vMainUV1	vec2
+bloxd_wasm_webgl1	varying	vNormalW	vec3
+bloxd_wasm_webgl1	varying	vOpacity	float
+bloxd_wasm_webgl1	varying	vOpacityUV	vec2
+bloxd_wasm_webgl1	varying	vOverlayColour	vec4
+bloxd_wasm_webgl1	varying	vPositionAndAnimTick	vec4
+bloxd_wasm_webgl1	varying	vPositionE	vec3
+bloxd_wasm_webgl1	varying	vPositionEAndStripColumns	vec4
+bloxd_wasm_webgl1	varying	vReflectionUVW	vec3
+bloxd_wasm_webgl1	varying	vRemap	vec4
+bloxd_wasm_webgl1	varying	vSunDiscLog2E	float
+bloxd_wasm_webgl1	varying	vTerrainLambert	float
+bloxd_wasm_webgl1	varying	vTint	vec3
+bloxd_wasm_webgl1	varying	vToSky	vec3
+bloxd_wasm_webgl1	varying	vUv	vec2
+bloxd_wasm_webgl1	varying	vVisibility	float
+bloxd_wasm_webgpu	binding	animDataPerTex	group 2 binding 1: array<f32>
+bloxd_wasm_webgpu	binding	animFrames	group 2 binding 12: texture_2d<f32>
+bloxd_wasm_webgpu	binding	animFrames	group 2 binding 25: texture_2d<f32>
+bloxd_wasm_webgpu	binding	atlasSampler	group 2 binding 2: sampler
+bloxd_wasm_webgpu	binding	bloxdSmCamera	group 0 binding 1: BloxdSmCamera
+bloxd_wasm_webgpu	binding	bloxdSmDepth	group 0 binding 0: texture_2d<f32>
+bloxd_wasm_webgpu	binding	bloxdSmNormal	group 0 binding 2: texture_2d<f32>
+bloxd_wasm_webgpu	binding	causticLineTable	group 3 binding 0: texture_2d<f32>
+bloxd_wasm_webgpu	binding	causticSampler	group 3 binding 1: sampler
+bloxd_wasm_webgpu	binding	chunkTable	group 1 binding 6: texture_2d<f32>
+bloxd_wasm_webgpu	binding	chunks	group 1 binding 1: array<TerrainChunk>
+bloxd_wasm_webgpu	binding	depth	group 0 binding 0: texture_2d<f32>
+bloxd_wasm_webgpu	binding	depth	group 0 binding 0: texture_multisampled_2d<f32>
+bloxd_wasm_webgpu	binding	diffuseSampler	group 1 binding 2: sampler
+bloxd_wasm_webgpu	binding	diffuseSampler	group 2 binding 11: texture_2d<f32>
+bloxd_wasm_webgpu	binding	diffuseSampler	group 2 binding 1: texture_2d<f32>
+bloxd_wasm_webgpu	binding	diffuseSamplerSampler	group 2 binding 2: sampler
+bloxd_wasm_webgpu	binding	diffuseTexture	group 1 binding 3: texture_2d<f32>
+bloxd_wasm_webgpu	binding	earthSkyStarsCube	group 2 binding 3: texture_cube<f32>
+bloxd_wasm_webgpu	binding	earthSkyStarsSampler	group 2 binding 4: sampler
+bloxd_wasm_webgpu	binding	emissiveSampler	group 2 binding 23: texture_2d<f32>
+bloxd_wasm_webgpu	binding	emissiveSamplerSampler	group 2 binding 24: sampler
+bloxd_wasm_webgpu	binding	entityLights	group 1 binding 2: texture_2d<f32>
+bloxd_wasm_webgpu	binding	frame	group 1 binding 0: LiteFrameUniforms
+bloxd_wasm_webgpu	binding	frame	group 2 binding 0: SystemFrame
+bloxd_wasm_webgpu	binding	material	group 2 binding 0: TerrainMaterialUniforms
+bloxd_wasm_webgpu	binding	mesh	group 1 binding 1: Mesh
+bloxd_wasm_webgpu	binding	meshFold	group 2 binding 26: MeshFold
+bloxd_wasm_webgpu	binding	opacitySampler	group 2 binding 3: texture_2d<f32>
+bloxd_wasm_webgpu	binding	opacitySamplerSampler	group 2 binding 4: sampler
+bloxd_wasm_webgpu	binding	particleRecords	group 1 binding 6: texture_2d<f32>
+bloxd_wasm_webgpu	binding	particles	group 1 binding 1: array<Particle>
+bloxd_wasm_webgpu	binding	quadLight	group 1 binding 3: array<u32>
+bloxd_wasm_webgpu	binding	quadLights	group 1 binding 5: texture_2d<u32>
+bloxd_wasm_webgpu	binding	quadRecords	group 1 binding 4: texture_2d<u32>
+bloxd_wasm_webgpu	binding	quads	group 1 binding 2: array<u32>
+bloxd_wasm_webgpu	binding	rampSampler	group 1 binding 4: sampler
+bloxd_wasm_webgpu	binding	rampTexture	group 1 binding 5: texture_2d<f32>
+bloxd_wasm_webgpu	binding	reflectionCubeSampler	group 2 binding 5: texture_cube<f32>
+bloxd_wasm_webgpu	binding	reflectionCubeSamplerSampler	group 2 binding 6: sampler
+bloxd_wasm_webgpu	binding	s	group 0 binding 1: sampler
+bloxd_wasm_webgpu	binding	scene	group 0 binding 0: LiteSceneUniforms
+bloxd_wasm_webgpu	binding	sky	group 0 binding 0: EarthSkyUniforms
+bloxd_wasm_webgpu	binding	sky	group 2 binding 0: EarthSkyUniforms
+bloxd_wasm_webgpu	binding	system	group 1 binding 0: SystemUniforms
+bloxd_wasm_webgpu	binding	systemFrames	group 2 binding 1: SystemFrames
+bloxd_wasm_webgpu	binding	t	group 0 binding 0: texture_2d<f32>
+bloxd_wasm_webgpu	binding	textureAtlas0	group 2 binding 3: texture_2d_array<f32>
+bloxd_wasm_webgpu	binding	textureAtlas0	group 2 binding 7: texture_2d_array<f32>
+bloxd_wasm_webgpu	binding	textureAtlas0Sampler	group 2 binding 8: sampler
+bloxd_wasm_webgpu	binding	textureAtlas1	group 2 binding 4: texture_2d_array<f32>
+bloxd_wasm_webgpu	binding	textureAtlas1	group 2 binding 9: texture_2d_array<f32>
+bloxd_wasm_webgpu	binding	textureAtlas1Sampler	group 2 binding 10: sampler
+bloxd_wasm_webgpu	binding	textureAtlas2	group 2 binding 11: texture_2d_array<f32>
+bloxd_wasm_webgpu	binding	textureAtlas2	group 2 binding 5: texture_2d_array<f32>
+bloxd_wasm_webgpu	binding	textureAtlas2Sampler	group 2 binding 12: sampler
+bloxd_wasm_webgpu	binding	textureAtlas3	group 2 binding 13: texture_2d_array<f32>
+bloxd_wasm_webgpu	binding	textureAtlas3	group 2 binding 6: texture_2d_array<f32>
+bloxd_wasm_webgpu	binding	textureAtlas3Sampler	group 2 binding 14: sampler
+bloxd_wasm_webgpu	binding	textureAtlas4	group 2 binding 15: texture_2d_array<f32>
+bloxd_wasm_webgpu	binding	textureAtlas4	group 2 binding 7: texture_2d_array<f32>
+bloxd_wasm_webgpu	binding	textureAtlas4Sampler	group 2 binding 16: sampler
+bloxd_wasm_webgpu	binding	textureAtlas5	group 2 binding 17: texture_2d_array<f32>
+bloxd_wasm_webgpu	binding	textureAtlas5	group 2 binding 8: texture_2d_array<f32>
+bloxd_wasm_webgpu	binding	textureAtlas5Sampler	group 2 binding 18: sampler
+bloxd_wasm_webgpu	binding	textureAtlas6	group 2 binding 19: texture_2d_array<f32>
+bloxd_wasm_webgpu	binding	textureAtlas6	group 2 binding 9: texture_2d_array<f32>
+bloxd_wasm_webgpu	binding	textureAtlas6Sampler	group 2 binding 20: sampler
+bloxd_wasm_webgpu	binding	textureAtlas7	group 2 binding 10: texture_2d_array<f32>
+bloxd_wasm_webgpu	binding	textureAtlas7	group 2 binding 21: texture_2d_array<f32>
+bloxd_wasm_webgpu	binding	textureAtlas7Sampler	group 2 binding 22: sampler
+bloxd_wasm_webgpu	binding	tint	group 0 binding 0: CameraTint
+bloxd_wasm_webgpu	binding	tint	group 0 binding 0: vec4f
+bloxd_wasm_webgpu	binding	uniforms	group 1 binding 0: TerrainFrameUniforms
+bloxd_wasm_webgpu	binding	uniforms	group 2 binding 0: LineMaterial
+bloxd_wasm_webgpu	binding	uniforms	group 2 binding 0: MeshMaterial
+bloxd_wasm_webgpu	binding	unproject	group 0 binding 1: vec2f
+bloxd_wasm_webgpu	fragment_entry	copyFragment	
+bloxd_wasm_webgpu	fragment_entry	fs	
+bloxd_wasm_webgpu	fragment_entry	fs_atlas1	
+bloxd_wasm_webgpu	fragment_entry	fs_atlas1_cells	
+bloxd_wasm_webgpu	fragment_entry	fs_atlas1_cells_rest	
+bloxd_wasm_webgpu	fragment_entry	fs_atlas1_cells_rest_tex	
+bloxd_wasm_webgpu	fragment_entry	fs_atlas1_cells_tex	
+bloxd_wasm_webgpu	fragment_entry	fs_atlas1_rest	
+bloxd_wasm_webgpu	fragment_entry	fs_atlasn	
+bloxd_wasm_webgpu	fragment_entry	fs_atlasn_cells	
+bloxd_wasm_webgpu	fragment_entry	fs_atlasn_cells_rest	
+bloxd_wasm_webgpu	fragment_entry	fs_atlasn_cells_rest_tex	
+bloxd_wasm_webgpu	fragment_entry	fs_atlasn_cells_tex	
+bloxd_wasm_webgpu	fragment_entry	fs_atlasn_rest	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_00000020042	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_00000020801	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_00000021801	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_00000040000	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_00000040011	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_00000040030	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_00000040042	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_00000040142	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_000000403c2	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_00000040801	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_00000041801	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_00000060000	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_0000006000c	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_00000060042	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_00000060801	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_00000061801	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_000000a0042	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_000000a0801	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_000000a1801	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_000000b0043	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_000000c0042	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_000000c0801	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_000000c1801	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_000000e0042	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_000000e0801	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_000000e1801	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_000280b0073	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_000680b0073	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_00400040011	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_004000b0053	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_0040b000053	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_0040b0b0073	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_0040d000053_l3	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_0040d000053_l7	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_0040d040073_l3	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_0040d040073_l7	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_0040d0b0053_l1	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_0040d0b0073_l1	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_0042b000053	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_0042d040072_l3	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_0044b000053	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_0044b0b0073	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_0044d000053_l3	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_0044d000053_l7	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_0044d040073_l3	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_0044d040073_l7	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_0044d0b0053_l1	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_0044d0b0073_l1	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_0046b000053	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_0046d040072_l3	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_00488020053	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_00488020073	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_004880b0053	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_004880b0073	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_004a80b0052	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_004a80b0072	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_004c8020053	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_004c8020073	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_004c80b0053	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_004c80b0073	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_004e80b0052	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_004e80b0072	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_00788000053	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_00788020073	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_007c8000053	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_007c8020073	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_00800060053	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_00c08040053	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_00c48040053	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_01c08040073	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_01c080b0073	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_01c48040073	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_01c480b0073	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_020001f0043	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_020089f0053	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_020181f0043	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_020189f0043	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_020489f0053	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_020581f0043	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_020589f0043	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_04408040052	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_04448040052	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_084000b0053	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_2000040b000053	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_2000042b000053	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_2000044b000053	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_2000046b000053	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_3000000007f	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_30000020035	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_30000020077	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_300000b0073	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_300000b0077	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_300000b007f	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_3004000007f	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_30040020035	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_30040020077	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_300400b0073	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_300400b0077	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_300400b007f	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_3080000007f	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_30800040077	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_3084000007f	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_30840040077	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_3180000007f	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_3184000007f	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_4000042b000053	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_4000046b000053	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_400040d000053_l3	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_400040d000053_l7	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_400044d000053_l3	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_400044d000053_l7	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_6000042b000053	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_6000046b000053	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_general_atlas	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_general_atlas_rest	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_general_atlasn	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_general_atlasn_rest	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_general_entity	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_general_entity_rest	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_general_lifeform	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_general_lifeform_fold	
+bloxd_wasm_webgpu	fragment_entry	fs_mesh_general_node	
+bloxd_wasm_webgpu	fragment_entry	fs_none	
+bloxd_wasm_webgpu	fragment_entry	fs_none_rest	
+bloxd_wasm_webgpu	fragment_entry	fs_single	
+bloxd_wasm_webgpu	fragment_entry	fs_single_rest	
+bloxd_wasm_webgpu	fragment_entry	mainFragment	
+bloxd_wasm_webgpu	fragment_entry	mainFragment_tex	
+bloxd_wasm_webgpu	fragment_entry	maskFragment	
+bloxd_wasm_webgpu	struct	BloxdFlags	opaque, emissive, vegetation, dirt, sand, rock, slab, stairs, flat, placed, held, dropped, thrown, lifeform, flowing
+bloxd_wasm_webgpu	struct	BloxdLight	colour
+bloxd_wasm_webgpu	struct	BloxdLightIn	litColour, directional, diffuse, emissive, ambient, blockLight, skyLight, ambientLightColour, skyLightColour, heldLight, fogColour, fogAlpha, position, normal, localPosition, flags, textureId, textureRotation, uv, mipLevel
+bloxd_wasm_webgpu	struct	BloxdOpaqueBehind	hit, position, distance
+bloxd_wasm_webgpu	struct	BloxdSky	colour
+bloxd_wasm_webgpu	struct	BloxdSkyIn	position, direction, screenPosition, luminance, turbidity, rayleigh, yCameraOffset, tint, fogColour, fogAlpha, sunOpacity, moonOpacity, starOpacity, skyLightColour, ambientLightColour
+bloxd_wasm_webgpu	struct	BloxdSmCamera	eye, tolerance, right, depthScale, up, depthBias, forward
+bloxd_wasm_webgpu	struct	BloxdSpBoxExit	t, axis, cell
+bloxd_wasm_webgpu	struct	BloxdSpVolumeBox	lo, first, size
+bloxd_wasm_webgpu	struct	BloxdSurface	colour, alpha, emission, enchantColour, overlayColour
+bloxd_wasm_webgpu	struct	BloxdSurface	colour, emission, enchantColour, overlayColour
+bloxd_wasm_webgpu	struct	BloxdSurfaceIn	colour, alpha, enchantTier, enchantColour, enchantSpeed, overlayColour, position, normal, localPosition, flags, textureId, textureRotation, uv, mipLevel
+bloxd_wasm_webgpu	struct	BloxdVertex	position
+bloxd_wasm_webgpu	struct	BloxdVertexIn	position, normal, localPosition, flags
+bloxd_wasm_webgpu	struct	CameraTint	colour, edge, shape, look, up
+bloxd_wasm_webgpu	struct	CellCorners	light, ao, diagonal13
+bloxd_wasm_webgpu	struct	CellInputs	vertexInputs, cellUv, cells
+bloxd_wasm_webgpu	struct	CellPoint	tableWord, lit, points, aoBits, c1Straddles, c2Straddles, diagonalBit, inCell
+bloxd_wasm_webgpu	struct	CellVaryings	clipPosition, vPositionW, vFogDistance, vVisibility, vTerrainLambert, vMainUV1, texAtlasIndex, vCellUv, vCells
+bloxd_wasm_webgpu	struct	EarthSkyInput	view, zenithView, sun, up, turbidity, rayleigh, mieStrength, mieFocus
+bloxd_wasm_webgpu	struct	EarthSkyUniforms	viewFrom, exposureScale, zenithOffset, fogOn, up, ditherOn, sun, turbidity, tint, rayleigh, sunDir, mieStrength, inScatterR, mieFocus, inScatterM, sunE, extinctionBeta, sunsetMix, mieScale, mieBase, mieSlope, sunDiscE, exposure, stars
+bloxd_wasm_webgpu	struct	EarthSkyVarying	position, worldPosition, fogDistance, tint
+bloxd_wasm_webgpu	struct	Internals	yFactor_, textureOutputHeight_
+bloxd_wasm_webgpu	struct	LightingInfo	diffuse
+bloxd_wasm_webgpu	struct	LineMaterial	color, variant
+bloxd_wasm_webgpu	struct	LineVaryings	position, vColor, vFogDistance
+bloxd_wasm_webgpu	struct	LiteFrameUniforms	lights, vFogInfos, vFogColor, outputHeight, animTick, timeMs, lightCount, timeS, uHeldLightColour, uHeldLightPos, uSkyLightColour, uAmbientLightColour, uDirLights, uGlintScale
+bloxd_wasm_webgpu	struct	LiteLight	vLightData, vLightDiffuse, vLightSpecular
+bloxd_wasm_webgpu	struct	LiteSceneUniforms	viewProjection, view, vEyePosition
+bloxd_wasm_webgpu	struct	Mesh	world, visibility, light, features
+bloxd_wasm_webgpu	struct	MeshFold	m
+bloxd_wasm_webgpu	struct	MeshIo_mesh_00000020042	position, vMainUV1, vPositionW, vFogDistance
+bloxd_wasm_webgpu	struct	MeshIo_mesh_00000020801	position, vPositionW, vNormalW, vFogDistance, vPositionUVW
+bloxd_wasm_webgpu	struct	MeshIo_mesh_00000021801	position, vPositionW, vNormalW, vFogDistance, vPositionUVW
+bloxd_wasm_webgpu	struct	MeshIo_mesh_00000040000	position, vPositionW, vFogDistance
+bloxd_wasm_webgpu	struct	MeshIo_mesh_00000040011	position, vPositionW, vNormalW, vFogDistance
+bloxd_wasm_webgpu	struct	MeshIo_mesh_00000040030	position, vPositionW, vFogDistance
+bloxd_wasm_webgpu	struct	MeshIo_mesh_00000040042	position, vMainUV1, vPositionW, vFogDistance
+bloxd_wasm_webgpu	struct	MeshIo_mesh_00000040142	position, vMainUV1, vPositionW, vFogDistance
+bloxd_wasm_webgpu	struct	MeshIo_mesh_000000403c2	position, vDiffuseUV, vOpacityUV, vPositionW, vFogDistance
+bloxd_wasm_webgpu	struct	MeshIo_mesh_00000040801	position, vPositionW, vNormalW, vFogDistance, vPositionUVW
+bloxd_wasm_webgpu	struct	MeshIo_mesh_00000041801	position, vPositionW, vNormalW, vFogDistance, vPositionUVW
+bloxd_wasm_webgpu	struct	MeshIo_mesh_00000060000	position, vPositionW, vFogDistance
+bloxd_wasm_webgpu	struct	MeshIo_mesh_0000006000c	position, vPositionW, vFogDistance, vColor
+bloxd_wasm_webgpu	struct	MeshIo_mesh_00000060042	position, vMainUV1, vPositionW, vFogDistance
+bloxd_wasm_webgpu	struct	MeshIo_mesh_00000060801	position, vPositionW, vNormalW, vFogDistance, vPositionUVW
+bloxd_wasm_webgpu	struct	MeshIo_mesh_00000061801	position, vPositionW, vNormalW, vFogDistance, vPositionUVW
+bloxd_wasm_webgpu	struct	MeshIo_mesh_000000a0042	position, vMainUV1, vPositionW, vFogDistance
+bloxd_wasm_webgpu	struct	MeshIo_mesh_000000a0801	position, vPositionW, vNormalW, vFogDistance, vPositionUVW
+bloxd_wasm_webgpu	struct	MeshIo_mesh_000000a1801	position, vPositionW, vNormalW, vFogDistance, vPositionUVW
+bloxd_wasm_webgpu	struct	MeshIo_mesh_000000b0043	position, vMainUV1, vPositionW, vNormalW, vFogDistance
+bloxd_wasm_webgpu	struct	MeshIo_mesh_000000c0042	position, vMainUV1, vPositionW, vFogDistance
+bloxd_wasm_webgpu	struct	MeshIo_mesh_000000c0801	position, vPositionW, vNormalW, vFogDistance, vPositionUVW
+bloxd_wasm_webgpu	struct	MeshIo_mesh_000000c1801	position, vPositionW, vNormalW, vFogDistance, vPositionUVW
+bloxd_wasm_webgpu	struct	MeshIo_mesh_000000e0042	position, vMainUV1, vPositionW, vFogDistance
+bloxd_wasm_webgpu	struct	MeshIo_mesh_000000e0801	position, vPositionW, vNormalW, vFogDistance, vPositionUVW
+bloxd_wasm_webgpu	struct	MeshIo_mesh_000000e1801	position, vPositionW, vNormalW, vFogDistance, vPositionUVW
+bloxd_wasm_webgpu	struct	MeshIo_mesh_000280b0073	position, vMainUV1, vPositionW, vNormalW, vFogDistance
+bloxd_wasm_webgpu	struct	MeshIo_mesh_000680b0073	position, vMainUV1, vPositionW, vNormalW, vFogDistance
+bloxd_wasm_webgpu	struct	MeshIo_mesh_00400040011	position, vPositionW, vNormalW, vFogDistance, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_004000b0053	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_0040b000053	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOverlayColour, vHueColour, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_0040b0b0073	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOverlayColour, vHueColour, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_0040d000053_l3	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOverlayColour, vAtlasIdx1, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_0040d000053_l7	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOverlayColour, vAtlasIdx1, vAtlasIdx2, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_0040d040073_l3	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOverlayColour, vAtlasIdx1, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_0040d040073_l7	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOverlayColour, vAtlasIdx1, vAtlasIdx2, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_0040d0b0053_l1	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOverlayColour, vAtlasIdx1, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_0040d0b0073_l1	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOverlayColour, vAtlasIdx1, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_0042b000053	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOverlayColour, vHueColour, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_0042d040072_l3	position, vMainUV1, vPositionW, vFogDistance, vOverlayColour, vAtlasIdx1, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_0044b000053	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOverlayColour, vHueColour, vLight, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_0044b0b0073	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOverlayColour, vHueColour, vLight, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_0044d000053_l3	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOverlayColour, vAtlasIdx1, vLight, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_0044d000053_l7	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOverlayColour, vAtlasIdx1, vAtlasIdx2, vLight, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_0044d040073_l3	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOverlayColour, vAtlasIdx1, vLight, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_0044d040073_l7	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOverlayColour, vAtlasIdx1, vAtlasIdx2, vLight, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_0044d0b0053_l1	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOverlayColour, vAtlasIdx1, vLight, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_0044d0b0073_l1	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOverlayColour, vAtlasIdx1, vLight, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_0046b000053	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOverlayColour, vHueColour, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_0046d040072_l3	position, vMainUV1, vPositionW, vFogDistance, vOverlayColour, vAtlasIdx1, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_00488020053	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOpacity, vEnchantHsvAndTick, vEnchantLocalPos
+bloxd_wasm_webgpu	struct	MeshIo_mesh_00488020073	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOpacity, vEnchantHsvAndTick, vEnchantLocalPos
+bloxd_wasm_webgpu	struct	MeshIo_mesh_004880b0053	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOpacity, vEnchantHsvAndTick, vEnchantLocalPos
+bloxd_wasm_webgpu	struct	MeshIo_mesh_004880b0073	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOpacity, vEnchantHsvAndTick, vEnchantLocalPos
+bloxd_wasm_webgpu	struct	MeshIo_mesh_004a80b0052	position, vMainUV1, vPositionW, vFogDistance, vOpacity, vEnchantHsvAndTick, vEnchantLocalPos
+bloxd_wasm_webgpu	struct	MeshIo_mesh_004a80b0072	position, vMainUV1, vPositionW, vFogDistance, vOpacity, vEnchantHsvAndTick, vEnchantLocalPos
+bloxd_wasm_webgpu	struct	MeshIo_mesh_004c8020053	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vLight, vOpacity, vEnchantHsvAndTick, vEnchantLocalPos
+bloxd_wasm_webgpu	struct	MeshIo_mesh_004c8020073	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vLight, vOpacity, vEnchantHsvAndTick, vEnchantLocalPos
+bloxd_wasm_webgpu	struct	MeshIo_mesh_004c80b0053	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vLight, vOpacity, vEnchantHsvAndTick, vEnchantLocalPos
+bloxd_wasm_webgpu	struct	MeshIo_mesh_004c80b0073	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vLight, vOpacity, vEnchantHsvAndTick, vEnchantLocalPos
+bloxd_wasm_webgpu	struct	MeshIo_mesh_004e80b0052	position, vMainUV1, vPositionW, vFogDistance, vOpacity, vEnchantHsvAndTick, vEnchantLocalPos
+bloxd_wasm_webgpu	struct	MeshIo_mesh_004e80b0072	position, vMainUV1, vPositionW, vFogDistance, vOpacity, vEnchantHsvAndTick, vEnchantLocalPos
+bloxd_wasm_webgpu	struct	MeshIo_mesh_00788000053	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOpacity, vTint, vEnchantHsvAndTick, vEnchantLocalPos
+bloxd_wasm_webgpu	struct	MeshIo_mesh_00788020073	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOpacity, vTint, vEnchantHsvAndTick, vEnchantLocalPos
+bloxd_wasm_webgpu	struct	MeshIo_mesh_007c8000053	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vLight, vOpacity, vTint, vEnchantHsvAndTick, vEnchantLocalPos
+bloxd_wasm_webgpu	struct	MeshIo_mesh_007c8020073	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vLight, vOpacity, vTint, vEnchantHsvAndTick, vEnchantLocalPos
+bloxd_wasm_webgpu	struct	MeshIo_mesh_00800060053	position, vMainUV1, vPositionW, vNormalW, vFogDistance, texAtlasIndex
+bloxd_wasm_webgpu	struct	MeshIo_mesh_00c08040053	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOpacity, texAtlasIndex
+bloxd_wasm_webgpu	struct	MeshIo_mesh_00c48040053	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vLight, vOpacity, texAtlasIndex
+bloxd_wasm_webgpu	struct	MeshIo_mesh_01c08040073	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOpacity, texAtlasIndex
+bloxd_wasm_webgpu	struct	MeshIo_mesh_01c080b0073	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOpacity, texAtlasIndex
+bloxd_wasm_webgpu	struct	MeshIo_mesh_01c48040073	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vLight, vOpacity, texAtlasIndex
+bloxd_wasm_webgpu	struct	MeshIo_mesh_01c480b0073	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vLight, vOpacity, texAtlasIndex
+bloxd_wasm_webgpu	struct	MeshIo_mesh_020001f0043	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vVisibility
+bloxd_wasm_webgpu	struct	MeshIo_mesh_020089f0053	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vVisibility
+bloxd_wasm_webgpu	struct	MeshIo_mesh_020181f0043	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vVisibility
+bloxd_wasm_webgpu	struct	MeshIo_mesh_020189f0043	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vVisibility
+bloxd_wasm_webgpu	struct	MeshIo_mesh_020489f0053	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vLight, vVisibility
+bloxd_wasm_webgpu	struct	MeshIo_mesh_020581f0043	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vLight, vVisibility
+bloxd_wasm_webgpu	struct	MeshIo_mesh_020589f0043	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vLight, vVisibility
+bloxd_wasm_webgpu	struct	MeshIo_mesh_04408040052	position, vMainUV1, vPositionW, vFogDistance, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_04448040052	position, vMainUV1, vPositionW, vFogDistance, vLight, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_084000b0053	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_2000040b000053	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOverlayColour, vHueColour, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_2000042b000053	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOverlayColour, vHueColour, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_2000044b000053	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOverlayColour, vHueColour, vLight, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_2000046b000053	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOverlayColour, vHueColour, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_3000000007f	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vColor, vTerrainLambert
+bloxd_wasm_webgpu	struct	MeshIo_mesh_30000020035	position, vPositionW, vNormalW, vFogDistance, vColor, vTerrainLambert
+bloxd_wasm_webgpu	struct	MeshIo_mesh_30000020077	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vColor, vTerrainLambert
+bloxd_wasm_webgpu	struct	MeshIo_mesh_300000b0073	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vTerrainLambert
+bloxd_wasm_webgpu	struct	MeshIo_mesh_300000b0077	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vColor, vTerrainLambert
+bloxd_wasm_webgpu	struct	MeshIo_mesh_300000b007f	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vColor, vTerrainLambert
+bloxd_wasm_webgpu	struct	MeshIo_mesh_3004000007f	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vColor, vTerrainLambert, vLightLevels
+bloxd_wasm_webgpu	struct	MeshIo_mesh_30040020035	position, vPositionW, vNormalW, vFogDistance, vColor, vTerrainLambert, vLightLevels
+bloxd_wasm_webgpu	struct	MeshIo_mesh_30040020077	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vColor, vTerrainLambert, vLightLevels
+bloxd_wasm_webgpu	struct	MeshIo_mesh_300400b0073	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vTerrainLambert, vLightLevels
+bloxd_wasm_webgpu	struct	MeshIo_mesh_300400b0077	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vColor, vTerrainLambert, vLightLevels
+bloxd_wasm_webgpu	struct	MeshIo_mesh_300400b007f	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vColor, vTerrainLambert, vLightLevels
+bloxd_wasm_webgpu	struct	MeshIo_mesh_3080000007f	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vColor, texAtlasIndex, vTerrainLambert
+bloxd_wasm_webgpu	struct	MeshIo_mesh_30800040077	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vColor, texAtlasIndex, vTerrainLambert
+bloxd_wasm_webgpu	struct	MeshIo_mesh_3084000007f	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vColor, texAtlasIndex, vTerrainLambert, vLightLevels
+bloxd_wasm_webgpu	struct	MeshIo_mesh_30840040077	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vColor, texAtlasIndex, vTerrainLambert, vLightLevels
+bloxd_wasm_webgpu	struct	MeshIo_mesh_3180000007f	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vColor, texAtlasIndex, vTerrainLambert
+bloxd_wasm_webgpu	struct	MeshIo_mesh_3184000007f	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vColor, texAtlasIndex, vTerrainLambert, vLightLevels
+bloxd_wasm_webgpu	struct	MeshIo_mesh_4000042b000053	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOverlayColour, vHueColour, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_4000046b000053	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOverlayColour, vHueColour, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_400040d000053_l3	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOverlayColour, vAtlasIdx1, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_400040d000053_l7	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOverlayColour, vAtlasIdx1, vAtlasIdx2, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_400044d000053_l3	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOverlayColour, vAtlasIdx1, vLight, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_400044d000053_l7	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOverlayColour, vAtlasIdx1, vAtlasIdx2, vLight, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_6000042b000053	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOverlayColour, vHueColour, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_6000046b000053	position, vMainUV1, vPositionW, vNormalW, vFogDistance, vOverlayColour, vHueColour, vOpacity
+bloxd_wasm_webgpu	struct	MeshIo_mesh_general_atlas	position, vColor, vLightLevels, p2, p3, p4, vPositionUVW, vLight, vMainUV1, p8, p9
+bloxd_wasm_webgpu	struct	MeshIo_mesh_general_atlasn	position, vColor, vLightLevels, p2, p3, p4, vLight, vMainUV1
+bloxd_wasm_webgpu	struct	MeshIo_mesh_general_entity	position, vColor, vEnchantHsvAndTick, p2, vNormalW, vFogDistance, vPositionUVW, vLight, vTint, vEnchantLocalPos, p9, p10, vEmissiveUV
+bloxd_wasm_webgpu	struct	MeshIo_mesh_general_lifeform	position, vColor, vOverlayColour, vHueColour, vAtlasIdx1, vAtlasIdx2, p5, vNormalW, vFogDistance, vPositionUVW, vLight, p10, p11, vEmissiveUV
+bloxd_wasm_webgpu	struct	MeshIo_mesh_general_lifeform_fold	position, vColor, vOverlayColour, vHueColour, vAtlasIdx1, vAtlasIdx2, p5, vNormalW, vFogDistance, vPositionUVW, vLight, p10, p11, vEmissiveUV
+bloxd_wasm_webgpu	struct	MeshIo_mesh_general_node	position, vEnchantHsvAndTick, p1, vNormalW, vFogDistance, vPositionUVW, vLight, vTint, vEnchantLocalPos, p8, p9
+bloxd_wasm_webgpu	struct	MeshMaterial	vDiffuseColor, vDiffuseInfos, alphaCutOff, vEmissiveColor, vAmbientColor, vSpecularColor, diffuseMatrix, vReflectionInfos, vEmissiveInfos, reflectionMatrix, vOpacityInfos, uvOffset, opacityMatrix, variant, capeTop, atlas, uEntityLightLevels, uLifeformAtlasSize, bloxdTextLodBias, uArmourAtlasTexNum, uAnimStatesNum, uTicksPerAnimState, uvScroll, skele, emissiveMatrix, uStripFrames, uStripRows, uStripColumns, uStripTicksPerFrame, uOutlineDepth
+bloxd_wasm_webgpu	struct	MeshTexels	diffuse, opacity, reflection, emissive, faceNormal, stripGlow
+bloxd_wasm_webgpu	struct	MeshVaryings	position, vMainUV1, vMainUV2, vDiffuseUV, vOpacityUV, vEmissiveUV, vPositionW, vNormalW, vFogDistance, vColor, vPositionUVW, vOverlayColour, vHueColour, vAtlasIdx1, vAtlasIdx2, vLight, vOpacity, vTint, vEnchantHsvAndTick, vEnchantLocalPos, texAtlasIndex, vTerrainLambert, vLightLevels, vVisibility
+bloxd_wasm_webgpu	struct	MeshVertex	position, normal, uv, uv2, color, world, instanceColor, aOverlayColour, aHueColour, aAtlasIdx1, aAtlasIdx2, aOpacity, aLightSlot, aPackedLightLevels, aArmourTint, aEnchantmentColour, aEnchantmentSpeed, aPosition, aOffset, aRotation, texAtlasIndices, aAtlasIdxFaces012, aAtlasIdxFaces345, aFoldNode, aObjectLight
+bloxd_wasm_webgpu	struct	Particle	spawn, velocity, size, seed, colour
+bloxd_wasm_webgpu	struct	ParticleTexels	a, b, c, d
+bloxd_wasm_webgpu	struct	S	w, p
+bloxd_wasm_webgpu	struct	SystemFrame	offset, now, start, count
+bloxd_wasm_webgpu	struct	SystemFrames	offsetNow, startCount
+bloxd_wasm_webgpu	struct	SystemUniforms	gravity, colorCount, colorDead, velocityCount, remapCount, ramp, frameSlot, colorPositions, color1, color2, velocity, remap, wrapBox, wrapMin, wrapMax, ambientMotion, ambientLife, fogInfos, fogColour
+bloxd_wasm_webgpu	struct	TerrainChunk	translation, visibility, faceEnd, faceCount
+bloxd_wasm_webgpu	struct	TerrainFrameUniforms	uHeldLightColour, uHeldLightPos, uSkyLightColour, uAmbientLightColour, vFogInfos, vFogColor, outputHeight, sceneAmbient, uDirLights, aoLevels, uLavaLights
+bloxd_wasm_webgpu	struct	TerrainMaterialUniforms	vDiffuseColor, ambientAndCutoff, emissiveAndLevel, anim, atlas
+bloxd_wasm_webgpu	struct	V	p, u, w
+bloxd_wasm_webgpu	struct	Varyings	position, vPositionW, vNormalW, vColor, vFogDistance, vVisibility, vTerrainLambert, vMainUV1, texAtlasIndex, vLightLevels, vBlockFlags, vPackTexture
+bloxd_wasm_webgpu	struct	Vertex28	position, normal, color, blockFlagWords
+bloxd_wasm_webgpu	struct	VertexInputs	chunkSlot, position, normal, color, uv, texAtlasIndices, aPackedLightLevels, blockFlagWords, unshaded, connect
+bloxd_wasm_webgpu	struct	VertexOutput	position, colour, dither
+bloxd_wasm_webgpu	struct	VertexOutput	position, uv, colour, remap, fog
+bloxd_wasm_webgpu	struct	bloxdSpScatterEarthSkyInput	view, zenithView, sun, up, turbidity, rayleigh, mieStrength, mieFocus
+bloxd_wasm_webgpu	struct	pack_Lighting	day, block, world
+bloxd_wasm_webgpu	vertex_entry	copyVertex	
+bloxd_wasm_webgpu	vertex_entry	mainVertex	
+bloxd_wasm_webgpu	vertex_entry	mainVertex_inst	
+bloxd_wasm_webgpu	vertex_entry	mainVertex_tex	
+bloxd_wasm_webgpu	vertex_entry	maskVertex	
+bloxd_wasm_webgpu	vertex_entry	vs	
+bloxd_wasm_webgpu	vertex_entry	vs_batch	
+bloxd_wasm_webgpu	vertex_entry	vs_batch_instancecolour	
+bloxd_wasm_webgpu	vertex_entry	vs_colour	
+bloxd_wasm_webgpu	vertex_entry	vs_colour_batch	
+bloxd_wasm_webgpu	vertex_entry	vs_colour_batch_instancecolour	
+bloxd_wasm_webgpu	vertex_entry	vs_colour_thin	
+bloxd_wasm_webgpu	vertex_entry	vs_colour_thin_instancecolour	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_00000020042	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_00000020801	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_00000021801	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_00000040000	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_00000040011	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_00000040030	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_00000040042	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_00000040142	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_000000403c2	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_00000040801	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_00000041801	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_00000060000	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_0000006000c	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_00000060042	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_00000060801	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_00000061801	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_000000a0042	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_000000a0801	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_000000a1801	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_000000b0043	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_000000c0042	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_000000c0801	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_000000c1801	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_000000e0042	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_000000e0801	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_000000e1801	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_000280b0073	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_000680b0073	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_00400040011	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_004000b0053	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_0040b000053	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_0040b0b0073	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_0040d000053_l3	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_0040d000053_l7	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_0040d040073_l3	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_0040d040073_l7	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_0040d0b0053_l1	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_0040d0b0073_l1	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_0042b000053	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_0042d040072_l3	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_0044b000053	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_0044b0b0073	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_0044d000053_l3	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_0044d000053_l7	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_0044d040073_l3	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_0044d040073_l7	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_0044d0b0053_l1	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_0044d0b0073_l1	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_0046b000053	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_0046d040072_l3	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_00488020053	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_00488020073	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_004880b0053	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_004880b0073	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_004a80b0052	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_004a80b0072	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_004c8020053	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_004c8020073	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_004c80b0053	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_004c80b0073	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_004e80b0052	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_004e80b0072	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_00788000053	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_00788020073	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_007c8000053	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_007c8020073	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_00800060053	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_00c08040053	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_00c48040053	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_01c08040073	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_01c080b0073	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_01c48040073	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_01c480b0073	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_020001f0043	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_020089f0053	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_020181f0043	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_020189f0043	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_020489f0053	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_020581f0043	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_020589f0043	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_04408040052	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_04448040052	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_084000b0053	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_2000040b000053	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_2000042b000053	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_2000044b000053	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_2000046b000053	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_3000000007f	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_30000020035	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_30000020077	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_300000b0073	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_300000b0077	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_300000b007f	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_3004000007f	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_30040020035	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_30040020077	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_300400b0073	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_300400b0077	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_300400b007f	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_3080000007f	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_30800040077	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_3084000007f	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_30840040077	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_3180000007f	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_3184000007f	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_4000042b000053	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_4000046b000053	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_400040d000053_l3	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_400040d000053_l7	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_400044d000053_l3	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_400044d000053_l7	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_6000042b000053	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_6000046b000053	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_general_atlas	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_general_atlasn	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_general_entity	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_general_lifeform	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_general_lifeform_fold	
+bloxd_wasm_webgpu	vertex_entry	vs_mesh_general_node	
+bloxd_wasm_webgpu	vertex_entry	vs_packed	
+bloxd_wasm_webgpu	vertex_entry	vs_packed_anim	
+bloxd_wasm_webgpu	vertex_entry	vs_packed_anim_cells	
+bloxd_wasm_webgpu	vertex_entry	vs_packed_anim_cells_tex	
+bloxd_wasm_webgpu	vertex_entry	vs_packed_anim_tex	
+bloxd_wasm_webgpu	vertex_entry	vs_packed_cells	
+bloxd_wasm_webgpu	vertex_entry	vs_packed_cells_tex	
+bloxd_wasm_webgpu	vertex_entry	vs_packed_tex	
+bloxd_wasm_webgpu	vertex_entry	vs_plain	
+bloxd_wasm_webgpu	vertex_entry	vs_thin	
+bloxd_wasm_webgpu	vertex_entry	vs_thin_instancecolour	
+bloxd_wasm_webgpu	vertex_entry	vs_unpacked	
+bloxd_wasm_webgpu	vertex_entry	vs_unpacked_lit	
+bloxd_wasm_webgpu	vertex_entry	vs_unpacked_lit_tex	
+bloxd_wasm_webgpu	vertex_entry	vs_unpacked_tex	
