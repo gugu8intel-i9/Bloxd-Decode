@@ -94,14 +94,18 @@ Compares the version decoded first (client version 891, main file `ad8fa6df`) wi
 - **[Confirmed]** Selling in your own game: payouts are due to start in January. The membership lock dropped from 30 days to **7**.
 - **[Confirmed]** Shop items can show the SuperGem or MemberCore icon, once you're allowed to sell.
 
-### 6. Around the game
+### 6. The game-mode toolbox (`wasmClientGame`)
+- **[Confirmed]** 30% bigger, but mostly from code **moved in**: vehicle settings, sound limits and slow-down checks.
+- **[Confirmed]** Really new: clicking between players while spectating moves the camera at once, before the server answers. Sky pictures also load through a queue.
+
+### 7. Around the game
 - **[Confirmed]** New text and screens for match history, saved matches, Play of the Game, SuperGem subscriptions, gift cards and creator earnings.
 - **[Confirmed]** The newest update notes: gift cards and the Infection Mall map (16 December), Snowball Forts (11 December), nine new characters (4 December) and achievements (2 December).
-- **[Confirmed]** The same 25 game-mode files exist. The Plots one grew 16%.
+- **[Confirmed]** The same 26 game-mode files exist. The Plots one grew 16%.
 - **[Confirmed]** The site is now 706 script files, 41 MB in total.
 
 ### How far this goes
-I compared every file by name, size and text, then read the parts that changed most. I didn't redo the full line-by-line decode, or join a live game on this version. The other sections describe version 891 unless they say otherwise.
+I compared every file by name, size and text, then read the parts that changed most. I then decoded the changes in `wasmClientGame` separately (see its section). I didn't redo the other files line by line, or join a live game on this version. The other sections describe version 891 unless they say otherwise.
 
 ---
 
@@ -1292,7 +1296,8 @@ wasmPlay  ──joinRoom()──►  wasmClientJoin
 <!-- from bloxd-wasmClientGame.md -->
 ## bloxd `wasmClientGame` chunk, decoded
 
-File: `static/js/a7xjci.wasmClientGame.4d604113.chunk.js` (274 KB, 23 code modules, 63 classes, about 460 methods)
+File: `static/js/72s1ex.wasmClientGame.f41b85c3.chunk.js`, live on 23 December 2026 (365 KB, 20 code modules, 81 classes, 870 methods).
+The version decoded first (891) was 281 KB with 66 classes and 767 methods, counted the same way.
 
 ### Short answer
 `wasmClientGame` is the **bridge between the game-mode code and the WASM core**.
@@ -1356,6 +1361,51 @@ Playback speed, camera modes, keyframes (add/move/delete), marks, the recorder c
 #### Stats
 Frame and render census (`readDrawCensus`), per-frame performance numbers sent to the server's stats endpoint.
 
+### What's new in this version
+**The job is the same.** The file grew 30%, but most of that is code **moved in** from other files. The main entry points are all the same.
+
+#### Really new
+| Part | What it does |
+|---|---|
+| **Instant spectator switching** | When you click to the next or previous player, the camera moves **straight away** instead of waiting for the server. Each click gets a number. When the server's answer catches up, the server's choice wins. A guess with no answer is dropped after 1.5 seconds |
+| **Sky image queue** | Sky pictures are unpacked one at a time. A newer request for the same picture replaces the older one, and a stuck one is given up on so it can't block the rest |
+| **See-through level** | Game modes can set how see-through an attached item is (`setOpacity`), and read the level the server gave a player (`getServerOpacity`). The cosmetics code uses this so a pet can fade with its owner |
+| **Recorder loads early** | The replay recorder can load before you first need it, so the first clip opens faster. It's behind a switch |
+| **Work done in spare moments** | Building and sending the stats report is cut into small steps that run when the browser is idle. If it has waited half a second, it runs anyway |
+| **Terrain worker stats** | Reports how busy the terrain builders are, tasks per minute, and how many results were kept or replaced |
+
+#### Moved in from other files
+| Part | What it does |
+|---|---|
+| **Vehicle settings** | How every vehicle handles (below) |
+| **Sound limiter** | At most **24** of these sounds at once, and **6** of one kind. When full, the quietest and most finished one is stopped |
+| **Sound muffling** | Two effects: `underground` (dull with echo) and `cabin` (dull, no echo, for inside a vehicle) |
+| **Slow-down detective** | Works out why frames are slow: the page is too busy, the graphics card is behind, or the browser is limiting it |
+| **Screen speed check** | Works out your screen's refresh rate from the timing between frames |
+| **Two-part blocks** | Which pieces make up doors, beds, tall grass, vending machines, solar panels and similar |
+
+### Vehicle settings
+These sit in the file as a plain table. The numbers I checked match the old version. I didn't find this file using the table to drive anything itself, so it probably came along with other shared code.
+
+| Vehicle | Speed setting | Notes |
+|---|---|---|
+| Boat | 40 on water | Very slow on land (0.25) |
+| Speedboat | 60 on water | Skips across water above speed 11 |
+| Kart | 12 | Sharpest turning, bounces off walls |
+| Car | 11 | 40% slower on dirt, grass, sand and snow |
+| Off Roader | 10 | Bounces, and shakes the camera on hard landings |
+| Armored Car | 9 | Heavy, slow turning |
+| Hovercraft | 9 | Works on land and water |
+| Mining drills | 4 to 7 | Iron 4, Gold 5, Diamond 6, Moonstone 7 |
+| Glider | top speed 13, 17, 21 or 25 | Wood, Iron, Gold, Diamond |
+| Balloon | — | Floats for 16 seconds, then falls slowly |
+| Riding a mob | 2.25 | |
+
+The settings aren't all measured the same way, so only compare similar vehicles.
+
+### Game modes it can load
+26: Bedwars, Bridge Battle, Build a Factory 2, Car Dash, Classic, Classic SMP 2, Clutch, Containment Breach, Cooking, Defusal, Frontline, Goal Rush, Greenville, Hide and Seek, Lucky Bedwars, Murder Mystery, 99 Nights, One Block, Plots, PvP Civ, Secret Santa, Shooting, Sky Islands, Skyblock, Snowball Forts and Tsunami.
+
 ### How it fits
 ```
 clientGame-<mode>.js  ──uses──►  wasmClientGame (toolbox)  ──►  WASM core
@@ -1366,6 +1416,7 @@ wasmPlay (hub) loads both and connects them to the server.
 
 ### Takeaways
 - Game modes are **JS on top of a Rust core**. The core does physics, world and drawing. Modes add rules and UI through this toolbox.
+- Spectating is the one new place where the browser **guesses first** and the server corrects it.
 - The server stays in charge. Abilities like fly, free-cam, zoom and bunny-hop are **granted by the server**, and the client only follows.
 
 ---
