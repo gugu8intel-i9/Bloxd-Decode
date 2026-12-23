@@ -6,7 +6,8 @@
     "blocks": "72s1ex.100.",
     "worldgenWorker": "72s1ex.worldgenWorker.",
     "apiTypes": "72s1ex.117.",
-    "items": "72s1ex.99."
+    "items": "72s1ex.99.",
+    "factory": "72s1ex.clientGame-buildAFactory2-buildAFactory2Client."
   },
   "modules": {
     "blockRegistry": 9539,
@@ -22,5 +23,20 @@
     "guns": "d"
   },
   "runtimeId": 54,
-  "maxBlockId": 11222
+  "maxBlockId": 11222,
+  "factory": {
+    "firstMachine": "Burner Drill",
+    "exports": [
+      "wL",
+      "mL"
+    ],
+    "imports": {
+      "xI": {
+        "Fc": []
+      },
+      "aL": {
+        "h": {}
+      }
+    }
+  }
 }

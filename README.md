@@ -11,6 +11,7 @@ Start with the [full decode](BLOXD-FULL-DECODE.md). Its labels say how sure each
 | [block-properties.tsv](data/block-properties.tsv) | Break time, tool, drops, sounds and more for each block |
 | [items.tsv](data/items.tsv) | 1,572 items: tools, armour, food, guns |
 | [guns.tsv](data/guns.tsv) | Fire rate, damage, recoil and accuracy for 18 guns |
+| [factory-machines.tsv](data/factory-machines.tsv), [factory-recipes.tsv](data/factory-recipes.tsv) | Factory machines and their recipes (18 of 22 machines) |
 | [script-api.md](data/script-api.md) | World Code scripting signatures |
 | [functions/](data/functions) | One row for every WASM function |
 | [imports.tsv](data/imports.tsv), [exports.tsv](data/exports.tsv) | What the scrambled WASM names are used for |
@@ -29,6 +30,7 @@ python3 tools/fetch.py
 node tools/extract.js
 python3 tools/extract_static.py
 node tools/glue.js
+node tools/factory.js
 python3 tools/funcmap.py
 python3 tools/shaders.py
 python3 tools/vtables.py
