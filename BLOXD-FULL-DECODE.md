@@ -276,6 +276,27 @@ Some worlds use their own set instead. One has dustFlats, scorchedMesa, shattere
 
 Each patch is flat (one block high).
 
+#### Ore block IDs
+**[Confirmed]** Read from the game's own block list, version live on 23 December 2026.
+
+| Ore | ID | Pure variant |
+|---|---|---|
+| Coal | 40 | 7650 |
+| Iron | 41 | 7651 |
+| Gold | 42 | 7652 |
+| Lapis Lazuli | 43 | none |
+| Emerald | 44 | none |
+| Diamond | 45 | 7653 |
+| Moonstone | 465 | 7654 |
+| Lunite | 3218 | none |
+| Copper | 7869 | 8067 |
+| Voltite | 7902 | 8068 |
+| Comet | 8022 | none (Isotope Comet is 8252) |
+| Uranium | 8110 | 8545 |
+
+- Pure ores give **9 times** the drops and take **9 times** as long to mine. Checked for all of them except uranium.
+- Only coal, iron, gold, diamond and moonstone are in the default ore list above.
+
 #### Caves and buildings
 - Cave kinds: pits, ravines and round caverns. Lava is the default filler at the bottom.
 - Cave decoration: Crystals (more common deeper down) and Glowing Mushrooms.
