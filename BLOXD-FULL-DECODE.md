@@ -1,35 +1,307 @@
 # bloxd.io: full decode
 
-Everything decoded from bloxd.io's client, in one file. Taken from the live site in December 2026 (client version 891).
+What I could work out about bloxd.io from the files its site sends to the browser, in one file. Taken from the live site in December 2026 (client version 891).
 
 ## Summary
-- bloxd now runs on its own **Rust engine compiled to WebAssembly**. The old **Babylon.js + Noa** engine is still shipped, but only as a backup.
-- There are **3 builds of the game core**: WebGL 2 (default), WebGPU ("lite"), WebGL 1 (old devices). Each player loads one.
-- **JavaScript runs the page**: menus (React), the server connection (WebSocket, Colyseus-style matchmaking), input, sound, workers. **The WASM core runs the game**: world, physics, drawing, game messages.
-- JS and the core pass data through **shared ring buffers**: net, input, cmd and worker.
-- Heavy jobs run in **worker threads**: meshing, world gen, model unpacking, zstd unzipping.
-- **Small WASM helpers:** animations, Draco 3D models, replay recorder and player, plus the old engine's base library.
-- **Server in charge:** abilities like fly, zoom and bunny-hop are granted by the server.
-- **Not included:** exact memory addresses or byte layouts of player/entity data.
+- bloxd runs on its own **Rust engine compiled to WebAssembly**. The old **Babylon.js + Noa** engine is still shipped, but games no longer use it.
+- There are **3 builds of the game core**: WebGPU, WebGL 2 and WebGL 1. The page tries WebGPU first, unless something rules it out.
+- **JavaScript runs the page**: menus, the server connection, input, sound, workers. **The core runs the game**: world, movement, drawing, messages.
+- JavaScript passes data to the core through four **shared queues**: net, input, cmd and worker.
+- The world is **32 × 32 × 32 chunks** of block numbers, stored as compressed runs.
+- The browser can **generate terrain itself** from the map's settings.
+- Custom worlds have a full **scripting system**, and shader packs have their own.
+
+## Corrections in this version
+Earlier versions got these wrong:
+- Translations are **not** the biggest part of the site. None ship in these files.
+- The 3 compute shaders make **shadows and clouds**. They don't hide unseen blocks.
+- The ten small game-mode files are **not empty**.
+- Chunk 313 is **world generation**, not a code sandbox. Chunk 178 is **textures and models**, not the block list.
+- Chunks are **32 blocks** wide, not 64.
+- The "babylon" setting starts the **WebGL 2 core**, not the old engine.
+- The memory zones and part of the message section are now marked as **guesses**.
 
 ## Contents
-1. Overview of all 723 chunks and 9 WASM files
-2. Main core: what its 305 imports do
-3. WebGPU build
-4. Workers module
-5. Networking overview
-6. wasmPlay (the hub)
-7. wasmClientJoin (joining rooms)
-8. wasmClientGame (game-mode toolbox)
-9. wasmClientLoad + the remaining WASM modules
-10. Core message format
-11. Memory layout
-12. Old Babylon/Noa backend
-13. Renderer capture (one real frame)
-14. Network capture (61 seconds of traffic)
+1. World, rules and systems (start here)
+2. bloxd.io: everything, decoded
+3. bloxd.io main WASM — what its 305 imports actually call
+4. bloxd `bloxd-wasm-webgpu` chunk, decoded
+5. bloxd workers WASM: what it calls
+6. bloxd networking: how it works
+7. bloxd `wasmPlay` chunk, decoded
+8. bloxd `wasmClientJoin` chunk, decoded
+9. bloxd `wasmClientGame` chunk, decoded
+10. The rest of the WASM pieces
+11. bloxd WASM core: what the message bytes look like
+12. How bloxd's game memory is organised
+13. bloxd `babylon-backend` chunk, decoded
+14. bloxd renderer capture, decoded
+15. bloxd network capture, decoded
+
+Not included: exact memory positions or layouts of players and entities, and a byte map of each message.
 
 ---
 
+<!-- from bloxd-world-and-systems.md -->
+## bloxd: world, rules and systems
+
+Read from the live site's December 2026 files. Labels used here:
+**[Confirmed]** = read directly in the code or bloxd's own docs. **[Guess]** = my best reading, not proven.
+
+### 1. How the world is stored
+- **[Confirmed]** The world is cut into **chunks of 32 × 32 × 32 blocks**. The world generator refuses any other size ("chunk size N is not the encoder's 32").
+- **[Confirmed]** Each block is one number (its ID), 16 bits. The highest ID in this version is **8,832**. Rotated or altered versions of a block get their own ID, with names like `Crystal|meta|rot2|side`.
+- **[Confirmed]** A raw chunk is 32,768 blocks, or 64 KB. It's squeezed by storing **runs**: "how many in a row", then "which block". Each number takes 7 bits per byte, and the top bit means "more follows". An all-stone chunk shrinks to a few bytes.
+- **[Confirmed]** This is the "voxel-crunch" format. The Rust worker names it in an error ("malformed voxel-crunch runs"), and the older JavaScript code contains the same method.
+- **[Confirmed]** Special blocks (chests with loot and so on) are kept in a separate list beside the chunk.
+- **[Confirmed]** The generator also makes a 32-character **fingerprint** (hash) of each chunk.
+- **[Guess]** The fingerprint lets the server say "you can build this chunk yourself, and it should match this" instead of sending the blocks. The core does have a step named `chunkHash`, but I didn't trace the exchange.
+
+### 2. How terrain is generated
+**[Confirmed]** The page's own world-gen worker can build terrain from the map's settings and seed. All of this section is from that code.
+
+Order of work for each chunk:
+1. Pick the biome for each column.
+2. Work out ground height, water height, how high caves may reach, and lakes.
+3. Place the top block, then up to 4 blocks of soil, then stone.
+4. Add ores, then carve caves, then decorate the caves.
+5. Bedrock at **y = −100**. Sea level is **y = 0**.
+6. Flowers and grass, buildings, trees, then water.
+7. Lily pads, then riverbeds (sand at the edge, clay or chalk patches), then fixed landmarks.
+
+**Height** comes from layers of simplex noise (smooth randomness): big slow hills plus small bumps. For example, one layer adds ±20 blocks over about 250 blocks, another ±5 over 65, another ±1 over 14.
+
+**Stone** is mostly plain: out of 107 parts, Stone 100, Andesite 4, Diorite 2, Granite 1.
+
+#### Biomes and how common they are
+Weights from the default table. They add up to 252, so plains is about a quarter of the picks.
+
+| Biome | Weight | Biome | Weight |
+|---|---|---|---|
+| plains | 62 | cherryForest | 6 |
+| rollingHills | 32 | redDesert | 4 |
+| plumForest | 24 | meadowPlains | 4 |
+| desert | 23 | snowyPlains | 4 |
+| forest | 16 | bluebellForest | 4 |
+| snowyMountains | 16 | frozenBadlandsPlains | 4 |
+| jungleForest | 12 | frozenBadlandsForest | 4 |
+| pineForest | 12 | tallGrassPlains | 2 |
+| oasis | 8 | snowyPineForest | 2 |
+| pearForest | 6 | manyCactusDesert | 1 |
+| autumnForest | 6 | | |
+
+Some worlds use their own set instead. One has dustFlats, scorchedMesa, shatteredHighlands, ruinFields, saltFlats and survivorGrove.
+
+#### Default ores
+| Ore | Height range | Patch radius | How full a patch is |
+|---|---|---|---|
+| Coal | −60 to 40 | 3 | 50% |
+| Iron | −80 to 15 | 2 | 50% |
+| Gold | −100 to −75 | 2 | 40% |
+| Diamond | −100 to −85 | 2 | 28% |
+| Moonstone | −85 only | 2 | 50% |
+
+Each patch is flat (one block high).
+
+#### Caves and buildings
+- Cave kinds: pits, ravines and round caverns. Lava is the default filler at the bottom.
+- Cave decoration: Crystals (more common deeper down) and Glowing Mushrooms.
+- Buildings include large jungle, maple, palm, pine and spectral trees, jungle rocks, and Draugr and Magma dungeons with loot chests.
+- Surface buildings sit at least 25, 50 or 100 blocks apart, depending on the biome's setting.
+
+### 3. From blocks to picture
+**[Confirmed]** steps, except where marked:
+1. Server bytes arrive on the WebSocket. JavaScript copies them into a shared queue and the core reads them.
+2. The core times these jobs by name: `netRead`, `movementTick`, `blockEdits`, `chunkIngest`, `chunkHash`, `meshLight`, `lightCompute`, `netSend`, `coreFrame`. **[Guess]** They run in roughly that order.
+3. Changed chunks go to the **meshing workers**. A worker copies the bytes in, builds the faces and light, and sends the result back.
+4. Neighbouring faces that look the same are merged into one big rectangle, stored in 12 bytes.
+5. The graphics card draws one square thousands of times, and each copy reads its own 12-byte record.
+6. The game can slip an **extra frame** between two normal ones on some devices (the code mentions iOS), and turns that off if it runs badly.
+
+If a worker runs out of memory or crashes, it reports `lost` with a reason.
+
+### 4. Which renderer you get
+**[Confirmed]** from the picking code:
+1. A forced choice wins: page address, then saved key, then an old saved setting.
+2. Your WebGPU setting is next, then whether your shader pack needs WebGPU.
+3. Otherwise bloxd **tries WebGPU**, unless something rules it out.
+4. If WebGPU is ruled out: WebGL 2, then WebGL 1.
+
+| Setting value | What it means now |
+|---|---|
+| `lite` | WebGPU core |
+| `webgl2` | WebGL 2 core |
+| `babylon` | **WebGL 2 core** (the old name is kept, but it no longer starts the old engine) |
+
+Reasons WebGPU gets ruled out: no WebGPU, software-only graphics, Firefox 148, old Chromium on Windows, some Intel and AMD graphics, a recent graphics crash, too few memory slots, or being in a test group that is held back.
+
+**The old engine:** game play only ever picks one of the three Rust cores. One shared chunk (226) can still load the old Babylon code. I didn't find what triggers it.
+
+### 5. Shader packs
+**[Confirmed]** Players can write shader packs in WGSL (the WebGPU shader language). Settings sit in `pack.json`, currently at `apiVersion` 5.
+
+| You can change | Function names |
+|---|---|
+| Terrain | `bloxdTerrainVertex`, `bloxdTerrainSurface`, `bloxdTerrainLight` |
+| Water and lava | `bloxdLiquidSurface`, `bloxdLiquidLight` |
+| Players, mobs, items | `bloxdModelVertex`, `bloxdModelSurface`, `bloxdModelLight` |
+| Sky and clouds | `bloxdSkyLight`, `bloxdCloudTexture` |
+
+- Helpers cover time, sun direction, shadows, fog, noise and reading textures.
+- Built-in presets are Low, High and Ultra. Example packs include Clouds, Crack, Dissolve and Invert.
+- The three **compute shaders** serve this system:
+  1. Fill a 3D block of **sun shadow** around you.
+  2. Bake the **cloud** cells into a texture.
+  3. Work out how far each cloud cell is from an edge, so clouds draw faster.
+
+### 6. What the server and client say to each other
+Kinds of messages only. No byte layouts.
+
+- **[Confirmed]** Joining: ask for a seat over HTTPS, then open a WebSocket.
+- **[Confirmed]** In the traffic capture, the server sent state updates about every **50 ms** and the client sent about every **33 ms**.
+- **[Confirmed]** The server can change about 130 per-player options at any time, such as speed, jump, health, fog and camera.
+- **[Confirmed]** Each game mode also has its own named messages:
+
+| Mode | Example messages |
+|---|---|
+| Skyblock | WorkbenchOpened, QuestTrack, QuestDialogue, MapTravel, ForgeSword, DungeonEnter, DailyRewardDone |
+| Greenville | TutorialAction, OreSell, LumberAction, FarmAction, GaragePick, DemolitionPick |
+| Secret Santa | View, Give, LongIntro, FlyoverReady |
+| Plots | Entered, GuideSkip |
+| Goal Rush | ballState, frozen, pitchInfo |
+| Tsunami | startCountdown, stopCountdown, startIncomeTicking, stopIncomeTicking |
+
+**The "traffic code" [Confirmed]:** a short-lived pass from bloxd's main server, needed to join. The page earns it with a Cloudflare Turnstile check, or an app check on mobile, then caches it.
+
+### 7. Web services behind the game
+**[Confirmed]** About 135 addresses appear in the code, in two main groups:
+
+| Group | What it handles |
+|---|---|
+| `/index/…` | Sign-in (Google, Apple, Microsoft, CrazyGames, Game Center, Play Games), names, gift cards, account deletion, replays, creator statistics |
+| `/social/…` | Friends, parties, invites, achievements, season pass, inventory and gifts, shader packs, creator sales, game boosts, reports, outfits, moderation |
+
+### 8. What each small game mode file does
+**[Confirmed]** Most rules run on the server. These files only add small things on your side.
+
+| Mode | What its file does |
+|---|---|
+| Bedwars | Opens Upgrades and Items shops, sets the wallet and board title |
+| Bridge Battle | Opens Permanent Upgrades, Items and Prestige shops |
+| Clutch | Quartermaster opens the Armoury |
+| Cooking | Opens the shop at two fixed blocks |
+| Defusal | Clicking any shop model opens the shop |
+| 99 Nights | Clicking a Workbench opens crafting |
+| PvP Civ | Weaponmaster opens the weapon shop |
+| Sky Islands | Opens Perks and Returning Player Bonus shops |
+| Hide and Seek, Murder Mystery | Turn off cosmetic pets (guess: they would give you away) |
+| Goal Rush | Crowd noise gets louder as the ball nears a goal |
+| Tsunami | Countdown and income labels, seven shops, names for giant numbers |
+| Classic | Draws items moving through pipes, and factory machines |
+| SMP 2 | Starter quest cards and daily rewards |
+
+### 9. Making your own worlds: the scripting system
+**[Confirmed]** The site ships its own manual inside chunks 119 and 123. Press **F8** in a custom world to open World Code.
+
+- **At least 227 functions**, such as `setBlock`, `giveItem`, `applyEffect`, `playSound`, `raycastForBlock`, `setChunkAsSchematic` and `promptProductPurchase`.
+- **86 events** you can react to, such as `tick`, `onPlayerJoin`, `onPlayerChangeBlock`, `onPlayerAttack`, `onChunkLoaded` and `doPeriodicSave`.
+- **135 player options**, **19 settings for how one player sees another**, **66 mob settings** and about **35 vehicle settings**.
+- Saved data: per lobby and per player.
+- Guides for teams, map voting, shopkeepers, dialogue, schematics, and selling products or memberships.
+- The editor uses the real TypeScript compiler, plus an AI helper panel for world code.
+
+**How a vehicle setting is decided:** the default, then the vehicle type (car, boat, glider…), then its tier (such as Off Roader), then any value set for that one vehicle. The last one wins.
+
+**Size limit:** bodies stop growing at 25 blocks wide and 90 tall. Beyond that only the picture grows.
+
+### 10. Items
+- **[Confirmed]** 18 guns, each with its own damage, clip size, reload time, spread and kickback: AK-47, M16, MP40, TAR-21, M1911, One Shot Pistol, Double Barrel, AWP, Deagle, Striker-12, VSR, Minigun, SKAR, FMR, Block-19, Mini Izu, GPMG, DMR.
+- **[Confirmed]** 35 vehicle items, from Boat to Monster Truck, including four mining drills.
+- **[Confirmed]** Forged swords are built from a blade, a guard and a handle, in nine materials: Wood, Stone, Iron, Gold, Diamond, Moonstone, Magmasteel, Sanguine and Astral.
+- **[Confirmed]** Small block shapes are built on an 8 × 8 × 8 grid inside one block.
+
+### 11. Recent history
+From the site's own update log:
+
+| Date | Update |
+|---|---|
+| 2026-12-16 | SuperGem gift cards, Infection mall map |
+| 2026-12-11 | Snowball Forts |
+| 2026-12-02 | Achievements |
+| 2026-11-11 | Shader Packs page |
+| 2026-10-22 | Build a Factory 2 |
+| 2026-10-07 | Skyblock |
+| 2026-09-30 | Lucky Bedwars |
+| 2026-09-29 | Stairs |
+| 2026-09-22 | Oasis biome |
+| 2026-06-03 | Day and night |
+
+### 12. How players, mobs and messages work
+This explains the ideas only. It leaves out memory positions, field order and message bytes.
+
+#### What counts as an entity
+**[Confirmed]** Players, mobs, vehicles, dropped items, thrown items and placed models are all **entities**, each with its own ID. Players and mobs together are called **lifeforms**.
+
+| Kind of information | Examples |
+|---|---|
+| Who it is | ID, name, type |
+| Where it is | Position, direction faced, speed |
+| Condition | Health, shield, effects, alive or dead |
+| Looks | Skin, held item, armour, pose, size, see-through level |
+| Links | Vehicle and seat, things following it, a pet's owner |
+
+#### Each player gets their own view
+**[Confirmed]** The server can set how one player sees another: visible or not, name colour, name tag, see-through level, and whether they can be attacked. So the same player can look different to two people.
+
+#### Who decides what
+| Action | Your browser | The server |
+|---|---|---|
+| Moving | **[Guess]** Moves you at once so it feels instant. The core has a file named `prediction.rs` | **[Guess]** Checks or corrects it. I can't see how |
+| Changing a block | Asks | **[Confirmed]** Runs the world's rules, which can refuse, before the block is set |
+| Hitting someone | Sends the attack | **[Confirmed]** World rules can change or cancel the damage |
+| Dropping an item | **[Confirmed]** Can show it early if the game allows that | Decides the real result |
+| Using things | **[Confirmed]** Some actions show early | **[Confirmed]** Can refuse them |
+| Player options | Follows them | **[Confirmed]** Sets them |
+
+#### A block change, start to finish
+1. You click, and your browser asks to change the block.
+2. The server runs "may this player do this?" The world's code can say no.
+3. If allowed, a second step runs just before the block is set. It can cancel the change or stop the drop.
+4. The block changes, and players nearby are told. **[Guess]** for this last step.
+
+#### Timing
+- **[Confirmed]** The server runs its world code **20 times a second**, which matches the updates seen in the traffic capture.
+- **[Confirmed]** Your browser sends about **30 messages a second**.
+- **[Guess]** Your screen draws faster than that, so other players' movement must be smoothed between updates.
+
+#### The main kinds of message
+| Direction | Kind | What it's for |
+|---|---|---|
+| Both | Join | Enter the room and get your session |
+| Server to you | Full state | One complete copy at the start |
+| Server to you | Changes | Only what changed since last time, usually under 50 bytes |
+| Both | Events | One-off things such as chat, sounds and game-mode news. **[Guess]** on the exact contents |
+| You to server | Your updates | Movement and actions. **[Guess]** on the exact contents |
+
+#### How mobs think
+**[Confirmed]** Each mob is always in one state. Settings such as chase distance, attack distance and speed decide when it switches.
+
+| State group | States |
+|---|---|
+| Resting | idle, disabled, watching |
+| Wandering | idleBeforeTurning, turning, idleBeforeWalking, walking |
+| Fighting | chasing, turningBeforeCharging, charging |
+| Escaping | runningAway |
+| Following orders | following, walkingToPosition, runningToPosition |
+
+A charging mob aims at where you **were** when it started, so you can dodge it.
+
+### Not covered
+- Exact memory positions and layouts of players or entities, and a byte map of each message. Section 12 explains the ideas instead. The exact details mainly help cheats.
+- Server code. It never reaches the browser.
+- The scrambled anti-tamper code.
+
+---
 
 <!-- from bloxd-everything.md -->
 ## bloxd.io: everything, decoded
@@ -61,7 +333,7 @@ How it copes without WebGL 2 features:
 ### 2. All WASM files
 | File | Size | Job |
 |---|---|---|
-| `bloxd_wasm_webgl_bg` | 6.6 MB | **Main game core**, WebGL 2 (default) |
+| `bloxd_wasm_webgl_bg` | 6.6 MB | **Main game core**, WebGL 2 |
 | `bloxd_wasm_webgpu_bg` | 6.1 MB | Same core, WebGPU ("lite" setting) |
 | `bloxd_wasm_webgl1_bg` | 5.3 MB | Same core, WebGL 1 (old devices) |
 | `bloxd_wasm_workers_bg` | 0.2 MB | Chunk meshing + world gen, in worker threads |
@@ -102,9 +374,9 @@ Only one of the three core builds loads per player.
 | `wasmZstdDecoder` | 10 KB | Unzips compressed downloads (zstd) |
 | `blockIconWorker`, `figurePictureWorker` | small | Draws inventory icons and player pictures |
 
-#### Game modes (`clientGame-*`, 27)
+#### Game modes (`clientGame-*`, 26 files)
 Each mode has its own client add-on. Biggest: **carDash** (985 KB), **buildAFactory2** (384 KB), **skyblock** (267 KB), **greenville** (180 KB), **plots** (91 KB), **secretSanta** (91 KB), **snowballForts** (55 KB), **containmentBreach** (47 KB), **frontline** (39 KB), **shooting** (34 KB), **oneBlock** (17 KB).
-Ten modes (bedwars, bridgeBattle, clutch, cooking, defusal, hideseek, murderMystery, ninetyNineNights, pvpCiv, skyIslands) are **empty stubs**: they need nothing extra on the client.
+Ten modes (bedwars, bridgeBattle, clutch, cooking, defusal, hideseek, murderMystery, ninetyNineNights, pvpCiv, skyIslands) are **tiny but not empty**. Most just open a shop when you click a character. See `bloxd-world-and-systems.md`.
 
 #### Art and content data
 | Chunk | Size | Job |
@@ -141,22 +413,31 @@ Ten modes (bedwars, bridgeBattle, clutch, cooking, defusal, hideseek, murderMyst
 ---
 
 ### 4. Numbered chunks (622, 28 MB)
+Sorted by what each file contains. The "other" group is a catch-all, so treat the split as approximate.
+
 | Group | Count | Size | What |
 |---|---|---|---|
-| Translations | 79 | 15.9 MB | All UI text in other languages, the biggest part of the whole site |
-| React UI | 63 | 4.8 MB | Menus, popups, shop, friends, settings |
-| Small helpers | 428 | 5.3 MB | Shared bits split out by the bundler |
-| Game-mode rules | 36 | 1.2 MB | Shared rules: items, damage, inventory options |
-| Babylon.js / Noa | 4+ | 2.5 MB | The old engine (chunks 127, 341) |
-| Other | 12 | 0.5 MB | Icons, telemetry, ads, polyfills |
+| React UI | 114 | 8.9 MB | Menus, shop, friends, settings, editor, creator statistics |
+| Other game code and data | 457 | 8.6 MB | World generation, items, rules, shared helpers |
+| TypeScript compiler | 1 | 3.8 MB | For the custom-world code editor |
+| Embedded pictures and 3D models | 2 | 3.1 MB | Mostly chunk 178 |
+| Babylon.js parts | 41 | 2.2 MB | Old engine library |
+| Editor type definitions | 2 | 0.5 MB | Autocomplete for world code |
+| PostHog | 1 | 0.4 MB | Statistics library |
+| Shader sources and docs | 4 | 0.4 MB | Shader pack presets and starter kit |
 
-Notable big ones:
-- **371 (3.8 MB): the TypeScript compiler.** Used by the in-game code editor for custom worlds (`canEditCode`).
-- **367 (0.5 MB): a JavaScript parser** for that same editor.
-- **313 (1.1 MB):** a code sandbox (acorn parser) plus chunk compression (RLE).
-- **178 (3 MB): the block list.** Every block's definition, starting at "Air".
-- **127 (1.3 MB) and 341 (1.1 MB):** the Babylon.js engine and Noa (old renderer).
-- **128 / 153 / 119:** game-mode text and rules ("protect land", "keepInventory", server text messages).
+**No other-language text ships in these files.** An earlier version of this report said translations were the biggest part of the site. That was wrong.
+
+Notable ones:
+- **371 (3.8 MB):** the TypeScript compiler. **369:** its standard type definitions. **367:** the code editor.
+- **178 (3 MB):** about 500 embedded textures and 3D models.
+- **127 (1.3 MB):** the old engine's player physics, animations and materials. **341 (1.1 MB):** Babylon.js core.
+- **313 (1.1 MB):** world generation, plus the chunk compression.
+- **122:** creator statistics studio. **131:** AI helper panel for world code.
+- **119 / 123:** bloxd's own scripting manual and function list.
+- **103 to 108:** items, guns, vehicles, forged swords. **296:** item statistics.
+- **128:** Skyblock quests and shops. **153:** in-game UI. **267:** update log. **333:** lobby management.
+- **173 / 284:** shader pack starter kit and presets. **338:** PostHog.
 
 ---
 
@@ -168,12 +449,12 @@ Home page (React)  ──►  wasmClientLoad (pre-download + GPU test)
 Matchmaking (HTTPS, msgpack)  ──►  wasmClientJoin  ──►  WebSocket
        │                                                │
        ▼                                                ▼
-wasmPlay (hub) ── picks one core: WebGL2 / WebGPU / WebGL1 (or old Babylon)
+wasmPlay (hub) ── picks one core: WebGPU / WebGL2 / WebGL1
        │                    ▲ bytes in/out via shared ring buffer
        ├── workers: meshing, world gen, proc gen, models, zstd
        ├── wasmClientGame: input, camera, stats
        ├── clientGame-<mode>: extra code for the current game mode
-       └── texture packs, models, icons, translations, telemetry
+       └── texture packs, models, icons, telemetry
 ```
 
 ### Limits
@@ -664,7 +945,8 @@ The exports are nearly identical, so the JS treats both builds the same way. Onl
 | **Network** | **0** | none, same as the WebGL build |
 
 ### Things that stand out
-- **Uses compute shaders (3).** WebGL can't do these. They're likely for GPU-side culling: the GPU decides what's visible, then draws it with **indirect draws** (`drawIndexedIndirect`), without asking the CPU.
+- **Uses compute shaders (3).** WebGL can't do these. They fill a 3D block of sun shadow, bake cloud cells, and measure how far each cloud cell is from an edge. All three belong to the shader pack system.
+- **Indirect draws** (`drawIndexedIndirect`): the draw counts are read from GPU memory. Some graphics cards have this turned off.
 - **GPU timing.** It uses timestamp queries (`timestampWrites`, `resolveQuerySet`) to measure how long each pass takes on the GPU.
 - **Texture arrays** (`texture_2d_array`, 38 uses) hold block textures as one stacked texture.
 - **Patched wgpu.** Source paths like `patches/wgpu/src/backend/webgpu.rs` show bloxd keeps its own modified copy of the library.
@@ -675,9 +957,10 @@ The exports are nearly identical, so the JS treats both builds the same way. Onl
 | Setting | What loads |
 |---|---|
 | `lite` | **This WebGPU build** |
-| default / `webgl2` | WebGL build (`bloxd-wasm-webgl`) |
+| `webgl2` | WebGL build (`bloxd-wasm-webgl`) |
+| no setting | Tries WebGPU first, then falls back to WebGL 2 if something rules it out |
 | older devices | `bloxd-wasm-webgl1` |
-| `babylon` | Old Babylon + Noa engine (fallback) |
+| `babylon` | Also the WebGL 2 build now. The old name is kept |
 
 The WGSL shaders and the shader-conversion style in the WebGL build suggest the game was **written for WebGPU first**, with WebGL made by converting it.
 
@@ -823,11 +1106,13 @@ JS and the core share memory. They pass data through four **ring buffers**: queu
 | `rings.cmd` | Commands from the page (open menu, settings changed…) |
 | `rings.worker` | Results from the mesh / world-gen workers |
 
+In the code I read, all four carry data **into** the core.
+
 Each ring is read at set points every frame, which keeps everything in step. There are also labelled message types: `states`, `events`, `commands`, `queries`, `lookups`.
 
 ### 2. Connection
 - Matchmaking: `joinOrCreate` / `reconnect`, with `sessionId` and `reconnectionToken`.
-- An **app check** token is fetched before joining ("could not get a traffic code" if it fails). This is likely where the Cloudflare check fits in.
+- A **traffic code** is fetched before joining. It's a short-lived pass the page earns with the Cloudflare Turnstile check (or an app check on mobile), then caches.
 - States: `connected → resumingConn → resuming → reconnectFreeze → frozen`. On a short drop it freezes the game and tries to resume the same seat.
 - If the tab is hidden (`visibilitychange`, `pagehide`), it reads all waiting network data at once so it doesn't fall behind.
 - Dev override: `?ws=<url>` attaches to a different server.
@@ -840,7 +1125,7 @@ Each ring is read at set points every frame, which keeps everything in step. The
 - Avoids grabbing keys while you type in UI fields (`focusin`/`focusout`).
 
 ### 4. Screen and frame pacing
-- Picks WebGL 2 → WebGL → WebGPU depending on the device, with reasons logged: `no_webgpu_api`, `no_adapter`, `software_adapter`, `win_old_chromium`, `gpu_wasm_arm`…
+- Tries WebGPU, then WebGL 2, then WebGL 1, unless a setting forces one. Reasons are logged: `no_webgpu_api`, `no_adapter`, `software_adapter`, `win_old_chromium`, `gpu_wasm_arm`…
 - Can move drawing to a separate thread with **OffscreenCanvas** (`transferControlToOffscreen`).
 - Measures frame cost and screen refresh rate (`frame_cost`, `raf_rate`, `gpu_paced`), and can pace frames to the GPU.
 - Handles resize, device pixel ratio, fullscreen.
@@ -1114,27 +1399,27 @@ They don't give a byte-by-byte table (which byte means "move", "chat" and so on)
 | `p1/controller/actions.rs` | Turns your key presses into actions to send |
 
 ### How a message is checked
-The decoder's error list is stored as one string:
+These error names are stored together as one string. **Guess:** they belong to the message decoder. They could belong to another one.
 `Truncated · TooLong · Unaligned · Version · BadField · ErrorUnset`
 
-So each message:
+If so, each message:
 - has a **version** check,
 - must not end early (**Truncated**) or run too long (**TooLong**),
 - has data that must sit on proper byte boundaries (**Unaligned**),
 - is made of **fields**, each checked for a valid value (**BadField**).
 
-That is a strict, schema-driven binary format. It is not JSON or msgpack inside the game socket (msgpack is only used for the join step).
+That would make it a strict binary format with a fixed list of fields. msgpack is confirmed only for the join step.
 
-### What the server sends: game settings ("schema23")
-One schema, version 23, lists the per-game settings the server pushes to you. These include:
+### What the server sends: game settings
+The settings list appears in the core next to the text "schema23". I don't know what the 23 means. bloxd's own scripting manual confirms the server sends these to you when they change ("Client Options"). These include:
 `walkingSpeed, runningSpeed, jumpAmount, airJumpCount, flySpeedMultiplier, canClimbWalls, canCrouch, blockReach, playerZoom, fogChunkDistanceOverride, dealingDamageMultiplier, dealingDamageHeadMultiplier, canSeeNametagsThroughWalls, numClosestPlayersVisible, canPickUpItems, useInventory, cameraTint, lighting overrides, canEditCode, canRecordReplays` and more.
 
-These are **set by the server**. The game reads them and the server checks against them. Changing them on your side won't change what the server allows.
+These are **set by the server**. I couldn't see how the server checks them, because its code never reaches the browser.
 
 ### Per-frame work labels
 The core times its main jobs each frame:
 `netRead → movementTick → blockEdits → chunkIngest → chunkHash → meshLight → lightCompute → netSend → coreFrame`
-So each frame: read the server's bytes, move, apply block edits, load chunks, then send your updates.
+**Guess at the order:** read the server's bytes, move, apply block edits, load chunks, then send your updates.
 
 ### How bytes flow (from the JS side, see `bloxd-networking.md`)
 - **In:** WebSocket → shared ring buffer → `netRead` → `schema/decoder.rs`
@@ -1158,6 +1443,8 @@ The whole game (except networking and page UI) runs inside **one block of memory
 - The used parts fall into a few clear zones.
 
 ### The zones (roughly, by MiB)
+**These are guesses**, based on how much text, zero or decimal data sits in each part. None were traced in code.
+
 | Where | What's there | How I can tell |
 |---|---|---|
 | 0 | Almost empty: Rust's stack area | 98% zeros |
@@ -1165,20 +1452,20 @@ The whole game (except networking and page UI) runs inside **one block of memory
 | 3–6 | **Lookup tables and small objects**: settings, registries, slot lists | Mostly zeros, with scattered numbers and short labels |
 | 7 | **3D model and shader data**: car parts ("FrontRightWheel…"), more shaders | Model part names next to shader code |
 | 8–11 | Reserved, unused | 100% zeros |
-| 12–16 | **World and block data**: block ID lists, packed chunk data | Long runs of block numbers (e.g. 12204, 12198…), dense binary with no words |
+| 12–16 | **World and block data**: block ID lists, packed chunk data | Long runs of numbers such as 12204 and 12198, dense binary with no words. Those are above the highest block ID (8,832), so they may not be plain block IDs |
 | 17–19 | Reserved, unused | 100% zeros |
 | 20–31 | **Live 3D data**: positions, mesh and lighting numbers ready for the graphics card | Up to 45% of values are normal decimal numbers (floats) |
 | 32–45 | Spare room for growth | 100% zeros |
 
 ### How the parts work together
 1. **Start-up:** the text and tables in zones 1–7 are unpacked: shaders, block registry, item list, sounds, car models.
-2. **The world arrives:** chunks come in over the network. They're stored as compact block-ID lists (zones 12–16).
-3. **Meshing:** worker threads (the workers WASM) turn chunk blocks into triangles. The results land in the float-heavy zone (20–31).
+2. **The world arrives:** chunks come in over the network. They're stored as compact block lists (possibly zones 12–16).
+3. **Meshing:** worker threads (the workers WASM) turn chunk blocks into triangles. The results probably land in the float-heavy zone (20–31).
 4. **Every frame:** the core reads the network, updates movement, applies block edits, rebuilds changed chunks, then sends draw calls to WebGL (161 of its 305 imports are WebGL).
 5. **Shaders** are kept as text and compiled by the graphics card when the game starts. About 4,000+ lines of shader code are in memory.
 
 ### Things that stand out
-- **Shaders are written in Rust, then converted.** Names like `_e59`, `_e67` in shader code are the style of a shader-conversion tool. The game was likely written for WebGPU, with WebGL as a fallback.
+- **Shaders are converted, not used as written.** Names like `_e59`, `_e67` in shader code are the style of a shader-conversion tool. The shaders are written for WebGPU, then converted for WebGL.
 - **Blocks are numbers.** The world doesn't store "Stone" per block. It stores IDs, and one shared table maps IDs to names and textures.
 - **Memory is reserved ahead.** Big empty ranges are on purpose, for smooth play.
 - **Cars are real 3D models** with separate wheel parts and a "blur" version of each wheel for speed.
@@ -1196,7 +1483,7 @@ File: `static/js/a7xjci.babylon-backend.8a911885.chunk.js` (43 KB)
 
 ### Short answer
 This is **not** the Babylon.js library. It's bloxd's **add-on code for the old Babylon + Noa renderer**: particles, lights, terrain drawing and scene setup.
-The Babylon library and Noa live in other chunks this file loads. It only runs when the renderer setting is "babylon", the old path. The default is the new Rust/WASM renderer.
+The Babylon library and Noa live in other chunks this file loads. Games no longer use it: even the old "babylon" setting now starts the Rust WebGL 2 core. One shared chunk (226) can still load it, and I didn't find what triggers that.
 
 ### What it exports
 | Name | What it does |
@@ -1232,10 +1519,11 @@ The Babylon library and Noa live in other chunks this file loads. It only runs w
 ### How it fits the whole game
 | Renderer setting | What runs |
 |---|---|
-| default / `webgl2` / `lite` (WebGPU) | New Rust/WASM renderer (`bloxd-wasm-webgl`, `-webgl1`, `-webgpu`) |
-| `babylon` | Old path: Babylon.js + Noa + this add-on chunk |
+| `lite` | WebGPU core |
+| `webgl2` or `babylon` | WebGL 2 core |
+| none | WebGPU if allowed, then WebGL 2, then WebGL 1 |
 
-So Babylon and Noa still exist as a **fallback/legacy renderer**. Most players don't load them.
+So Babylon and Noa are **still shipped, but not used to run games**.
 
 ---
 
@@ -1302,7 +1590,7 @@ Width and height mean **greedy meshing**: a wall of 20 identical stone blocks is
 | 11 | Flip the square's diagonal (stops shadow artefacts) |
 | 12+ | Fluid info: water/lava level, flow direction, "connected" textures (glass etc.) |
 
-Chunk positions sit in a separate per-chunk table (`translation`, `visibility`, `faceEnd`, `faceCount`). That's why chunks are 64 blocks on a side: 6 bits per axis.
+Chunk positions sit in a separate per-chunk table (`translation`, `visibility`, `faceEnd`, `faceCount`). World chunks are **32 blocks** on a side. The record has room for 64 (6 bits per axis). An earlier version wrongly said chunks were 64.
 
 So a face is 12 bytes, and the whole visible world here was about 35,000 faces ≈ **420 KB**. That's very compact.
 
@@ -1317,7 +1605,7 @@ So a face is 12 bytes, and the whole visible world here was about 35,000 faces �
 Names like `naga_clip_y`, `_group_2_binding_12_vs` and `_vs2fs_location3` come from **naga**, the shader translator in the Rust `wgpu` library.
 So the shaders are written once in WGSL (WebGPU's language) and **auto-converted to GLSL** for WebGL. This confirms what the WASM strings suggested.
 
-Shader **names are codes for features**: `mesh-400044d000053-l7` = the mesh shader with a set of features switched on (hex flags) and 7 lights. The game builds one program per combination it needs.
+Shader **names are codes for features**: `mesh-400044d000053-l7` = the mesh shader with a set of features switched on (hex flags). The `-l7` ending may mean 7 lights, but that's a guess. The game builds one program per combination it needs.
 
 ### Resources
 - **93 textures** created since load (89 2D, 4 array/3D). The first is a 2048×8 float texture: the terrain data table the shader reads with `texelFetch`.
@@ -1401,5 +1689,3 @@ WSS    game-server-X/<process>/<room>?sessionId ── Colyseus:
         in : JOIN → full STATE → PATCH every 50 ms + DATA events
         out: JOIN → DATA_BYTES every 33 ms (your inputs)
 ```
-
----
