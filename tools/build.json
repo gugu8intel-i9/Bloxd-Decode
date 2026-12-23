@@ -8,7 +8,7 @@
     "apiTypes": "72s1ex.117."
   },
   "modules": { "blockRegistry": 9539, "apiTypes": 7643 },
-  "registryExports": { "idToName": "g", "nameToId": "k" },
+  "registryExports": { "idToName": "g", "nameToId": "k", "metadata": "j" },
   "runtimeId": 54,
   "maxBlockId": 11222
 }

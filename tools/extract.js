@@ -116,7 +116,15 @@ async function runInPage(page) {
 
     await load(typesFile);
     const types = req(build.modules.apiTypes).default;
-    return { blocks, types };
+    const fields = ['ttb', 'harvestType', 'harvestLevel', 'drops', 'model', 'solid', 'stoodOnSpeedMultiplier'];
+    const cell = (value) => (value === undefined ? '' : typeof value === 'string' ? value : JSON.stringify(value));
+    const properties = [['id', 'name', ...fields].join('\t')];
+    for (let id = 1; id <= build.maxBlockId; id++) {
+      const meta = registry[build.registryExports.metadata][id];
+      if (!meta || meta.id !== id) throw new Error('no metadata for block id ' + id);
+      properties.push([id, blocks[id], ...fields.map((f) => cell(meta[f]))].join('\t'));
+    }
+    return { blocks, types, properties };
   }, input);
 }
 
@@ -176,7 +184,8 @@ async function main() {
       return route.fulfill({ contentType: 'text/javascript', body: fs.readFileSync(file) });
     });
     await page.goto('https://offline.invalid/');
-    const { blocks, types } = await runInPage(page);
+    const { blocks, types, properties } = await runInPage(page);
+    fs.writeFileSync(path.join(data, 'block-properties.tsv'), properties.join('\n') + '\n');
     fs.writeFileSync(path.join(data, 'block-ids.tsv'), 'id\tname\n' + blocks.map((n, id) => `${id}\t${n}`).join('\n') + '\n');
     const api = writeApi(types);
     console.log(`blocks ${blocks.length}`, api);
