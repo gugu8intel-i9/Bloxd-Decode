@@ -148,7 +148,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 434			1962	12	1			/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/sync.rs	
 435			1624	0	3				
 436			2034	13	2				
-437			1936	11	2				
+437			1936	11	2			p8/handle.rs	
 438			1953	7	1		std:core/src/slice/sort/stable/quicksort.rs:71,77		mid > lenassertion 
 439			1964	7	2		p1f/rig.rs:120,128,291,301; p1f/types.rs:267,275		internal error: entered unreachable code
 440			1941	5	1		p1o/schema/types.rs:386		
@@ -262,7 +262,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 548			1224	3	0				
 549			1183	10	3				
 550			1205	11	3				
-551			1190	11	2				
+551			1190	11	2			p6/built_in_pack.rs	
 552			1146	5	2				
 553			1234	14	2		p7/terrain/pipelines.rs:593,595,676		callers build only keys with a program | callers build only twins with a program
 554			2787	15	1				
@@ -390,7 +390,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 676			876	10	2		p8/frame_block.rs:157		
 677			854	0	5				
 678			859	11	4				
-679			1021	10	1				
+679			1021	10	1			/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/sync.rs	
 680			851	2	1				
 681			867	8	3	bindFramebuffer	d/index.crates.io-1949cf8c6b5b557f/glow-0.17.0/src/web_sys.rs:2509; p1w/gl/shared.rs:1541,1828,1861,1864		
 682			864	12	1		std:alloc/src/str.rs:175,200		attempt to join into collection with len > usize::MAX | mid > lenassertion 
@@ -426,7 +426,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 712			805	3	1		hashbrown-0.17.1/src/raw.rs:36		
 713			835	5	4	getError	p1w/gl/shared.rs:1361		
 714			790	9	1		p1o/schema/types.rs:386		
-715			826	3	1				
+715			826	3	1			p8/handle.rs	
 716	iL7x	XI.TY	859	12	0				
 717			801	3	6				
 718			787	3	2		hashbrown-0.17.1/src/raw.rs:36		
@@ -569,7 +569,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 855			734	10	0				
 856			1312	4	2		p7/scene_textures.rs:656		
 857			676	5	2				
-858			668	8	2				
+858			668	8	2			p6/built_in_pack.rs	
 859			643	4	1				
 860			676	6	3				
 861			1624	9	2		d/index.crates.io-1949cf8c6b5b557f/hashbrown-0.17.1/src/raw.rs:36		
@@ -778,7 +778,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 1064			506	3	3				
 1065			506	4	1				
 1066			500	5	2				
-1067			500	9	1				
+1067			500	9	1			p6/built_in_pack.rs	
 1068			855	5	2		hashbrown-0.17.1/src/raw.rs:36		
 1069			502	1	1				
 1070			495	5	1			p6/built_in_pack.rs	
@@ -1000,7 +1000,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 1286			382	5	1		p8/table.rs:131		
 1287			372	0	1				
 1288			383	1	1		p8/handle.rs:299		
-1289			371	2	2				
+1289			371	2	2			p1f/rig.rs	
 1290			370	0	3				
 1291			377	2	3				
 1292			380	0	1				
@@ -1355,7 +1355,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 1641			245	5	2				
 1642			271	0	2				
 1643			261	3	1				
-1644			264	3	2				
+1644			264	3	2			p2e/body.rs	
 1645			267	6	2				
 1646			258	1	2				
 1647			241	0	17				
@@ -1517,7 +1517,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 1803			233	3	2				
 1804			224	6	1				
 1805			229	3	3				
-1806			231	3	1				
+1806			231	3	1			p8/resources.rs	
 1807			229	3	13				
 1808			956	3	11		hashbrown-0.17.1/src/raw.rs:36		
 1809			229	2	1				
@@ -1712,7 +1712,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 1998			190	0	6				
 1999			280	0	1			p8/frame_block.rs	
 2000			205	4	3				
-2001			198	0	3				
+2001			198	0	3			p1o/schema/decoder.rs	
 2002			196	4	1		p1w/gl/gl1/textures.rs:575,587		
 2003			191	1	2				
 2004			193	0	1				
@@ -1727,8 +1727,8 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 2013			198	0	4				
 2014			187	1	4				
 2015			192	2	2				
-2016			194	3	1				
-2017			194	3	1				
+2016			194	3	1			p8/resources.rs	
+2017			194	3	1			p8/handle.rs	
 2018			199	3	2				
 2019			199	2	1			p8/handle.rs	
 2020			180	0	2				
@@ -1759,7 +1759,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 2045			191	1	2				
 2046			190	1	3				
 2047			181	1	1				
-2048			188	1	2				
+2048			188	1	2			p1f/rig.rs	
 2049			180	0	6				
 2050	n83H	XI.o5	188	4	0				
 2051			190	1	1				
@@ -1827,7 +1827,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 2113			177	0	3				
 2114			180	3	65		std:std/src/sync/once.rs:226		one-time initialization may not be performed recursivelyAspen LeavesAspen LogAspen SaplingAspen Wood PlanksBarkle
 2115			174	3	3				
-2116			176	3	1				
+2116			176	3	1			p6/built_in_pack.rs	
 2117			175	0	2				
 2118			177	2	0				
 2119			179	3	11				
@@ -1846,11 +1846,11 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 2132			177	1	1				
 2133			176	3	3		p7/terrain/remesh.rs:15,18		
 2134			180	5	6	bindTexture	d/index.crates.io-1949cf8c6b5b557f/glow-0.17.0/src/web_sys.rs:4917; p1w/gl/resource.rs:953,955		
-2135			179	0	1				
+2135			179	0	1			p8/resources.rs	
 2136			179	3	1				
 2137			167	3	2				
 2138			165	1	1				
-2139			181	3	2				
+2139			181	3	2			p1f/rig.rs	
 2140			176	0	1				
 2141			178	7	2	GOmd, dy7t, get, setInt32 | GOmd, dy7t, search, setInt32 | location			
 2142			166	0	0				
@@ -2115,7 +2115,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 2401			136	2	1		p7/terrain/slots.rs:151		
 2402			123	1	0				
 2403			137	5	1				
-2404			134	3	1				
+2404			134	3	1			/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/sync.rs	
 2405			142	3	1				
 2406			138	2	2				
 2407			128	1	1				
@@ -2124,7 +2124,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 2410	KgEF	XI.TII	134	6	0				
 2411			132	1	0				
 2412			137	2	2				
-2413			132	3	1				
+2413			132	3	1			/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/sync.rs	
 2414			135	3	2				
 2415			136	2	2				
 2416			134	5	2				
@@ -2166,7 +2166,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 2452			123	3	1		p8/handle.rs:175		
 2453			130	2	2		p8/handle.rs:175		
 2454			134	1	2		p1f/rig.rs:291		internal error: entered unreachable code
-2455			128	2	1				
+2455			128	2	1			/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/sync.rs	
 2456			134	1	3				
 2457			132	2	1				
 2458			124	1	1				
@@ -2438,7 +2438,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 2724	BJzx	XI.W4	88	4	0				
 2725	fKj0	XI.CII	91	3	0				
 2726			86	1	2				
-2727			86	1	1				
+2727			86	1	1			d/index.crates.io-1949cf8c6b5b557f/hashbrown-0.17.1/src/raw.rs	
 2728			90	1	4				
 2729			90	1	1			p1d/lib.rs	
 2730			87	2	1				
@@ -2471,7 +2471,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 2757			82	1	8				
 2758			82	1	5				
 2759			82	1	5				
-2760			82	1	2				
+2760			82	1	2			p8/handle.rs	
 2761			84	1	2		p8/handle.rs:175		
 2762			82	1	2				
 2763			82	1	2				
@@ -2774,7 +2774,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 3060			43	1	0				
 3061			51	1	0		d/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.106/src/futures/jspi.rs:181		
 3062			46	1	0				closure invoked recursively or after being dropped
-3063			47	2	1				
+3063			47	2	1			/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/sync.rs	
 3064			45	0	0				
 3065			38	1	2		d/index.crates.io-1949cf8c6b5b557f/bytemuck-1.25.2/src/internal.rs:33		
 3066	ki32	ZI	44	2	0		p9/memory_growth.rs:39		
@@ -3181,7 +3181,7 @@ index	export	js_callers	wat_lines	calls	called_by	browser_calls	source_locations
 3467	v0Mx	fI	2	0	0				
 3468			2	0	0				
 3469	Per7	jI	2	0	0				
-3470			2	0	1				
+3470			2	0	1			p2e/body.rs	
 3471			2	0	0				
 3472			2	0	0				
 3473			2	0	0				

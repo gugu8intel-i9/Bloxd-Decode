@@ -5,10 +5,22 @@
   "chunks": {
     "blocks": "72s1ex.100.",
     "worldgenWorker": "72s1ex.worldgenWorker.",
-    "apiTypes": "72s1ex.117."
+    "apiTypes": "72s1ex.117.",
+    "items": "72s1ex.99."
   },
-  "modules": { "blockRegistry": 9539, "apiTypes": 7643 },
-  "registryExports": { "idToName": "g", "nameToId": "k", "metadata": "j" },
+  "modules": {
+    "blockRegistry": 9539,
+    "apiTypes": 7643,
+    "itemRegistry": 9537,
+    "guns": 9671
+  },
+  "registryExports": {
+    "idToName": "g",
+    "nameToId": "k",
+    "metadata": "j",
+    "allItems": "h",
+    "guns": "d"
+  },
   "runtimeId": 54,
   "maxBlockId": 11222
 }

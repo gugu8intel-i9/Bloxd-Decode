@@ -1,0 +1,19 @@
+name	gunType	scopeType	muzzleFlashOffsetFromGun	muzzleFlashScale	autoFireWithMouse	fireRate	cadenceMs	equipDelay	damage	reloadTime	clipSize	tagSpeedMult	subsequentTagSpeedReductionScalar	inaccuracyStanding	inaccuracyFromShot	inaccuracyMovement	yVelocityInaccuracy	inaccuracyFromJump	altInaccuracyStanding	altInaccuracyFromShot	altInaccuracyMovement	recoveryRate	minKickback	maxKickback	kickbackRate	kickbackDecreaseRate	msPerRound	msPerRoundTouchScreen	altYVelocityInaccuracy	altInaccuracyFromJump	shotPelletCount	reloadBulletsIndividually	bulletReloadTime	cockTime	hasVerticalInaccuracy	aimZoomFactor	keepScopeOnShot	burstCount	burstDelay
+AK-47	semi_automatic	none	[-5.5,-0.25,0]	1.5	true	600	75	24	20	2300	30	0.8	0.55	10	22	45	4	45	5	9	28	0.005	0.023	0.06	10	0.000005	100	100	4	45									
+M16	semi_automatic	none	[-5.5,-0.5,0]	1.5	true	708	66.66666666666667	23	17	2300	30	0.8	0.55	8	12	35	4	45	3	8	20	0.005	0.022	0.06	10	0.000005	84.7457627118644	84.7457627118644	4	45									
+MP40	submachine	none	[-5.5,-0.25,0]	1.5	true	900	40	22	14	1700	30	0.85	0.4	13	15	6	4	55	11	12	5	0.005	0.022	0.05	10	0.000005	66.66666666666667	66.66666666666667	4	55									
+TAR-21	rifle	none	[-7.5,-0.5,0]	3	false	128	400	119	50	2300	20	0.75	0.6	10	60	45	4	75	6	40	30	0.0065	0.04	0.05	25	0.000005	468.75	468.75	4	75									
+M1911	pistol	none	[-3.5,-1,0]		false	600	75	24	22	1500	16	0.8	0.55	15	20	15	1.5	15	12	12	10	0.01	0.045	0.05	0	0.000008	100	100	1.5	15									
+One Shot Pistol	semi_automatic	none	[-3.5,-1,0]		false	600	75	24	1	5000	1	0.8	0.55	0	25	15	1.01	25	10	25	25	0.005	0.045	0.045	0	0.000005	100	100	1.01	25									
+Double Barrel	shotgun	none	[-6.5,-1,0]	5	false	150	120	284	12		2	0.65	0.6	110	90	28	5	150	55	55	16	0.008	0.18	0.22	0	0.000005	400	400	5	150	10	true	650	400	true				
+AWP	rifle	sniper	[-8,-2,0]	2	false	42.8	1395.3488372093025	156	70	2500	5	0.75	0.6	150	200	150	4	75	1	1	112	0.02	0.1	0.1	0	0.000005	1401.8691588785048	1401.8691588785048	4	75						3.5			
+Deagle	rifle	none	[-3.5,-1,0]	1.3	false	200	272.7272727272727	44	36	2000	7	0.78	0.55	9	22	14	1.5	11	7	14	9	0.003	0.07	0.095	6	0.000006	300	300	1.5	11									
+Striker-12	shotgun	none	[-6.5,-1,0]	3.5	true	185	250	92	5	2600	12	0.68	0.58	144	120	48	7	95	80	80	32	0.0055	0.09	0.12	4	0.000005	324.3243243243243	324.3243243243243	7	95	12				true				
+VSR	submachine	sniper	[-6.5,-0.5,0]	2	true	450	96.77419354838709	45	15	1700	20	0.78	0.58	44	64	64	5	55	5	8	32	0.0055	0.018	0.04	12	0.000005	133.33333333333334	133.33333333333334	5	55						2.4	true		
+Minigun	submachine	none	[-8,-2,0]	5	true	1800	15	19	20	2400	100	0.75	0.6	25	15	20	4	75	25	15	20	0.01	0.005	0.005	0	0.00001	33.333333333333336	33.333333333333336	4	75					true				
+SKAR	semi_automatic	none	[-5.5,-0.5,0]	1.5	true	450	109.09090909090908	27	33	2800	20	0.8	0.55	8	22	35	4	45	3	15	20	0.008	0.04	0.109	10	0.000005	133.33333333333334	133.33333333333334	4	45									
+FMR	semi_automatic	none	[-5.5,-0.5,0]	1.5	false	450	150	16	17	2200	21	0.8	0.55	6	8	30	4	45	2.5	5.5	17	0.007	0.015	0.04	10	0.000005	133.33333333333334	133.33333333333334	4	45								3	66.66666666666667
+Block-19	pistol	none	[-3.5,-1,0]		false	200	285.7142857142857	45	20	1350	24	0.8	0.55	12	14	14	1.5	14	9	9	8	0.008	0.04	0.055	6	0.000008	300	300	1.5	14								4	38
+Mini Izu	pistol	none	[-5.5,-1,0]		true	923	37.151702786377705	21	13	1400	22	0.85	0.4	15	20	8	4	60	12	16	6	0.005	0.03	0.075	12	0.000005	65.00541711809316	65.00541711809316	4	60									
+GPMG	rifle	none	[-12.5,-0.5,0]	2	true	600	85.71428571428571	25	24	4500	75	0.78	0.55	10	24	45	4	55	4	16	24	0.01	0.032	0.09	9	0.00001	100	100	4	55					true				
+DMR	semi_automatic	sniper	[-6,-0.5,0]	1.6	false	270	200	37	34	2200	8	0.78	0.55	8	18	30	2	30	1.5	6	18	0.004	0.04	0.065	5	0.000006	222.2222222222222	222.2222222222222	2	30						2.8	true		
