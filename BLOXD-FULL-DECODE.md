@@ -98,14 +98,19 @@ Compares the version decoded first (client version 891, main file `ad8fa6df`) wi
 - **[Confirmed]** 30% bigger, but mostly from code **moved in**: vehicle settings, sound limits and slow-down checks.
 - **[Confirmed]** Really new: clicking between players while spectating moves the camera at once, before the server answers. Sky pictures also load through a queue.
 
-### 7. Around the game
+### 7. The page hub (`wasmPlay`) and ambient particles
+- **[Confirmed]** New **ambient particles**: leaves, snow, ice, fireflies, water drips, and glints on crystals and ores. Off on phones and on the Low graphics setting. bloxd controls when they're switched on.
+- **[Confirmed]** The page learns a lobby's lighting setting before you join, so the right graphics are ready sooner.
+- **[Confirmed]** The last waiting steps for the old Noa engine are gone.
+
+### 8. Around the game
 - **[Confirmed]** New text and screens for match history, saved matches, Play of the Game, SuperGem subscriptions, gift cards and creator earnings.
 - **[Confirmed]** The newest update notes: gift cards and the Infection Mall map (16 December), Snowball Forts (11 December), nine new characters (4 December) and achievements (2 December).
 - **[Confirmed]** The same 26 game-mode files exist. The Plots one grew 16%.
 - **[Confirmed]** The site is now 706 script files, 41 MB in total.
 
 ### How far this goes
-I compared every file by name, size and text, then read the parts that changed most. I then decoded the changes in `wasmClientGame` separately (see its section). I didn't redo the other files line by line, or join a live game on this version. The other sections describe version 891 unless they say otherwise.
+I compared every file by name, size and text, then read the parts that changed most. I then decoded the changes in `wasmClientGame` and `wasmPlay` separately (see their sections). I didn't redo the other files line by line, or join a live game on this version. The other sections describe version 891 unless they say otherwise.
 
 ---
 
@@ -1143,7 +1148,8 @@ Reading it would mean disassembling the WASM, not the JS.
 <!-- from bloxd-wasmPlay.md -->
 ## bloxd `wasmPlay` chunk, decoded
 
-File: `static/js/a7xjci.wasmPlay.40b086e0.chunk.js` (240 KB, 33 code modules)
+File: `static/js/72s1ex.wasmPlay.23827021.chunk.js`, live on 23 December 2026 (280 KB, 40 code modules, 43 classes, 323 methods).
+The version decoded first (891) was 246 KB with 33 modules, 39 classes and 269 methods, counted the same way.
 
 ### Short answer
 `wasmPlay` is **the hub of the game page**. It doesn't play the game itself (the WASM core does that). It:
@@ -1216,6 +1222,45 @@ Each ring is read at set points every frame, which keeps everything in step. The
 - **Ads:** `adStart` / `adEnd` (pauses input during an ad).
 - **Debug switches** in the page address: `render`, `renderlite`, `playercount`, `renderprobe`, `chunkBorders`.
 
+### What's new in this version
+**The job and the main entry points are the same.** The file grew 14%.
+
+#### Really new
+| Part | What it does |
+|---|---|
+| **Ambient particles** | Small floating details in the world (see below) |
+| **Lighting known before you join** | Once your place in a lobby is saved, the page reads that lobby's lighting setting and gets the right graphics ready early |
+| **Instant spectator switching** | Passes your click straight to the camera (see the `wasmClientGame` section) |
+| **Better notes on graphics crashes** | Records whether the tab was hidden, how long since the last picture was drawn, and the cause |
+| **Join details** | Also tells the server what kind of controls you use (`inputClass`) |
+| **New buttons** | The lobby promo pop-up, and playing a replay from the start |
+
+#### Moved in from other files
+| Part | What it does |
+|---|---|
+| **Menu loader** | Builds hidden menus bit by bit in spare moments, up to about 30 ms at a time, so the game doesn't freeze |
+| **Chunk rebuild tracker** | A debug tool. Times how long a block change takes to show, and notes chunks that still show an old picture |
+| **Debug file saver** | After 30 seconds of play it can save a debug file and ask you to send it to bloxd. It only runs when that debugging is turned on |
+
+#### Removed
+- The waiting steps for the old Noa engine (`noaReady`).
+
+#### Ambient particles
+The old version has no sign of these.
+
+| Kind | Name in the code |
+|---|---|
+| Falling leaves | `Leaves` |
+| Snow | `SnowDrop`, `SnowFlurry` |
+| Ice | `Ice` |
+| Fireflies | `Fireflies` |
+| Water and drips | `Water`, `WaterDrip` |
+| Glints on crystals and ores | `CrystalGlint`, `OreGlint` |
+
+- Three levels: low, default and high. High goes with the High and Ultra graphics settings.
+- They're **off** on phones, on the Low graphics setting, and on some older phone graphics chips.
+- bloxd can switch them on or off for everyone (`ambient_particles_v1`), so you may not see them yet. Adding `?ambientParticles=1` to the address asks for them on your own screen. I haven't tested that.
+
 ### How it fits
 ```
 React page ─► wasmPlay ─┬─► WASM core (one of 3 builds)
@@ -1227,7 +1272,7 @@ React page ─► wasmPlay ─┬─► WASM core (one of 3 builds)
 ```
 
 ### Not covered
-- A short run of scrambled text near the event-listener code looks like part of the anti-tamper check. I didn't decode it.
+- A short run of scrambled text near the event-listener code looks like part of the anti-tamper check. It's bigger in this version. I left it alone.
 
 ---
 
