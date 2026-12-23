@@ -1,6 +1,6 @@
 # WASM modules
 
-Read from the module headers and embedded Rust panic paths. Function bodies are not decompiled.
+Read from the module headers and embedded Rust panic paths. See data/functions/ for the per-function table.
 
 | File | Bytes | Functions | Imports | Exports | Source paths | Crates |
 |---|---|---|---|---|---|---|
