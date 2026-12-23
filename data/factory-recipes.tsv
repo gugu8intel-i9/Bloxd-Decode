@@ -1,0 +1,63 @@
+machine	source	input	input_amount	output	output_amount	bonus	extra
+Crusher	machine	Raw Iron	1	Iron Grit	2	{"item":"Gold Grit","chance":0.05}	
+Crusher	machine	Raw Copper	1	Copper Grit	2	{"item":"Iron Grit","chance":0.1}	
+Crusher	machine	Raw Gold	1	Gold Grit	2		
+Crusher	machine	Messy Stone	1	Sand	1		
+Crusher	machine	Gravel	1	Sand	1		
+Crusher	machine	Raw Voltite	1	Voltite Dust	2		
+Crusher	machine	Moonstone	1	Moonstone Dust	4		
+Crusher	machine	Wheat Seeds	1	Fertiliser	1		
+Crusher	machine	Raw Uranium	1	Uranium Grit	2		
+Crusher	machine	Mossy Messy Stone	1	Sand	1		{"nuclear":true}
+Crusher	machine	Raw Porkchop	1	Biomass	2		{"nuclear":true}
+Crusher	machine	Raw Beef	1	Biomass	2		{"nuclear":true}
+Crusher	machine	Raw Mutton	1	Biomass	2		{"nuclear":true}
+Crusher	machine	Raw Venison	1	Biomass	2		{"nuclear":true}
+Smelter	machine	Iron Grit	1	Iron Bar	1		
+Smelter	machine	Copper Grit	1	Copper Bar	1		
+Smelter	machine	Gold Grit	1	Gold Bar	1		
+Smelter	machine	Raw Iron	1	Iron Bar	1		
+Smelter	machine	Raw Copper	1	Copper Bar	1		
+Smelter	machine	Raw Gold	1	Gold Bar	1		
+Smelter	machine	Sand	1	Glass	1		
+Smelter	machine	Messy Stone	1	Stone	1		
+Smelter	machine	Wheat	2	Bread	1		
+Smelter	machine	Raw Porkchop	1	Cooked Porkchop	1		{"nuclear":true}
+Smelter	machine	Raw Beef	1	Steak	1		{"nuclear":true}
+Smelter	machine	Raw Mutton	1	Cooked Mutton	1		{"nuclear":true}
+Smelter	machine	Raw Venison	1	Cooked Venison	1		{"nuclear":true}
+Press	machine	Iron Bar	1	Iron Plate	1		
+Press	machine	Gold Bar	1	Gold Plate	1		
+Wire Mill	machine	Copper Bar	1	Copper Wire	3		
+Alloy Kiln	machine	Iron Grit	2	Steel Bar	1		
+Shatter Mill	machine	Raw Iron	1	Iron Grit	3	{"item":"Gold Grit","chance":0.05}	
+Shatter Mill	machine	Raw Copper	1	Copper Grit	3	{"item":"Iron Grit","chance":0.1}	
+Shatter Mill	machine	Raw Gold	1	Gold Grit	3		
+Shatter Mill	machine	Raw Voltite	1	Voltite Dust	3		
+Shatter Mill	machine	Messy Stone	1	Sand	2		
+Shatter Mill	machine	Gravel	1	Sand	2		
+Shatter Mill	machine	Moonstone	1	Moonstone Dust	6		
+Shatter Mill	machine	Raw Uranium	1	Uranium Grit	3		
+Shatter Mill	machine	Mossy Messy Stone	1	Sand	2		{"nuclear":true}
+Shatter Mill	machine	Raw Porkchop	1	Biomass	2		{"nuclear":true}
+Shatter Mill	machine	Raw Beef	1	Biomass	2		{"nuclear":true}
+Shatter Mill	machine	Raw Mutton	1	Biomass	2		{"nuclear":true}
+Shatter Mill	machine	Raw Venison	1	Biomass	2		{"nuclear":true}
+Crystal Vat	machine	Coal	24	Diamond	1		
+Crystal Vat	machine	Voltite Dust	12	Moonstone	1		
+Crusher	machine_table	Spent Pellet	1	Glow Dust	1		
+Crusher	machine_table	Wheat Seeds	1	Biomass	1		
+Crusher	machine_table	Wheat	1	Biomass	1		
+Crusher	machine_table	Dead Bush	1	Biomass	1		
+Crusher	machine_table	Dusk Moss	1	Biomass	1		
+Crusher	machine_table	Rotten Flesh	1	Biomass	1		
+Crusher	machine_table	Bone	1	Biomass	2		
+Shatter Mill	machine_table	Spent Pellet	1	Glow Dust	1		
+Shatter Mill	machine_table	Wheat Seeds	1	Biomass	1		
+Shatter Mill	machine_table	Wheat	1	Biomass	1		
+Shatter Mill	machine_table	Dead Bush	1	Biomass	1		
+Shatter Mill	machine_table	Dusk Moss	1	Biomass	1		
+Shatter Mill	machine_table	Rotten Flesh	1	Biomass	1		
+Shatter Mill	machine_table	Bone	1	Biomass	2		
+Smelter	machine_table	Biomass	1	Fertiliser	2		
+Press	machine_table	Coal	4	Graphite	1		

@@ -45,6 +45,7 @@ Earlier versions of this document got these wrong:
 21. Shader declarations
 22. Trait tables
 23. Items, guns and more block fields
+24. Factory machines and recipes
 
 Not included: exact memory positions or layouts of players and entities, and a byte map of each message.
 
@@ -2089,3 +2090,17 @@ Same build. These come from running bloxd's own registries in an offline page.
 - **[Confirmed]** `data/block-properties.tsv` now also has the parent block (`rootName`), special tool drops, stacking, sounds, surface speed, climbing, aura and damage.
 - These are the defaults in the page's files. A custom game or the server can change them.
 - **[Unknown]** The main game's crafting recipes. No fixed recipe table turned up in the downloaded files.
+
+---
+
+<!-- from tools/factory.js -->
+## Factory machines and recipes
+
+Same build. The Factory game mode keeps its machines and recipes as plain tables in its bundle.
+
+- **[Confirmed]** `data/factory-machines.tsv` lists 18 machines: input and output slots, the fuel slot, time per operation, power and fluid. Their recipes are in `data/factory-recipes.tsv`, 62 rows in all, with a `source` column.
+- `source` is `machine` for recipes set on the machine itself, and `machine_table` for the separate per-machine recipe table. Both are in the bundle.
+- **[Unknown]** Condenser, Centrifuge, Synthesizer and Coolant Mixer. They are defined in another bundle that the tool doesn't read yet, so they're missing.
+- **[Unknown]** Machines with no recipe rows, such as Electric Drill, Assembler and Sky Tap. Their recipes may come from the other bundle too.
+- **[Unknown]** The Shatter Mill's extra recipes come from a list in another module, and the Mob Farm's extra machines do too. Neither is included.
+- **[Confirmed]** The tables are read with the TypeScript parser and evaluated with no bloxd code run.

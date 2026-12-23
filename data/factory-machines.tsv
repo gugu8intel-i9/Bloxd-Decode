@@ -1,0 +1,19 @@
+machine	kind	op_ms	input_slot	fuel_slot	output_slots	power_per_op	fluid_made	recipe_count	other
+Burner Drill	Burner Drill	4000		0	1 2 3			0	{}
+Crusher	Crusher	4000	0	1	2 3 4			14	{"couplable":true}
+Smelter	Smelter	2000	0	1	2 3 4			13	{"couplable":true}
+Generator	Generator	4000		0				0	{"fuels":["Coal","Charcoal"],"powerMade":80}
+Press	Press	3000	0		1 2 3	24		2	{}
+Wire Mill	Wire Mill	3000	0		1 2 3	24		1	{}
+Alloy Kiln	Alloy Kiln	4000	0	1	2 3 4			1	{"fuels":["Coal","Charcoal"],"couplable":true}
+Electric Drill	Electric Drill	2000			0 1 2	16		0	{}
+Assembler	Assembler	6000			4 5 6	48		0	{"inputSlots":[0,1,2,3],"bench":null}
+Tree Cutter	Tree Cutter	4000		0	1 2 3			0	{"treeCutter":true}
+Volt Engine	Volt Engine	4000		0				0	{"fuels":["Voltite Cell"],"powerMade":400}
+Deep Drill	Deep Drill	1000			0 1 2	24		0	{}
+Shatter Mill	Shatter Mill	1000	0		1 2 3	24		13	{}
+Sky Tap	Sky Tap	12000			0 1 2	72		0	{"table":[{"item":"Raw Voltite","chance":0.55},{"item":"Raw Gold","chance":0.43},{"item":"Diamond","chance":0.02}]}
+Crystal Vat	Crystal Vat	12000	0		1 2 3	1200		2	{}
+Recycler	Recycler	6000	0		1 2 3	48		0	{"recycles":true}
+Crop Harvester	Crop Harvester	2000	0		1 2 3	16		0	{"field":true}
+Mob Farm	Mob Farm	12000	0		1 2 3 4 5 6	240		0	{"mobFarm":true}
