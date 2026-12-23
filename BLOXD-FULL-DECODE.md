@@ -23,21 +23,22 @@ Earlier versions of this document got these wrong:
 
 ## Contents
 1. What changed in the new version (start here)
-2. World, rules and systems
-3. bloxd.io: everything, decoded
-4. bloxd.io main WASM — what its 305 imports actually call
-5. bloxd `bloxd-wasm-webgpu` chunk, decoded
-6. bloxd workers WASM: what it calls
-7. bloxd networking: how it works
-8. bloxd `wasmPlay` chunk, decoded
-9. bloxd `wasmClientJoin` chunk, decoded
-10. bloxd `wasmClientGame` chunk, decoded
-11. The rest of the WASM pieces
-12. bloxd WASM core: what the message bytes look like
-13. How bloxd's game memory is organised
-14. bloxd `babylon-backend` chunk, decoded
-15. bloxd renderer capture, decoded
-16. bloxd network capture, decoded
+2. The rest of the new version
+3. World, rules and systems
+4. bloxd.io: everything, decoded
+5. bloxd.io main WASM — what its 305 imports actually call
+6. bloxd `bloxd-wasm-webgpu` chunk, decoded
+7. bloxd workers WASM: what it calls
+8. bloxd networking: how it works
+9. bloxd `wasmPlay` chunk, decoded
+10. bloxd `wasmClientJoin` chunk, decoded
+11. bloxd `wasmClientGame` chunk, decoded
+12. The rest of the WASM pieces
+13. bloxd WASM core: what the message bytes look like
+14. How bloxd's game memory is organised
+15. bloxd `babylon-backend` chunk, decoded
+16. bloxd renderer capture, decoded
+17. bloxd network capture, decoded
 
 Not included: exact memory positions or layouts of players and entities, and a byte map of each message.
 
@@ -110,7 +111,107 @@ Compares the version decoded first (client version 891, main file `ad8fa6df`) wi
 - **[Confirmed]** The site is now 706 script files, 41 MB in total.
 
 ### How far this goes
-I compared every file by name, size and text, then read the parts that changed most. I then decoded the changes in `wasmClientGame` and `wasmPlay` separately (see their sections). I didn't redo the other files line by line, or join a live game on this version. The other sections describe version 891 unless they say otherwise.
+I compared every file by name, size and text, then read the parts that changed most. I then decoded the changes in `wasmClientGame`, `wasmPlay` and `wasmClientJoin` separately (see their sections), and matched every code module in the site against the old version (see "The rest of the new version"). I didn't join a live game on this version. The other sections describe version 891 unless they say otherwise.
+
+---
+
+<!-- from bloxd-new-everything.md -->
+## The rest of the new version, decoded
+
+Covers everything else that changed between version 891 and the one live on 23 December 2026.
+**[Confirmed]** = read directly in the files. **[Guess]** = my best reading, not proven.
+
+### How I checked
+I split both versions into code modules (about 13,000 each side) and matched every new one to its closest old one. Of the roughly 7,000 that aren't tiny, **about 9 in 10 are the same or nearly the same**. I then read the main ones that really changed. Many modules are copied into several files, so I counted those once.
+
+### 1. Match history (new)
+- **[Confirmed]** Your profile now lists your **Bed Wars** matches: win, loss or draw, team, place, kills and deaths, final kills, beds broken, and awards.
+- **[Confirmed]** Opening a match shows a full report: every player, the winners, and extra stats.
+- **[Confirmed]** **Play of the Game (POTG)**: the best moment of a match, which you can watch from the report.
+- **[Confirmed]** Replays expire. **Saving** a match keeps it longer. There's a limit on how many you can keep and how many you can save per day. Guests can't save.
+- **[Confirmed]** You can hide your history, but you still appear in other players' matches.
+
+### 2. Friends and safety
+- **[Confirmed]** New **Block non-friends** switch: they can't chat with you, see your chat, invite you, join your worlds or send friend requests. You can still send them one.
+- **[Confirmed]** The friends feed can be **filtered**: games played, achievements, published games, streaks reached, streaks lost.
+- **[Confirmed]** When gifting, you can pick a friend from a list instead of typing a name.
+- **[Confirmed]** New support messages point to free help for players who are being bullied or having a hard time.
+
+### 3. Shop
+- **[Confirmed]** **SuperGem packs as a subscription**: once, every 7 days, or every month. This is a test.
+- **[Confirmed]** **Weekly HyperRank** at $7.99 next to $11.99 a month. Also a test.
+- **[Confirmed]** **Lobby promo**: a pop-up in a lobby showing one character pack, its perks and a Buy button.
+- **[Confirmed]** **New outfit pieces**: a hat, two tops, trousers, shoes, a Team Race shirt and Team Race gloves.
+- **[Confirmed]** **Quicker checkout**: the page prepares the payment before you press Buy.
+- **[Confirmed]** MemberCores plans can be upgraded the same day. The price takes off days you've paid for but not used. You can change plans once every 24 hours.
+
+### 4. Earning from your own games
+- **[Confirmed]** A new **earnings page** with a bar. SuperGems and MemberCores spent in your games fill it, and each milestone unlocks money.
+- **[Confirmed]** Payouts start in January. Memberships start filling the bar "soon".
+- **[Confirmed]** The page explains who takes a share first: app stores, servers, marketing, and the team.
+- **[Confirmed]** You must accept the **Creator Agreement**, or your items come off sale. A Bloxd developer approves each item, and can reject a change while the old version keeps selling.
+
+### 5. In the game
+- **[Confirmed]** An **experimental new HUD** you can try in settings. "Still in development."
+- **[Confirmed]** Chat was reworked: smoother scrolling, fewer lines on touch screens, and it folds away after a match.
+- **[Confirmed]** The menu buttons, the player list, and the FPS and position text can be moved or resized.
+- **[Confirmed]** Lobby leaderboards can be split into one table per team.
+- **[Confirmed]** Placing glass panes shows a tip about crouching.
+
+### 6. Game modes
+| Mode | What changed |
+|---|---|
+| **Brainrot BedWars** | New. "Collect Brainrots, defend your bed and break enemy beds." Each Brainrot gives its team a power, like double gold or turning invisible after breaking a bed. **[Confirmed]** Not out yet: it only shows up on bloxd's own private test site. Evolving a Brainrot for one match is set to cost 67 SuperGems |
+| Plots | Knows about glass panes and more block shapes |
+| Snowball Forts | A lobby status box: countdown, team pads and player list |
+| Car Dash | Small changes to how barriers and police cars are placed |
+| Secret Santa | On-screen lessons for moving, mining, placing and the shop |
+| Greenville, Shooting | Smaller. Shared parts moved to common files |
+
+### 7. Phones and weak computers
+- **[Confirmed]** **Graphics crash while hidden:** when Android closes the graphics program behind a hidden tab, the game can now recover in place instead of reloading. Up to 3 times a day, at least 3 minutes apart.
+- **[Confirmed]** **Pictures after a crash:** they're decoded again from saved copies, 4 at a time, and it keeps retrying with longer waits.
+- **[Confirmed]** **Loading:** the game waits for chunks to stop arriving (4 quiet seconds) before doing extra background work.
+- **[Confirmed]** **Freeze notes:** when the game stalls, it records why: hidden tab, lost focus, timers stopped, or a computer waking from sleep.
+- **[Confirmed]** **Cosmetics** are saved in batches, about one a second, and the page now knows if a save failed.
+- **[Confirmed]** The Android app can cancel a video ad you skipped before it opened.
+
+### 8. What bloxd is testing
+bloxd ships a list of its own experiments, with short notes. These are its results and plans, not mine.
+
+**New tests**
+| Test | Question |
+|---|---|
+| iOS 15 shaders one at a time | Do more players reach the world? |
+| Replay recorder loaded earlier on iOS | Less stutter in the game? |
+| Sharpness on slow desktops (two tests) | Does dropping the picture quality further help? |
+| Night sky memory in the Android app | Does dropping the images by day stop freezes? |
+| Images decoded again on iOS | Do models keep showing after a graphics crash? |
+| Keep WebGPU on 4 GB Android | Fewer page reloads? |
+| WebGPU compatibility mode on Android | As good as WebGL 2? |
+| Weekly HyperRank, SuperGem subscriptions | Do they sell more? |
+
+**Finished tests**
+| Test | Result in bloxd's notes |
+|---|---|
+| Drawing block icons in a background worker | Didn't cause more crashes, so kept |
+| One model worker on iPads instead of two | Kept two |
+| Counting JavaScript memory on iOS | Didn't cut crashes, so dropped |
+| Sharper picture on weak phones | Was less sharp, so dropped |
+| Warming up graphics while joining | Cut stutter, so kept |
+
+**Gone from the list, no result given:** new-player tutorials for Bed Wars, Pirates and Tsunami; a home page made for phones; antialiasing off on low-memory iPhones; drawing the in-game UI early; smaller UI on big screens.
+
+### 9. Behind the scenes
+- **[Confirmed]** 7 new service addresses (121 → 128): match history, match report, save and remove a match, block non-friends, payout progress, and delete a creator item.
+- **[Confirmed]** 13 new feature switches and 7 removed (101 → 107).
+- **[Confirmed]** The default texture pack file grew from 4.7 MB to 7.8 MB. **[Guess]** Part of that is the glass pane pictures.
+- **[Confirmed]** The animation, model, recorder and replay modules each grew by less than 1 KB. Nothing new found in them.
+
+### What I left out
+- The scrambled anti-tamper code, on purpose. It changes in every version.
+- Exact player and entity memory positions, and the byte-by-byte message list. Those mainly help people make cheats.
+- What bloxd's servers do. That code never reaches the browser.
 
 ---
 
@@ -1279,7 +1380,9 @@ React page ─► wasmPlay ─┬─► WASM core (one of 3 builds)
 <!-- from bloxd-wasmClientJoin.md -->
 ## bloxd `wasmClientJoin` chunk, decoded
 
-File: `static/js/a7xjci.wasmClientJoin.0b9af9ad.chunk.js` (9 KB)
+File: `static/js/72s1ex.wasmClientJoin.bc48a107.chunk.js`, live on 23 December 2026 (10 KB).
+
+**What changed since version 891: one thing.** As soon as your seat is saved, the file now tells the page which seat it got (`seatTaken`). The page uses that to read the lobby's lighting setting and prepare the right graphics while the socket is still opening. Every other step, message and error is the same.
 
 ### Short answer
 This small file **gets you into a game room**: it asks for a seat, opens the WebSocket, hands it to the WASM core, and waits until the server says you're in.
@@ -1297,14 +1400,15 @@ It also handles **coming back after a drop** and **giving up a seat** you no lon
    `https://<server>/matchmake/<method>/<room name>`, where method is `joinOrCreate` or `join`.
    The reply is a **seat reservation**: which server, which room, your session ID.
 2. **Early seats:** if the page already reserved a seat while you were still in menus, it uses that one (`early.take`). Otherwise it reserves now. This makes joining feel faster.
-3. **Open the socket:** builds the `ws://` or `wss://` address from the reservation. Only the WebSocket transport is allowed ("seat reservation asks for the … transport" error otherwise). Bytes only (`arraybuffer`).
-4. **Hand it to the core:** `attachSocket`. If the core can't take it: "the core could not take the room socket".
-5. **Wait for the room's answer**, read by the core and passed back:
+3. **New: announce the seat** (`seatTaken`), so the page can prepare the graphics early.
+4. **Open the socket:** builds the `ws://` or `wss://` address from the reservation. Only the WebSocket transport is allowed ("seat reservation asks for the … transport" error otherwise). Bytes only (`arraybuffer`).
+5. **Hand it to the core:** `attachSocket`. If the core can't take it: "the core could not take the room socket".
+6. **Wait for the room's answer**, read by the core and passed back:
    - `Activated` → you're in.
    - `Error (code N)` → "the room refused the join (code N)".
    - Socket closed first → "the room socket closed before the join".
-6. **Refused? Try once more with new options.** If the game supplies `optionsAfterRefusal` (e.g. a different team or mode), it retries the join with those.
-7. Can be **cancelled** at any point (abort signal), for example if you press Back.
+7. **Refused? Try once more with new options.** If the game supplies `optionsAfterRefusal` (e.g. a different team or mode), it retries the join with those.
+8. Can be **cancelled** at any point (abort signal), for example if you press Back.
 
 ### Resuming after a drop
 - Uses your saved **reconnection token** to ask for the same seat (`/matchmake/reconnect/...`).
@@ -1510,8 +1614,20 @@ Each is a separate Rust module, loaded only when needed. All have about 5 tiny i
 - **Video export** plays the replay and records it with sound (Howler audio library + AudioContext).
 - Friendly messages: "Recording saved", "This game turned off recording", "Clip buffer is empty".
 
+#### `bloxd_wasm_shader_pack` (355 KB)
+Missed in the first version of this document. It was already there.
+- **Checks and builds shader packs** (custom looks written by players) before they reach the graphics card.
+- Packs fill in named "hooks". There are three each for **terrain, liquids and models** (shape, surface, light), plus clouds, sky and fog.
+- It gives packs safe helpers: sun direction, shadows, time, noise and textures by name.
+- It refuses anything that belongs to the engine: names starting with `bloxd`, entry points, bindings and most `#` lines. Its error messages are in plain English.
+
+#### `bloxd_wasm_textures` (228 KB)
+Also missed the first time.
+- **Turns a texture pack's PNG files into the sheets the game draws from**, in a background worker.
+- Checks picture sizes, and works out the colours of the bits that fly off when you break a block.
+
 #### `bloxd_wasm_bg` (397 KB, 159 exports): the base engine for the **old path**
-- Loaded by `procGenWorker` and the old JS client (chunk 313), **not** by the new core.
+- **Removed in the December 2026 version.** Was loaded by `procGenWorker` and the old JS client (chunk 313), **not** by the new core.
 - Contains the voxel engine pieces as a library:
   - **Meshing** (`p2d/greedy.rs`: greedy meshing merges neighbouring block faces into big rectangles; `vertex_light.rs`, `vis_graph.rs` visibility graph).
   - **Physics bindings** (`physics_bindings/engine.rs`).
